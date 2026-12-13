@@ -12,15 +12,15 @@
       "dir": "pixel-science/episodes/ep01 (video at pixel-science/PixelScience_EP01_Hiccups.mp4)",
       "sources": "NCBI StatPearls Singultus; PMC3504071; Scientific American",
       "stats": {
-        "as_of": "2026-12-13T17:45+09:00",
-        "views": 159,
-        "reach": 110,
+        "as_of": "2026-12-13T18:53+09:00",
+        "views": 202,
+        "reach": 151,
         "likes": 6,
         "comments": 1,
         "saves": 0,
         "shares": 1,
-        "avg_watch_ms": 45217,
-        "skip_rate_3s": 0.727
+        "avg_watch_ms": 37789,
+        "skip_rate_3s": 0.787
       }
     },
     {
@@ -33,14 +33,32 @@
       "dir": "pixel-science/episodes/ep02",
       "sources": "Smithsonian (honey eternal shelf life); FAO honey composition ch.2; OSU Extension HYG-5403",
       "comment_id": "18093772850251952",
+      "stats": {
+        "as_of": "2026-12-13T18:53+09:00",
+        "views": 126,
+        "reach": 86,
+        "likes": 3,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_ms": 10276,
+        "skip_rate_3s": 0.252
+      }
+    },
+    {
+      "number": 3,
+      "topic": "Why do onions make you cry?",
+      "category": "food",
+      "media_id": "18100697027390361",
+      "posted_at": "2026-12-13T18:53:00+09:00",
+      "hook": "Chopping an onion can fire droplets at nearly 40 m/s. (statement + SPEED counter 0->40 M/S + knife chop & droplet spray at 0.15 s)",
+      "dir": "pixel-science/episodes/ep03",
+      "sources": "Wu et al., PNAS 2025 (Cornell; Physics World, Science News Explores); Library of Congress Everyday Mysteries; RSC Chemistry World propanethial-S-oxide",
+      "comment_id": "18610764049069713",
       "stats": {}
     }
   ],
   "queue": [
-    {
-      "topic": "Why do onions make you cry?",
-      "category": "food"
-    },
     {
       "topic": "Lightning is about 5x hotter than the Sun's surface",
       "category": "space_earth"
