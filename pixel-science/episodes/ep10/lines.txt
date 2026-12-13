@@ -1,0 +1,9 @@
+N1-1|This doctor cracked only one hand for sixty years.
+N1-2|Did that hand get arthritis? Guess.
+N2-1|Zoom into the knuckle. Nope! Neither hand did.
+N3-1|Your knuckle joint is filled with slippery fluid.
+N3-2|Pull the bones apart, and a gas bubble suddenly forms. That's the pop.
+N4-1|That bubble can take up to twenty minutes to go away.
+N4-2|Until then, that knuckle won't crack again.
+N5-1|The pop is gas, not damage.
+N5-2|Save this for your next trivia night.
