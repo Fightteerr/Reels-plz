@@ -1,0 +1,11 @@
+N1-1|Lightning can heat the air to fifty thousand degrees Fahrenheit.
+N2-1|And it gets that hot in a few millionths of a second.
+N2-2|Zoom into the bolt.
+N3-1|A massive electric current rips through a thin channel of air and superheats it.
+N3-2|That air expands so violently, it blasts outward as a shock wave.
+N3-3|And that shock wave is the thunder you hear.
+N4-1|The surface of the Sun? About ten thousand degrees.
+N4-2|Lightning is about five times hotter.
+N5-1|Pro tip: count the seconds from flash to boom, then divide by five.
+N5-2|That's roughly how many miles away it hit.
+N5-3|Save this for your next trivia night.
