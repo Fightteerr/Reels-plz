@@ -1,0 +1,8 @@
+N1-1|You only use ten percent of your brain? Nope. Total myth.
+N2-1|Brain scans show you use almost all of it over a day.
+N2-2|Even when you sleep, your whole brain stays busy.
+N3-1|So why isn't it all lit up at once?
+N3-2|Parts take turns, like windows in a city at night.
+N4-1|And it's pricey: about two percent of your weight, twenty percent of your calories.
+N5-1|Oh, and no record shows Einstein ever said it.
+N5-2|Save this for your next trivia night.
