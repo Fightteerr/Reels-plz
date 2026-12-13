@@ -20,6 +20,8 @@ im = Image.open(src).convert("RGB").resize((FW, FH), Image.NEAREST)
 a = np.asarray(im).astype(int)
 # background = the still itself, darkened (keeps the episode's own colour mood)
 base = np.median(np.concatenate([a[400:1600, :12], a[400:1600, -12:]]).reshape(-1, 3), axis=0)
+# keep the backdrop dark whatever the still's edges hold (EP09's grass made it bright green)
+base = np.minimum(base * 0.35 + np.array(NAVY) * 0.65, 60)
 yy, xx = np.mgrid[0:FH, 0:FW]
 glow = np.clip(1 - np.sqrt(((xx - FW / 2) / 700) ** 2 + ((yy - 1150) / 900) ** 2), 0, 1)[..., None]
 bg = Image.fromarray(np.clip(base * (1.0 + 0.35 * glow), 0, 255).astype(np.uint8))
