@@ -341,9 +341,25 @@
     "skip_rate_3s": 0.325,
     "avg_watch_ms": 10400
    }
+  },
+  {
+   "number": 15,
+   "topic": "Why does your foot fall asleep (pins and needles)?",
+   "category": "body",
+   "media_id": "18007626231037841",
+   "posted_at": "2026-12-14T06:45:00+09:00",
+   "hook": "Your foot didn't fall asleep. You squished its nerves. (crossed legs from frame 0, dangling foot turns grey + Zzz, phone-style SIGNAL bars 4->0 'NO SIGNAL' by 0.45 s; answer 'NOT ASLEEP: SQUISHED!' at ~1.5 s; nerve+vessel pinch close-up -> NUMB; second loop 'why does waking up feel worse?' (~9 s) paid off at ~13 s with blood rushing back, nerve firing, foot turning into TV static; 'tingling for no reason? get it checked'; SAVE card)",
+   "dir": "pixel-science/episodes/ep15",
+   "sources": "Cleveland Clinic (What That Pins-and-Needles Feeling Really Means)",
+   "comment_id": "18660370363042886",
+   "stats": {}
   }
  ],
  "queue": [
+  {
+   "topic": "Why does your stomach growl?",
+   "category": "body"
+  },
   {
    "topic": "Do we really only use 10% of our brain? (myth)",
    "category": "myth"
@@ -351,14 +367,6 @@
   {
    "topic": "Does going out with wet hair give you a cold? (myth)",
    "category": "myth"
-  },
-  {
-   "topic": "Why does your stomach growl?",
-   "category": "body"
-  },
-  {
-   "topic": "Why does your foot fall asleep (pins and needles)?",
-   "category": "body"
   },
   {
    "topic": "Why do your ears pop on a plane?",
@@ -375,6 +383,14 @@
   {
    "topic": "Why does the Moon look bigger near the horizon?",
    "category": "space_earth"
+  },
+  {
+   "topic": "Does sugar make kids hyper? (myth)",
+   "category": "myth"
+  },
+  {
+   "topic": "Why do you get brain freeze?",
+   "category": "body"
   }
  ]
 }
