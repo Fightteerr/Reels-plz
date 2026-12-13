@@ -319,6 +319,18 @@
     "skip_rate_3s": 0.351,
     "as_of": "2026-12-14T05:38+09:00"
    }
+  },
+  {
+   "number": 14,
+   "topic": "What happens if you swallow gum? (myth: 7 years)",
+   "category": "myth",
+   "media_id": "18068153138800239",
+   "posted_at": "2026-12-14T05:46:00+09:00",
+   "hook": "They say swallowed gum stays in you for 7 years. (gum wad falling down the throat at frame 0 + STUCK 1->7 YEARS? counter by 0.45 s; answer 'NOPE: MYTH / OUT IN ~40 HOURS' at ~3.2 s; second loop: daily wads can snowball into a blockage)",
+   "dir": "pixel-science/episodes/ep14",
+   "sources": "Cleveland Clinic (What happens when you swallow gum); Duke Health (Myth or fact: 7 years to digest gum); Scientific American / Milov et al. Pediatrics 1998",
+   "comment_id": "18039575867670367",
+   "stats": {}
   }
  ],
  "queue": [
