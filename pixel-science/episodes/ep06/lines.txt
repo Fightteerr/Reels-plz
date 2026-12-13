@@ -1,0 +1,10 @@
+N1-1|Freeze water, and it grows about nine percent bigger.
+N1-2|Guess how much of this ice cube hides underwater.
+N2-1|Zoom in, and ice is a crystal of water molecules.
+N3-1|In liquid water, molecules tumble and pack close.
+N3-2|Freeze them, and hydrogen bonds lock them into open hexagons.
+N3-3|Same mass, more space. So ice is lighter than water, and it floats.
+N4-1|Your guess? About ninety percent stays underwater.
+N4-2|Icebergs too. You only see the tip.
+N5-1|That's why lakes freeze on top, and stay liquid below.
+N5-2|Save this for your next trivia night.
