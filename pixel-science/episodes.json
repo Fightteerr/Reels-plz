@@ -171,20 +171,34 @@
     "https://sciencenotes.org/what-is-the-ph-of-the-stomach/",
     "https://zoe.com/learn/stomach-acid-facts"
    ]
+  },
+  {
+   "number": 9,
+   "topic": "Why is the sky blue but space black?",
+   "category": "space_earth",
+   "media_id": "18137029063787803",
+   "posted_at": "2026-12-14T00:44:00+09:00",
+   "hook": "In space, the sky is black, even at noon. (split screen Earth blue sky vs space black sky with ONE sun on the divider, clouds/bird/satellite moving from frame 0, clock counter 06:00->12:00 done by 0.45 s) + 'SO WHY IS YOURS BLUE?' guess answered EARLY at ~6.5 s ('AIR!'), second loop 'why are sunsets red' paid off at ~20 s, payoff 'no air, no bounce, black sky'",
+   "dir": "pixel-science/episodes/ep09",
+   "comment_id": "18135697733479192",
+   "stats": {},
+   "sources": [
+    "https://www.scientificamerican.com/article/why-is-the-sky-blue",
+    "https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html",
+    "https://spaceplace.nasa.gov/blue-sky/",
+    "https://www.weather.gov/fgz/SkyBlue",
+    "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
+   ]
   }
  ],
  "queue": [
   {
-   "topic": "Why is the sky blue but space black?",
-   "category": "space_earth"
+   "topic": "Why does popcorn pop?",
+   "category": "food"
   },
   {
    "topic": "An octopus has three hearts",
    "category": "myth_or_body"
-  },
-  {
-   "topic": "Why does popcorn pop?",
-   "category": "food"
   },
   {
    "topic": "Why do you get goosebumps?",
@@ -201,6 +215,18 @@
   {
    "topic": "Why does a cut apple turn brown?",
    "category": "food"
+  },
+  {
+   "topic": "Why do cats always land on their feet?",
+   "category": "body"
+  },
+  {
+   "topic": "Does cracking your knuckles cause arthritis? (myth)",
+   "category": "myth"
+  },
+  {
+   "topic": "Why does the Moon look bigger near the horizon?",
+   "category": "space_earth"
   }
  ]
 }
