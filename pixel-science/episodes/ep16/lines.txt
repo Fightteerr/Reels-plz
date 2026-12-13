@@ -1,0 +1,8 @@
+N1-1|That growl isn't your stomach begging. It's a cleaning crew.
+N2-1|About two hours after a meal, waves of muscle squeezes start.
+N2-2|They sweep leftovers, gas and fluid down your gut. Grrr!
+N3-1|So why is it so loud when you're hungry?
+N3-2|An empty gut is mostly air. Nothing muffles it, like a drum.
+N4-1|Full stomachs rumble too, just quieter. Its name? Bor bor rig me.
+N5-1|Want it quiet? Eating pauses the cleaning wave.
+N5-2|Save this for your next trivia night.
