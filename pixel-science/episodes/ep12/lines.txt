@@ -1,0 +1,9 @@
+N1-1|This octopus has three hearts, and blue blood.
+N1-2|Why three? Guess.
+N2-1|Zoom in. Two hearts just pump blood through the gills.
+N3-1|The third heart pumps it to the rest of the body.
+N3-2|And it's blue because it carries oxygen with copper, not iron like ours.
+N4-1|But here's the weird part. When it swims, that body heart stops beating.
+N4-2|So octopuses would rather crawl.
+N5-1|Three hearts, and two of them only work the gills.
+N5-2|Save this for your next trivia night.
