@@ -1,0 +1,8 @@
+N1-1|Your foot didn't fall asleep. You squished its nerves.
+N2-1|Zoom in. Pressure pinches the nerve and cuts its blood flow,
+N2-2|so the signal to your brain goes quiet. Numb.
+N3-1|But why does waking up feel worse?
+N3-2|Blood rushes back, and the nerve fires all at once. Static!
+N4-1|It fades in a couple of minutes. But tingling for no reason? Get it checked.
+N5-1|Numb foot? Move it, and wait it out.
+N5-2|Save this for your next trivia night.
