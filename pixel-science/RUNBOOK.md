@@ -1,6 +1,6 @@
 # Pixel Science — autonomous production runbook
 
-The owner asked (2026-12-13): make a new episode and upload it every ~2 hours, read performance data and keep improving, and never stop until the owner says stop. The owner will not touch anything. Do NOT ask questions; decide and proceed. Reply/summaries in Korean.
+The owner asked (2026-12-13): make a new episode and upload it every ~1 hour (changed from 2 h on 2026-12-13), read performance data and keep improving, and never stop until the owner says stop. The owner will not touch anything. Do NOT ask questions; decide and proceed. Reply/summaries in Korean.
 
 Read `BRIEF.md` (the original Korean production brief — all of its rules apply: facts first, 5 scenes, 25–35 s, hook in first 2 s, one fact per episode, topic ratio 40/30/20/10, no repeats, save CTA "Save this for your next trivia night.", John = pixel scientist with NO NECK, white lab coat, teal goggles, bottom-right small, palette navy #0B1026 + mint/cyan/yellow/coral, top 20% title zone, zoom-in signature with size counter, split-screen comparisons).
 Owner's standing taste: strong 1–3 s hook, a new visual change every 3–5 s, some humor/surprise, solid payoff at the end, narration always, a thumbnail/cover with a visual hook, never fake facts.
@@ -26,5 +26,5 @@ Owner's standing taste: strong 1–3 s hook, a new visual change every 3–5 s, 
 ## Rules
 - Only post to @noneckanieng (account 17841462162657084). Never touch @noneckanikr or @noneckani.
 - If something fails (TTS download, push, publish), retry once; if still failing, log it in `learnings.md`, report briefly, and end the run — the next run retries.
-- Don't post twice: if `episodes.json` shows an episode posted < 90 minutes ago, skip this run.
+- Don't post twice: if `episodes.json` shows an episode posted < 40 minutes ago, skip this run.
 - Stop entirely only when the owner says so (they will delete the scheduled task).
