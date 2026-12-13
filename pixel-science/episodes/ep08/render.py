@@ -1,6 +1,14 @@
+# NOTE 2026-12-13: this file was upgraded AFTER EP08 was posted (engine/fx.py hooks: punch-in cuts, karaoke subtitles,
+# progress bar, SAVE card ending). It is the template for the next episodes; the posted video.mp4 used the older version.
 import math, subprocess, sys, os, json
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
+# shared finishing effects (punch-in cuts, karaoke subtitles, progress bar, save card) live in engine/fx.py
+for _p in (os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "engine"),
+           "/home/claude/reels-plz/pixel-science/engine"):
+    if os.path.exists(os.path.join(_p, "fx.py")):
+        sys.path.insert(0, os.path.abspath(_p)); break
+import fx
 
 W, H = 180, 320          # pixel-art canvas
 S = 6                    # upscale -> 1080x1920
@@ -556,18 +564,13 @@ def scene5(t):
         d = ImageDraw.Draw(img)
         draw_john(d, JX + 6, JY + 10, 2, face="smile")
         return img, 1.0
+    # SAVE card ending: calm background, small raincoat stomach + John; the card itself is drawn in overlay_text
     img = BG["navy"].copy(); d = ImageDraw.Draw(img)
-    jx, jy = 34, 124
-    thumbs = t >= T_SAVE - 0.05
-    draw_john(d, jx, jy, 4, face="smile", arm="thumb" if thumbs else None)
-    raincoat_stomach(d, gd, 136, 190, 0.9, t)
-    if thumbs:
-        bx, by2 = 128, 112
-        d.polygon([(bx, by2), (bx + 16, by2), (bx + 16, by2 + 24), (bx + 8, by2 + 17), (bx, by2 + 24)], fill=YEL, outline=K)
-        gd.rectangle([bx - 3, by2 - 3, bx + 19, by2 + 27], fill=(120, 100, 20))
-    img = add_glow(img, glow, 1.2, 3)
-    z = 1.06 - 0.06 * ease((t - S5B) / 3)
-    return img, z
+    raincoat_stomach(d, gd, 46, 200, 0.75, t)
+    img = add_glow(img, glow, 1.0, 3)
+    d = ImageDraw.Draw(img)
+    draw_john(d, JX + 6, JY + 10, 2, face="smile", arm="thumb" if t >= T_SAVE - 0.05 else None)
+    return img, 1.0
 # ---------------- compose a full frame ----------------
 def upscale_crop(img, z=1.0, cyf=0.45, shake=(0, 0)):
     if z <= 1.0001 and shake == (0, 0):
@@ -653,32 +656,14 @@ def overlay_text(fr, t, si, extra):
             if t > T_COATR - 0.8:
                 label(d, FW / 2, 395, "SLIME RAINCOAT", YEL, 70, center=True)
         else:
-            if t < T_SAVE - 0.1:
-                label(d, FW / 2, 400, "MUCUS BEATS ACID", YEL, 56, center=True)
-            else:
-                label(d, FW / 2, 400, "SAVE FOR", WHITE, 56, center=True)
-                label(d, FW / 2, 470, "TRIVIA NIGHT", YEL, 66, center=True)
-    # ---- word-synced subtitles ----
-    ch = None
-    for c in CHUNKS:
-        if c[0][0] - 0.02 <= t < c[-1][1] + 0.35:
-            ch = c
-    if ch is not None:
-        nxt = [c for c in CHUNKS if c[0][0] > ch[0][0]]
-        if nxt and t >= nxt[0][0][0] - 0.02:
-            ch = None
-    if ch is not None and not COVER:
-        f = font(POP, 74)
-        runs = []
-        for (w0, w1, w, kw, li) in ch:
-            runs.append((w + " ", (YEL if kw else WHITE) if t >= w0 - 0.02 else None))
-        widths = [d.textlength(r[0], font=f) for r in runs]
-        x = FW / 2 - (sum(widths) - d.textlength(" ", font=f)) / 2
-        y = 1420
-        for (w, col), wd in zip(runs, widths):
-            if col is not None:
-                d.text((x, y), w, font=f, fill=col, stroke_width=9, stroke_fill=K)
-            x += wd
+            label(d, FW / 2, 395, "SAVE FOR TRIVIA NIGHT", WHITE, 50, center=True)
+            # SAVE card: the 2-3 facts worth keeping (all already verified for this episode)
+            fx.save_card(fr, d, t, S5B, "STOMACH CARD", ["ACID: PH 1.5-3.5", "SHIELD: MUCUS", "NEW LINING: DAYS"], SILK)
+    # ---- progress bar + karaoke subtitles (engine/fx.py) ----
+    if si > 0 and not COVER:
+        fx.progress_bar(d, t, DUR)
+    if not COVER:
+        fx.subtitles(d, t, CHUNKS, font(POP, 74))
     return fr
 
 def frame(t):
@@ -700,11 +685,10 @@ def frame(t):
     a = np.asarray(fr).copy()
     g = np.clip((np.arange(380) - 250) / 130.0, 0.25, 1.0)[:, None, None]
     a[:380] = (a[:380] * g + np.array(NAVY) * (1 - g)).astype(np.uint8)
-    for s0 in [s for (s, _) in SCENES[1:]] + [S3B, S3C, S4B, S5B, T_ZOOM + 0.9]:
-        if 0 <= t - s0 < 0.1:
-            k = 1 - (t - s0) / 0.1
-            a = (a * (1 - 0.6 * k) + 255 * 0.6 * k).astype(np.uint8)
     fr = Image.fromarray(a)
+    # every cut (scene starts + sub-cuts): punch-in zoom + short flash
+    CUTS = [s for (s, _) in SCENES[1:]] + [S3B, S3C, S4B, S5B, T_ZOOM + 0.9]
+    fr = fx.flash(fx.punch(fr, t, CUTS), t, CUTS)
     return overlay_text(fr, t, si, extra)
 
 if STILLS:

@@ -35,7 +35,7 @@ for s in range(nsteps):
         hl=int(0.03*SR); h=0.05*rng.uniform(-1,1,hl)*np.exp(-np.arange(hl)/SR*120)
         bgm[i0:i0+hl]+=h[:max(0,N-i0)]
     bgm[i0:i0+L]+=seg[:max(0,N-i0)]
-bgm*=0.55*(1-0.55*act)
+bgm*=0.55*(1-0.7*act)   # duck music harder under narration (clearer voice)
 # fade in/out
 bgm*=np.minimum(1,t/0.3)*np.minimum(1,(DUR-t)/1.2)
 sfx=np.zeros(N,np.float32)
