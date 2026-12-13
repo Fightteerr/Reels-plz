@@ -1,0 +1,9 @@
+N1-1|They say swallowed gum stays in you for seven years.
+N1-2|Nope. It's out in about forty hours.
+N2-1|Zoom in. Your gut breaks down the sugar,
+N2-2|but it has no enzyme for the rubbery gum base.
+N3-1|So it just rides along with your food, and leaves.
+N4-1|But here's the catch. Swallow wads every day, and gum can snowball into a blockage.
+N4-2|Doctors have found them in kids.
+N5-1|One piece? Fine. A daily habit? Spit it out.
+N5-2|Save this for your next trivia night.
