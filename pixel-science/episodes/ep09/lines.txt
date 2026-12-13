@@ -1,0 +1,10 @@
+N1-1|In space, the sky is black, even at noon.
+N1-2|So why is your sky blue? Guess.
+N2-1|Zoom into the sky. The answer is air.
+N3-1|Sunlight is every color mixed together.
+N3-2|Air molecules scatter blue light almost ten times more than red.
+N3-3|So blue bounces all over the sky, and into your eyes.
+N4-1|At sunset, light crosses way more air, so the blue gets bounced away.
+N4-2|Only red and orange make it to you.
+N5-1|No air, no bounce, black sky.
+N5-2|Save this for your next trivia night.

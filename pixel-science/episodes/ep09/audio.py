@@ -1,0 +1,64 @@
+import numpy as np, subprocess, json, sys
+sys.argv=['x']; 
+SR=44100
+def load(p):
+    raw=subprocess.check_output(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(SR),'-f','f32le','-'])
+    return np.frombuffer(raw,np.float32).copy()
+exec(open("timing.py").read(), globals())
+N=int(SR*DUR)
+vo=np.zeros(N,np.float32); act=np.zeros(N,np.float32)
+for vid,st,txt,kw in VO:
+    a=load(f'vo/{vid}.wav'); a=a/np.max(np.abs(a))*0.85
+    i=int(st*SR); vo[i:i+len(a)]+=a[:N-i]; act[i:i+len(a)]=1
+# smooth activity for ducking
+k=int(0.15*SR); act=np.convolve(act,np.ones(k)/k,'same')
+t=np.arange(N)/SR
+def sq(f,tt,duty=0.5): return np.where((tt*f)%1<duty,1.0,-1.0)
+def tri(f,tt): return 2*np.abs(2*((tt*f)%1)-1)-1
+def note(m): return 440*2**((m-69)/12)
+bgm=np.zeros(N,np.float32)
+bpm=128; beat=60/bpm; step=beat/4
+chords=[[57,60,64],[53,57,60],[48,52,55],[55,59,62]]  # Am F C G
+nsteps=int(DUR/step)
+rng=np.random.default_rng(1)
+for s in range(nsteps):
+    t0=s*step; i0=int(t0*SR); L=int(step*SR); tt=np.arange(L)/SR
+    bar=int(t0/(beat*4))%4; ch=chords[bar]
+    m=ch[s%3]+12+(12 if (s//3)%4==3 else 0)
+    env=np.exp(-tt*18)
+    seg=0.10*sq(note(m),tt,0.125)*env
+    if s%4==0:  # bass on beats
+        bl=int(beat*SR*0.9); bt=np.arange(bl)/SR
+        b=0.22*tri(note(ch[0]-12),bt)*np.minimum(1,np.exp(-bt*3))
+        bgm[i0:i0+bl]+=b[:N-i0] if i0+bl>N else b
+    if s%2==0:
+        hl=int(0.03*SR); h=0.05*rng.uniform(-1,1,hl)*np.exp(-np.arange(hl)/SR*120)
+        bgm[i0:i0+hl]+=h[:max(0,N-i0)]
+    bgm[i0:i0+L]+=seg[:max(0,N-i0)]
+bgm*=0.55*(1-0.7*act)   # duck music harder under narration (clearer voice)
+# fade in/out
+bgm*=np.minimum(1,t/0.3)*np.minimum(1,(DUR-t)/1.2)
+sfx=np.zeros(N,np.float32)
+def add(arr,at):
+    i=int(at*SR); sfx[i:i+len(arr)]+=arr[:N-i]
+def pop():
+    L=int(0.12*SR); tt=np.arange(L)/SR; f=900*np.exp(-tt*25)+180
+    ph=np.cumsum(f)/SR; return 0.45*np.sign(np.sin(2*np.pi*ph))*np.exp(-tt*30)
+def zoom():
+    L=int(0.7*SR); tt=np.arange(L)/SR; f=180*np.exp(tt*3.0)
+    ph=np.cumsum(f)/SR; e=np.sin(np.pi*tt/0.7)
+    return (0.18*np.sign(np.sin(2*np.pi*ph))+0.12*np.random.default_rng(2).uniform(-1,1,L))*e
+def sparkle():
+    out=[]
+    for m in (84,88,91,96,100):
+        L=int(0.06*SR); tt=np.arange(L)/SR; out.append(0.2*sq(note(m),tt,0.25)*np.exp(-tt*25))
+    return np.concatenate(out)
+add(pop(),0.15); add(sparkle(),T_BLACK); add(pop(),T_WHY); add(pop(),T_BLUE)
+add(zoom(),T_ZOOM-0.1); add(sparkle(),T_AIR)
+add(pop(),T_EVERY); add(sparkle(),T_MIXED); add(pop(),T_SCAT); add(sparkle(),T_TEN); add(zoom(),S3C-0.1); add(pop(),T_EYES)
+add(pop(),T_SUNSET); add(zoom(),T_MORE); add(sparkle(),S4B); add(pop(),T_ORANGE)
+add(pop(),T_NOAIR); add(sparkle(),T_BSKY); add(sparkle(),T_SAVE)
+mix=vo+bgm+sfx
+mix=mix/np.max(np.abs(mix))*0.95
+subprocess.run(['ffmpeg','-y','-v','error','-f','f32le','-ar',str(SR),'-ac','1','-i','-','-c:a','aac','-b:a','192k','mix.m4a'],input=mix.astype(np.float32).tobytes(),check=True)
+print('ok')
