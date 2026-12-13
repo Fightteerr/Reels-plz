@@ -1,3 +1,5 @@
 # Pixel Science — learnings (append newest at bottom)
 
 - 2026-12-13 EP01 baseline: question hook, x-ray zoom, nerve-loop pulse, slow-mo split screen (hiccup vs blink), save CTA. Piper TTS voice en_US-ryan-high at length-scale 0.86. Code-rendered 16-bit pixel art (no AI video). Watch: is the 2 s question hook strong enough vs. a number hook? Compare when data arrives.
+- 2026-12-13 EP01 data (~2 h): 159 views, 110 reach, 6 likes, 1 comment, 1 share, 0 saves; 3-s skip rate 72.7% (high), avg watch 45.2 s (> length, so viewers who stay rewatch). Lesson: the opening loses most people, not the middle -> EP02 tests a statement hook with an on-screen number counter + motion in the first 0.2 s instead of a question hook, and shows subtitles from frame 0. Saves = 0 -> keep a concrete, quotable takeaway.
+- 2026-12-13 EP02 build notes: subtitles moved from y=1238 to y=1400 so they no longer cover the main art; white flash on scene cuts; cover rendered with COVER=1 (no subtitles). Milk "about a week" kept loose (OSU Extension says 5 days; opened foods 4-7 days).

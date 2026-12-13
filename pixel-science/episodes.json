@@ -11,18 +11,63 @@
       "hook": "Why do you get hiccups? (question)",
       "dir": "pixel-science/episodes/ep01 (video at pixel-science/PixelScience_EP01_Hiccups.mp4)",
       "sources": "NCBI StatPearls Singultus; PMC3504071; Scientific American",
+      "stats": {
+        "as_of": "2026-12-13T17:40+09:00",
+        "views": 159,
+        "reach": 110,
+        "likes": 6,
+        "comments": 1,
+        "saves": 0,
+        "shares": 1,
+        "avg_watch_ms": 45217,
+        "skip_rate_3s": 0.727
+      }
+    },
+    {
+      "number": 2,
+      "topic": "Why does honey never expire?",
+      "category": "food",
+      "media_id": "17877035187643287",
+      "posted_at": "2026-12-13T18:00:00+09:00",
+      "hook": "This honey is thousands of years old, and it never spoiled. (statement + AGE counter rolling to 2,000+ YRS + lid pop at 0.15 s)",
+      "dir": "pixel-science/episodes/ep02",
+      "sources": "Smithsonian (honey eternal shelf life); FAO honey composition ch.2; OSU Extension HYG-5403",
+      "comment_id": "18093772850251952",
       "stats": {}
     }
   ],
   "queue": [
-    {"topic": "Why does honey never expire?", "category": "food"},
-    {"topic": "Why do onions make you cry?", "category": "food"},
-    {"topic": "Lightning is about 5x hotter than the Sun's surface", "category": "space_earth"},
-    {"topic": "Why do we yawn when others yawn?", "category": "body"},
-    {"topic": "Why does ice float?", "category": "food"},
-    {"topic": "Your stomach acid can dissolve metal (pH qualifier: about 1.5-3.5)", "category": "body"},
-    {"topic": "Why is the sky blue but space black?", "category": "space_earth"},
-    {"topic": "An octopus has three hearts", "category": "myth_or_body"},
-    {"topic": "Why do fingers wrinkle in water?", "category": "body"}
+    {
+      "topic": "Why do onions make you cry?",
+      "category": "food"
+    },
+    {
+      "topic": "Lightning is about 5x hotter than the Sun's surface",
+      "category": "space_earth"
+    },
+    {
+      "topic": "Why do we yawn when others yawn?",
+      "category": "body"
+    },
+    {
+      "topic": "Why does ice float?",
+      "category": "food"
+    },
+    {
+      "topic": "Your stomach acid can dissolve metal (pH qualifier: about 1.5-3.5)",
+      "category": "body"
+    },
+    {
+      "topic": "Why is the sky blue but space black?",
+      "category": "space_earth"
+    },
+    {
+      "topic": "An octopus has three hearts",
+      "category": "myth_or_body"
+    },
+    {
+      "topic": "Why do fingers wrinkle in water?",
+      "category": "body"
+    }
   ]
 }
