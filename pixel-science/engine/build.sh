@@ -29,5 +29,9 @@ open('timing.py','w').write('import json\n'+s[a:b])"
 [ -f audio.py ] || cp $ENG/audio.py ./audio.py
 python3 render.py video_noaudio.mp4
 python3 audio.py
-ffmpeg -y -v error -i video_noaudio.mp4 -i mix.m4a -c:v copy -c:a copy -shortest -movflags +faststart $OUT.mp4
+# loudness mastering (~-14 LUFS, peak < -1 dBTP); falls back to the raw mix if anything fails
+python3 $ENG/master.py mix.m4a mix_master.m4a
+ffmpeg -y -v error -i video_noaudio.mp4 -i mix_master.m4a -c:v copy -c:a copy -shortest -movflags +faststart $OUT.mp4
 echo BUILT $EP/$OUT.mp4
+# QA: contact sheet + duration/loudness checks (never fails the build)
+python3 $ENG/qa.py $OUT.mp4 || true
