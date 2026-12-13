@@ -12,15 +12,15 @@
       "dir": "pixel-science/episodes/ep01 (video at pixel-science/PixelScience_EP01_Hiccups.mp4)",
       "sources": "NCBI StatPearls Singultus; PMC3504071; Scientific American",
       "stats": {
-        "as_of": "2026-12-13T18:53+09:00",
-        "views": 202,
-        "reach": 151,
+        "as_of": "2026-12-13T20:38+09:00",
+        "views": 312,
+        "reach": 240,
         "likes": 6,
         "comments": 1,
         "saves": 0,
         "shares": 1,
-        "avg_watch_ms": 37789,
-        "skip_rate_3s": 0.787
+        "avg_watch_ms": 25185,
+        "skip_rate_3s": 0.779
       }
     },
     {
@@ -34,15 +34,15 @@
       "sources": "Smithsonian (honey eternal shelf life); FAO honey composition ch.2; OSU Extension HYG-5403",
       "comment_id": "18093772850251952",
       "stats": {
-        "as_of": "2026-12-13T18:53+09:00",
-        "views": 126,
-        "reach": 86,
+        "as_of": "2026-12-13T20:38+09:00",
+        "views": 141,
+        "reach": 119,
         "likes": 3,
         "comments": 1,
         "saves": 0,
         "shares": 0,
-        "avg_watch_ms": 10276,
-        "skip_rate_3s": 0.252
+        "avg_watch_ms": 17880,
+        "skip_rate_3s": 0.331
       }
     },
     {
@@ -55,7 +55,17 @@
       "dir": "pixel-science/episodes/ep03",
       "sources": "Wu et al., PNAS 2025 (Cornell; Physics World, Science News Explores); Library of Congress Everyday Mysteries; RSC Chemistry World propanethial-S-oxide",
       "comment_id": "18610764049069713",
-      "stats": {}
+      "stats": {
+        "as_of": "2026-12-13T20:38+09:00",
+        "views": 292,
+        "reach": 233,
+        "likes": 2,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_ms": 9416,
+        "skip_rate_3s": 0.248
+      }
     },
     {
       "number": 4,
@@ -67,14 +77,20 @@
       "dir": "pixel-science/episodes/ep04",
       "sources": "NOAA NWS lightning-temperature & lightning-science-thunder; NOAA NSSL Severe Weather 101 Lightning FAQ; NASA Sun facts",
       "comment_id": "18083594582418168",
-      "stats": {}
+      "stats": {
+        "as_of": "2026-12-13T20:38+09:00",
+        "views": 116,
+        "reach": 52,
+        "likes": 2,
+        "comments": 1,
+        "saves": 0,
+        "shares": 1,
+        "avg_watch_ms": 5382,
+        "skip_rate_3s": 0.343
+      }
     }
   ],
   "queue": [
-    {
-      "topic": "Why do we yawn when others yawn?",
-      "category": "body"
-    },
     {
       "topic": "Why does ice float?",
       "category": "food"
