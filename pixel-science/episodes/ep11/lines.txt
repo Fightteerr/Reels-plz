@@ -1,0 +1,10 @@
+N1-1|This kernel bursts at about nine times normal air pressure.
+N1-2|What's building that pressure? Guess.
+N2-1|Zoom in. It's water! About fourteen percent.
+N3-1|Heat it to about one-eighty Celsius, and that water turns to steam.
+N3-2|The tough hull traps the steam, until it bursts.
+N3-3|The soft starch puffs out into white foam.
+N4-1|And that pop sound? It's not the shell cracking.
+N4-2|It's the steam rushing out.
+N5-1|No pop? The kernel was too dry, or its hull was cracked.
+N5-2|Save this for your next trivia night.
