@@ -1,0 +1,10 @@
+N1-1|Your skin has about five million tiny hair muscles.
+N1-2|So why do they fire? Guess.
+N2-1|Zoom in. Every hair has its own little muscle.
+N2-2|Cold or scared, it yanks the hair upright.
+N3-1|That bump is a goosebump. It's a leftover from our furry ancestors.
+N3-2|Fluffed-up fur traps warm air, and makes a scared animal look bigger.
+N4-1|But here's the weird part. In mice, the same nerve also wakes up hair stem cells.
+N4-2|Long cold spells, new hair.
+N5-1|Goosebumps are a fur trick, with no fur left.
+N5-2|Save this for your next trivia night.
