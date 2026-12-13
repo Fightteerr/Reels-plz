@@ -1,0 +1,10 @@
+N1-1|Stomach acid can eat holes in a penny.
+N1-2|So why doesn't it eat your stomach? Guess.
+N2-1|Zoom into the stomach wall. The answer is slime.
+N3-1|The acid is hydrochloric, strong enough to dissolve some metals.
+N3-2|But the wall coats itself in thick, sticky mucus.
+N3-3|That mucus is packed with bicarbonate, which neutralizes the acid.
+N4-1|In a lab, zinc pennies in stomach acid had holes by day two.
+N4-2|And your stomach lining is replaced every few days.
+N5-1|Your stomach wears a slime raincoat.
+N5-2|Save this for your next trivia night.
