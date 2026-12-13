@@ -88,6 +88,18 @@
         "avg_watch_ms": 5382,
         "skip_rate_3s": 0.343
       }
+    },
+    {
+      "number": 5,
+      "topic": "Why do we yawn when others yawn?",
+      "category": "body",
+      "media_id": "18193216468411165",
+      "posted_at": "2026-12-13T20:46:00+09:00",
+      "hook": "Up to 60% of people catch a yawn just by seeing one. + 'Try not to yawn' challenge (CATCH RATE 0->60% counter + yawn wave across 5 faces at 0.15 s; payoff 'Yawned yet?' at end)",
+      "dir": "pixel-science/episodes/ep05",
+      "sources": "UW Neuroscience for Kids Contagious Yawning (Platek 40-60%; 41.5% vs 9%); Norscia & Palagi PLoS ONE 2011 (NatGeo, BPS Research Digest); Helt et al. Child Development 2010 (ScienceDaily/UConn)",
+      "comment_id": "18062955047803405",
+      "stats": {}
     }
   ],
   "queue": [
