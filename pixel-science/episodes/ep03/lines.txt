@@ -1,0 +1,10 @@
+N1-1|Chopping an onion can fire droplets at nearly forty meters per second.
+N2-1|That's almost ninety miles an hour.
+N2-2|So what's inside them? Zoom in.
+N3-1|Each cut bursts tiny onion cells, and an enzyme turns their sulfur compounds into an unstable acid.
+N3-2|A second enzyme turns that into a gas scientists literally call the tear factor.
+N3-3|It reaches the nerves in your eyes, and your eyes flood with tears to wash it out.
+N4-1|Dull knife, fast chops: more droplets, flying up to sixty centimeters high.
+N4-2|Sharp knife, slow cuts: they don't even reach your eyes.
+N5-1|Or just wear goggles, like John.
+N5-2|Save this for your next trivia night.
