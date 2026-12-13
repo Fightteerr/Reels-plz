@@ -12,15 +12,15 @@
       "dir": "pixel-science/episodes/ep01 (video at pixel-science/PixelScience_EP01_Hiccups.mp4)",
       "sources": "NCBI StatPearls Singultus; PMC3504071; Scientific American",
       "stats": {
-        "as_of": "2026-12-13T21:37+09:00",
-        "views": 343,
-        "reach": 262,
+        "as_of": "2026-12-13T22:37+09:00",
+        "views": 360,
+        "reach": 276,
         "likes": 6,
         "comments": 1,
         "saves": 0,
         "shares": 1,
-        "avg_watch_ms": 23108,
-        "skip_rate_3s": 0.792
+        "avg_watch_ms": 21692,
+        "skip_rate_3s": 0.807
       }
     },
     {
@@ -34,7 +34,7 @@
       "sources": "Smithsonian (honey eternal shelf life); FAO honey composition ch.2; OSU Extension HYG-5403",
       "comment_id": "18093772850251952",
       "stats": {
-        "as_of": "2026-12-13T21:37+09:00",
+        "as_of": "2026-12-13T22:37+09:00",
         "views": 146,
         "reach": 126,
         "likes": 3,
@@ -56,15 +56,15 @@
       "sources": "Wu et al., PNAS 2025 (Cornell; Physics World, Science News Explores); Library of Congress Everyday Mysteries; RSC Chemistry World propanethial-S-oxide",
       "comment_id": "18610764049069713",
       "stats": {
-        "as_of": "2026-12-13T21:37+09:00",
-        "views": 449,
-        "reach": 352,
-        "likes": 2,
+        "as_of": "2026-12-13T22:37+09:00",
+        "views": 552,
+        "reach": 436,
+        "likes": 4,
         "comments": 1,
         "saves": 0,
         "shares": 0,
-        "avg_watch_ms": 9557,
-        "skip_rate_3s": 0.239
+        "avg_watch_ms": 9584,
+        "skip_rate_3s": 0.253
       }
     },
     {
@@ -78,15 +78,15 @@
       "sources": "NOAA NWS lightning-temperature & lightning-science-thunder; NOAA NSSL Severe Weather 101 Lightning FAQ; NASA Sun facts",
       "comment_id": "18083594582418168",
       "stats": {
-        "as_of": "2026-12-13T21:37+09:00",
-        "views": 192,
-        "reach": 154,
-        "likes": 2,
+        "as_of": "2026-12-13T22:37+09:00",
+        "views": 218,
+        "reach": 183,
+        "likes": 4,
         "comments": 1,
         "saves": 0,
         "shares": 1,
-        "avg_watch_ms": 7299,
-        "skip_rate_3s": 0.527
+        "avg_watch_ms": 6500,
+        "skip_rate_3s": 0.605
       }
     },
     {
@@ -100,15 +100,15 @@
       "sources": "UW Neuroscience for Kids Contagious Yawning (Platek 40-60%; 41.5% vs 9%); Norscia & Palagi PLoS ONE 2011 (NatGeo, BPS Research Digest); Helt et al. Child Development 2010 (ScienceDaily/UConn)",
       "comment_id": "18062955047803405",
       "stats": {
-        "as_of": "2026-12-13T21:37+09:00",
-        "views": 48,
-        "reach": 28,
-        "likes": 2,
+        "as_of": "2026-12-13T22:37+09:00",
+        "views": 126,
+        "reach": 98,
+        "likes": 4,
         "comments": 1,
         "saves": 1,
         "shares": 0,
-        "avg_watch_ms": 9629,
-        "skip_rate_3s": 0.256
+        "avg_watch_ms": 10807,
+        "skip_rate_3s": 0.312
       }
     },
     {
@@ -121,6 +121,28 @@
       "dir": "pixel-science/episodes/ep06",
       "sources": "USGS Water Science School Water Density + 'Ninety percent of an iceberg is below the waterline' (NOAA image); UIUC Physics Van Q&A 16809 (~9.05% expansion, hexagonal ice Ih); Science Learning Hub NZ Icebergs",
       "comment_id": "18013809776783170",
+      "stats": {
+        "as_of": "2026-12-13T22:37+09:00",
+        "views": 127,
+        "reach": 71,
+        "likes": 4,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_ms": 8596,
+        "skip_rate_3s": 0.134
+      }
+    },
+    {
+      "number": 7,
+      "topic": "Why do fingers wrinkle in water?",
+      "category": "body",
+      "media_id": "18136687567760951",
+      "posted_at": "2026-12-13T22:52:00+09:00",
+      "hook": "Wrinkly fingers grip wet things about 12% faster (WET GRIP +0->12% counter + finger plunges into water with splash & time-lapse clock at 0.15 s) + participatory 'SOGGY SKIN? OR ON PURPOSE?' guess answered EARLY at ~7.5 s, second loop (the 12% claim) paid off by a marble race at ~20 s",
+      "dir": "pixel-science/episodes/ep07",
+      "sources": "Kareklas et al. Biology Letters 2013 via Newcastle University press release (12% faster wet, no difference dry; vessels constricting, autonomic NS); Nature News 2013 (nerve damage -> no wrinkling, known since 1930s); The Conversation/Discover explainer",
+      "comment_id": "18657525190017089",
       "stats": {}
     }
   ],
@@ -138,12 +160,16 @@
       "category": "myth_or_body"
     },
     {
-      "topic": "Why do fingers wrinkle in water?",
+      "topic": "Why does popcorn pop?",
+      "category": "food"
+    },
+    {
+      "topic": "Why do you get goosebumps?",
       "category": "body"
     },
     {
-      "topic": "Why does popcorn pop?",
-      "category": "food"
+      "topic": "Do we really only use 10% of our brain? (myth)",
+      "category": "myth"
     }
   ]
 }
