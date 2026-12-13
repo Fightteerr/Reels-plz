@@ -1,0 +1,10 @@
+N1-1|Why do you get hiccups?
+N2-1|It starts with your diaphragm, the muscle under your lungs.
+N2-2|Suddenly, it jerks down.
+N3-1|Eat too fast, or gulp a fizzy drink, and your stomach stretches.
+N3-2|That can irritate nearby nerves.
+N3-3|They fire a signal to your brainstem, and it fires right back at your diaphragm.
+N4-1|Air rushes in. Then, about thirty-five milliseconds later, your vocal cords slam shut.
+N4-2|Hic! That's faster than a blink.
+N5-1|Hiccups are a reflex, and scientists still aren't sure what they're for.
+N5-2|Save this for your next trivia night.
