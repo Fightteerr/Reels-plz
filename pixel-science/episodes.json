@@ -56,13 +56,21 @@
       "sources": "Wu et al., PNAS 2025 (Cornell; Physics World, Science News Explores); Library of Congress Everyday Mysteries; RSC Chemistry World propanethial-S-oxide",
       "comment_id": "18610764049069713",
       "stats": {}
+    },
+    {
+      "number": 4,
+      "topic": "Lightning is about 5x hotter than the Sun's surface",
+      "category": "space_earth",
+      "media_id": "18291241072289292",
+      "posted_at": "2026-12-13T19:43:00+09:00",
+      "hook": "Lightning can heat the air to 50,000 degrees Fahrenheit. (statement + TEMP counter 0->~50,000°F + bolt strike, flash & screen shake at 0.15 s, re-strikes at 1.55/2.6 s)",
+      "dir": "pixel-science/episodes/ep04",
+      "sources": "NOAA NWS lightning-temperature & lightning-science-thunder; NOAA NSSL Severe Weather 101 Lightning FAQ; NASA Sun facts",
+      "comment_id": "18083594582418168",
+      "stats": {}
     }
   ],
   "queue": [
-    {
-      "topic": "Lightning is about 5x hotter than the Sun's surface",
-      "category": "space_earth"
-    },
     {
       "topic": "Why do we yawn when others yawn?",
       "category": "body"
