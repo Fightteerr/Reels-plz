@@ -509,16 +509,30 @@
         "skip_rate_3s": 0.368,
         "avg_watch_ms": 8721
       }
+    },
+    {
+      "number": 21,
+      "topic": "How Long Is a Day on Other Planets?",
+      "category": "earth_space",
+      "media_id": "18113518943210364",
+      "posted_at": "2026-12-14T12:45:00+09:00",
+      "hook": "Event hook, no title: sun pops over a green hill at 0.45 s, alarm clock rings, sleeping John wakes; REWIND/SLOW replay; push into the horizon, dissolve onto Earth on a ranking ladder",
+      "dir": "pixel-science/episodes/ep21",
+      "sources": "NASA Space Place (How Long Is One Day on Other Planets?; All About Venus); BBC Sky at Night (How long is a day on Mars?); Caltech Cool Cosmos (Venus spin)",
+      "comment_id": "17903470848396553",
+      "v2": true,
+      "engine": "G",
+      "domain": "earth_space",
+      "gate": 22,
+      "cycle": 1,
+      "cycle_pos": 3,
+      "hypothesis": "A ranking ladder with a surprising #1 (Venus: day > year) gets the first v2 share (share rate > 0).",
+      "variable": "none (first G baseline; 26 s length, event hook, one label per stage kept from EP20)",
+      "length_s": 26.0,
+      "stats": {}
     }
   ],
   "queue": [
-    {
-      "topic": "How Long Is a Day on Other Planets?",
-      "engine": "G",
-      "domain": "earth_space",
-      "cycle": 1,
-      "cycle_pos": 3
-    },
     {
       "topic": "Why Your Ears Pop on a Plane",
       "engine": "D",
@@ -573,6 +587,13 @@
       "domain": "food_life",
       "cycle": 2,
       "note": "starch retrogradation, not just drying; verify"
+    },
+    {
+      "topic": "Why Your Stomach Hurts After Too Much Spicy Food",
+      "engine": "C",
+      "domain": "body",
+      "cycle": 2,
+      "note": "capsaicin -> TRPV1 heat receptors -> burning signal; verify, no medical advice"
     }
   ],
   "rotation": {
@@ -597,10 +618,10 @@
       "G": "RANKING LADDER"
     },
     "next": {
-      "engine": "G",
+      "engine": "D",
       "cycle": 1,
-      "cycle_pos": 3,
-      "note": "After EP20 (C soda). Next = G earth_space: How Long Is a Day on Other Planets? After each v2 episode, set this field to the following slot."
+      "cycle_pos": 4,
+      "note": "After EP21 (G planet days). Next = D body: Why Your Ears Pop on a Plane. After each v2 episode, set this field to the following slot."
     },
     "cycle1_plan": [
       "A body: How a Bruise Changes Color (posted separately)",
