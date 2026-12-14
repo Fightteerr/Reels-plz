@@ -99,4 +99,4 @@
 
 ## 첫 v2 편 (기록)
 
-v2의 첫 편은 "How a Bruise Changes Color" (A 엔진, 몸 과학)이다. 이 편은 `templates/v2/`에 코드 렌더 템플릿으로 이미 만들어져 있고, episodes.json queue 맨 앞에 있다. 그 다음부터는 queue에서 게이트를 통과하는 주제를 고른다.
+v2의 첫 편은 "How a Bruise Changes Color" (A 엔진, 몸 과학)이다. 이 편은 2026-12-14 약 10:25 KST에 따로 올라갔다 (ep19, 사이클 1의 A 자리). 매시간 루틴은 다시 만들지 않는다. 다음 편은 C 엔진 탄산 편(ep20)이고, 그 뒤는 episodes.json의 rotation.next와 queue를 따른다.
