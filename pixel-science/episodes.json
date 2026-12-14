@@ -12,15 +12,15 @@
    "dir": "pixel-science/episodes/ep01 (video at pixel-science/PixelScience_EP01_Hiccups.mp4)",
    "sources": "NCBI StatPearls Singultus; PMC3504071; Scientific American",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 498,
-    "reach": 379,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 506,
+    "reach": 386,
     "likes": 8,
     "comments": 1,
     "saves": 0,
     "shares": 1,
-    "skip_rate_3s": 0.844,
-    "avg_watch_ms": 16321
+    "skip_rate_3s": 0.853,
+    "avg_watch_ms": 16107
    }
   },
   {
@@ -34,15 +34,15 @@
    "sources": "Smithsonian (honey eternal shelf life); FAO honey composition ch.2; OSU Extension HYG-5403",
    "comment_id": "18093772850251952",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 172,
-    "reach": 146,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 173,
+    "reach": 147,
     "likes": 5,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.358,
-    "avg_watch_ms": 15971
+    "skip_rate_3s": 0.356,
+    "avg_watch_ms": 16089
    }
   },
   {
@@ -56,14 +56,14 @@
    "sources": "Wu et al., PNAS 2025 (Cornell; Physics World, Science News Explores); Library of Congress Everyday Mysteries; RSC Chemistry World propanethial-S-oxide",
    "comment_id": "18610764049069713",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 1187,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 1188,
     "reach": 1029,
     "likes": 10,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.29,
+    "skip_rate_3s": 0.289,
     "avg_watch_ms": 12000
    }
   },
@@ -78,15 +78,15 @@
    "sources": "NOAA NWS lightning-temperature & lightning-science-thunder; NOAA NSSL Severe Weather 101 Lightning FAQ; NASA Sun facts",
    "comment_id": "18083594582418168",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 348,
-    "reach": 287,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 355,
+    "reach": 298,
     "likes": 6,
     "comments": 1,
     "saves": 0,
     "shares": 1,
-    "skip_rate_3s": 0.695,
-    "avg_watch_ms": 5176
+    "skip_rate_3s": 0.701,
+    "avg_watch_ms": 5154
    }
   },
   {
@@ -100,15 +100,15 @@
    "sources": "UW Neuroscience for Kids Contagious Yawning (Platek 40-60%; 41.5% vs 9%); Norscia & Palagi PLoS ONE 2011 (NatGeo, BPS Research Digest); Helt et al. Child Development 2010 (ScienceDaily/UConn)",
    "comment_id": "18062955047803405",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 195,
-    "reach": 155,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 196,
+    "reach": 156,
     "likes": 9,
     "comments": 1,
     "saves": 1,
     "shares": 0,
-    "skip_rate_3s": 0.434,
-    "avg_watch_ms": 9959
+    "skip_rate_3s": 0.431,
+    "avg_watch_ms": 9919
    }
   },
   {
@@ -122,15 +122,15 @@
    "sources": "USGS Water Science School Water Density + 'Ninety percent of an iceberg is below the waterline' (NOAA image); UIUC Physics Van Q&A 16809 (~9.05% expansion, hexagonal ice Ih); Science Learning Hub NZ Icebergs",
    "comment_id": "18013809776783170",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 379,
-    "reach": 331,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 382,
+    "reach": 337,
     "likes": 8,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.356,
-    "avg_watch_ms": 7919
+    "skip_rate_3s": 0.359,
+    "avg_watch_ms": 7914
    }
   },
   {
@@ -144,15 +144,15 @@
    "sources": "Kareklas et al. Biology Letters 2013 via Newcastle University press release (12% faster wet, no difference dry; vessels constricting, autonomic NS); Nature News 2013 (nerve damage -> no wrinkling, known since 1930s); The Conversation/Discover explainer",
    "comment_id": "18657525190017089",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 1239,
-    "reach": 1068,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 1240,
+    "reach": 1069,
     "likes": 20,
     "comments": 1,
     "saves": 0,
     "shares": 0,
     "skip_rate_3s": 0.28,
-    "avg_watch_ms": 10403
+    "avg_watch_ms": 10394
    }
   },
   {
@@ -165,7 +165,7 @@
    "dir": "pixel-science/episodes/ep08",
    "comment_id": "18116748854270042",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
+    "as_of": "2026-12-14T10:40+09:00",
     "views": 1474,
     "reach": 1326,
     "likes": 18,
@@ -192,7 +192,7 @@
    "dir": "pixel-science/episodes/ep09",
    "comment_id": "18135697733479192",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
+    "as_of": "2026-12-14T10:40+09:00",
     "views": 141,
     "reach": 123,
     "likes": 4,
@@ -227,15 +227,15 @@
     "Science News Explores: bubble can last up to 20 minutes; knuckle can't crack again until it goes"
    ],
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
+    "as_of": "2026-12-14T10:40+09:00",
     "views": 1413,
-    "reach": 1211,
+    "reach": 1214,
     "likes": 13,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.289,
-    "avg_watch_ms": 10975
+    "skip_rate_3s": 0.29,
+    "avg_watch_ms": 10967
    }
   },
   {
@@ -254,15 +254,15 @@
     "Scientific American / Science Buddies: ~14% moisture, cracked hull or low moisture -> no pop"
    ],
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 170,
-    "reach": 157,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 175,
+    "reach": 160,
     "likes": 5,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.312,
-    "avg_watch_ms": 7053
+    "skip_rate_3s": 0.311,
+    "avg_watch_ms": 7032
    }
   },
   {
@@ -280,7 +280,7 @@
     "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
    ],
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
+    "as_of": "2026-12-14T10:40+09:00",
     "views": 10,
     "reach": 4,
     "likes": 4,
@@ -309,15 +309,15 @@
     "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps"
    ],
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 306,
-    "reach": 244,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 331,
+    "reach": 269,
     "likes": 11,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.368,
-    "avg_watch_ms": 12161
+    "skip_rate_3s": 0.356,
+    "avg_watch_ms": 12272
    }
   },
   {
@@ -331,15 +331,15 @@
    "sources": "Cleveland Clinic (What happens when you swallow gum); Duke Health (Myth or fact: 7 years to digest gum); Scientific American / Milov et al. Pediatrics 1998",
    "comment_id": "18039575867670367",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 755,
-    "reach": 599,
-    "likes": 11,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 905,
+    "reach": 700,
+    "likes": 13,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.364,
-    "avg_watch_ms": 11278
+    "skip_rate_3s": 0.362,
+    "avg_watch_ms": 11761
    }
   },
   {
@@ -353,15 +353,15 @@
    "sources": "Cleveland Clinic (What That Pins-and-Needles Feeling Really Means)",
    "comment_id": "18660370363042886",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 463,
-    "reach": 398,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 483,
+    "reach": 419,
     "likes": 5,
     "comments": 1,
     "saves": 1,
     "shares": 0,
-    "skip_rate_3s": 0.362,
-    "avg_watch_ms": 8993
+    "skip_rate_3s": 0.374,
+    "avg_watch_ms": 8945
    }
   },
   {
@@ -379,15 +379,15 @@
    ],
    "comment_id": "18128221468969574",
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 137,
-    "reach": 116,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 138,
+    "reach": 118,
     "likes": 5,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.398,
-    "avg_watch_ms": 9834
+    "skip_rate_3s": 0.403,
+    "avg_watch_ms": 9773
    }
   },
   {
@@ -406,15 +406,15 @@
     "https://www.nbcnews.com/healthmain/myth-busted-you-only-use-10-percent-brain-1c9386687"
    ],
    "stats": {
-    "as_of": "2026-12-14T09:38+09:00",
-    "views": 119,
-    "reach": 66,
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 126,
+    "reach": 108,
     "likes": 3,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.235,
-    "avg_watch_ms": 8231
+    "skip_rate_3s": 0.324,
+    "avg_watch_ms": 8626
    }
   },
   {
@@ -432,7 +432,17 @@
     "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-myths-about-catching-a-cold/",
     "https://www.eurekalert.org/news-releases/715863"
    ],
-   "stats": {}
+   "stats": {
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 133,
+    "reach": 100,
+    "likes": 2,
+    "comments": 1,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate_3s": 0.336,
+    "avg_watch_ms": 9969
+   }
   },
   {
    "number": 19,
@@ -457,19 +467,41 @@
    "hypothesis": "Event hook (shin hit) + REWIND/SLOW replay lowers 3-second drop-off vs v1 episodes, and the save card lifts save rate above 0.",
    "variable": "none (v2 baseline; later A episodes compare to this)",
    "note": "Owner-approved manual post rendered in a separate thread; not built from templates/v2.",
-   "stats": {}
-  }
- ],
- "queue": [
+   "stats": {
+    "as_of": "2026-12-14T10:40+09:00",
+    "views": 2,
+    "reach": 0,
+    "likes": 0,
+    "comments": 1,
+    "saves": 0,
+    "shares": 0,
+    "skip_rate_3s": 0,
+    "avg_watch_ms": 0
+   }
+  },
   {
+   "number": 20,
    "topic": "Why Shaken Soda Explodes",
+   "category": "food_life",
+   "media_id": "18659494936038101",
+   "posted_at": "2026-12-14T11:06:00+09:00",
+   "hook": "Event hook, no title: hand pops a can tab at 0.45 s, foam column arcs onto John; REWIND/SLOW replay; push-in to a can cross-section",
+   "dir": "pixel-science/episodes/ep20",
+   "sources": "Scientific American (Wight, why a shaken soda fizzes more); Live Science (tapping a soda can, 2019 beer-can preprint); IFLScience (Schwarcz, shaking doesn't raise pressure)",
+   "comment_id": "17966125938253364",
+   "v2": true,
    "engine": "C",
    "domain": "food_life",
    "gate": 22,
    "cycle": 1,
    "cycle_pos": 2,
-   "pack": "pixel-science/packs/v2-ep02-soda.md (stage map, labels, SFX, caption parts, hypothesis: length 26 s vs the bruise episode; build it with templates/v2 code, ignore the AI-video prompt text)"
-  },
+   "hypothesis": "Cutting length from 30 s (EP19) to 26 s raises avg watch % vs EP19.",
+   "variable": "length (30 s -> 26 s)",
+   "length_s": 26.0,
+   "stats": {}
+  }
+ ],
+ "queue": [
   {
    "topic": "How Long Is a Day on Other Planets?",
    "engine": "G",
@@ -511,6 +543,26 @@
    "domain": "earth_space",
    "cycle": 1,
    "cycle_pos": 8
+  },
+  {
+   "topic": "Why Ice Cream Gives You Brain Freeze",
+   "engine": "C",
+   "domain": "body",
+   "cycle": 2,
+   "note": "cold on the palate -> vessels constrict then dilate -> pain referred to the forehead; verify order"
+  },
+  {
+   "topic": "How a Scab Heals a Cut",
+   "engine": "A",
+   "domain": "body",
+   "cycle": 2
+  },
+  {
+   "topic": "Why Bread Goes Stale",
+   "engine": "E",
+   "domain": "food_life",
+   "cycle": 2,
+   "note": "starch retrogradation, not just drying; verify"
   }
  ],
  "rotation": {
@@ -535,10 +587,10 @@
    "G": "RANKING LADDER"
   },
   "next": {
-   "engine": "C",
+   "engine": "G",
    "cycle": 1,
-   "cycle_pos": 2,
-   "note": "Cycle 1 #1 (A, How a Bruise Changes Color) is posted separately (~10:25 KST, video PixelScience_v2_EP01, logged in this file by that work). Next hourly episode = C engine, shaken soda. After each v2 episode, set this field to the following slot."
+   "cycle_pos": 3,
+   "note": "After EP20 (C soda). Next = G earth_space: How Long Is a Day on Other Planets? After each v2 episode, set this field to the following slot."
   },
   "cycle1_plan": [
    "A body: How a Bruise Changes Color (posted separately)",
