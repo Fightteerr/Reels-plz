@@ -550,17 +550,31 @@
    "save_rate": 0.0,
    "watch_pct": 0.267,
    "verdict": "가설 틀림: no share; 0 saves; skip 59% (space/abstract hook loses viewers) = failure"
+  },
+  {
+   "number": 22,
+   "topic": "Why Does Your Recorded Voice Sound So Different?",
+   "category": "body",
+   "media_id": "18093719531265790",
+   "posted_at": "2026-12-15T01:50:00+09:00",
+   "hook": "Event hook, no title: voice note plays, thin blue waves hit John, he flinches; REWIND/SLOW; push into the phone speaker, dissolve to split YOU HEAR | MIC HEARS",
+   "dir": "pixel-science/episodes/ep22",
+   "sources": "Scientific American (Hullar, Why does my voice sound so different when recorded); The Conversation/Popular Science (Bhatt 2021)",
+   "comment_id": "17965950951297252",
+   "v2": true,
+   "engine": "F",
+   "domain": "body",
+   "gate": 22,
+   "cycle": 1,
+   "cycle_pos": null,
+   "owner_pick": true,
+   "hypothesis": "Share line shown on screen in the loop (not only in the caption) lifts share rate above EP20/EP21 (0).",
+   "variable": "share line on screen (loop 24-26 s); length 26 s kept",
+   "length_s": 26.0,
+   "stats": {}
   }
  ],
  "queue": [
-  {
-   "topic": "Why Does Your Recorded Voice Sound So Different?",
-   "engine": "F",
-   "domain": "body",
-   "owner_pick": true,
-   "pack": "pixel-science/packs/v2-recorded-voice.md",
-   "note": "Owner pick 2026-12-14 #1 (planned EP22): out of rotation, does not advance rotation.next."
-  },
   {
    "topic": "Why Do You Jolt Awake as You Fall Asleep?",
    "engine": "C",
@@ -660,7 +674,7 @@
    "engine": "D",
    "cycle": 1,
    "cycle_pos": 4,
-   "note": "After EP21 (G). Build the queue in order: EP22 F recorded voice (owner pick, out of rotation), EP23 C hypnic jerk (owner pick, out of rotation), EP24 D ears pop = cycle 1 slot 4, EP25 B atom = slot 5, EP26 D brain freeze (owner pick, out of rotation), then E slot 6 egg white. Owner picks do not advance rotation.next; after EP24 set next to B pos 5, after EP25 set next to E pos 6. Owner picks have pack files."
+   "note": "After EP22 (owner pick F, recorded voice). Next: EP23 C hypnic jerk (owner pick, out of rotation, pack), EP24 D ears pop = cycle 1 slot 4, EP25 B atom = slot 5, EP26 D brain freeze (owner pick), then E slot 6 egg white. Owner picks do not advance rotation.next; after EP24 set next to B pos 5, after EP25 set next to E pos 6. Data 2026-12-15: earth_space G failed (EP21) -> make the cycle-1 #8 ocean G hook start from a relatable object."
   },
   "cycle1_plan": [
    "A body: How a Bruise Changes Color (posted separately)",
