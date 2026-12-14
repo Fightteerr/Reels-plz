@@ -437,48 +437,55 @@
  ],
  "queue": [
   {
-   "topic": "How a Bruise Changes Color",
-   "engine": "A",
-   "domain": "body",
-   "gate": 23,
-   "template_ready": "pixel-science/templates/v2 (built, plan.md has caption/comment/sources)",
-   "cycle": 1,
-   "cycle_pos": 1
-  },
-  {
-   "topic": "Why a shaken soda explodes when you open it",
+   "topic": "Why Shaken Soda Explodes",
    "engine": "C",
-   "domain": "food_life"
+   "domain": "food_life",
+   "gate": 22,
+   "cycle": 1,
+   "cycle_pos": 2,
+   "pack": "pixel-science/packs/v2-ep02-soda.md (stage map, labels, SFX, caption parts, hypothesis: length 26 s vs the bruise episode; build it with templates/v2 code, ignore the AI-video prompt text)"
   },
   {
-   "topic": "Fastest winds on Earth, ranked (breeze to tornado)",
+   "topic": "How Long Is a Day on Other Planets?",
    "engine": "G",
-   "domain": "earth_space"
+   "domain": "earth_space",
+   "cycle": 1,
+   "cycle_pos": 3
   },
   {
-   "topic": "Why your ears pop on a plane",
+   "topic": "Why Your Ears Pop on a Plane",
    "engine": "D",
-   "domain": "body"
+   "domain": "body",
+   "cycle": 1,
+   "cycle_pos": 4
   },
   {
-   "topic": "What's inside a grain of salt (zoom to the crystal)",
+   "topic": "How Small Is an Atom?",
    "engine": "B",
-   "domain": "matter_physics"
+   "domain": "matter_physics",
+   "cycle": 1,
+   "cycle_pos": 5
   },
   {
-   "topic": "Why egg whites turn white when you cook them",
+   "topic": "Why Egg White Turns White When Cooked",
    "engine": "E",
-   "domain": "food_life"
+   "domain": "food_life",
+   "cycle": 1,
+   "cycle_pos": 6
   },
   {
-   "topic": "Sunscreen vs no sunscreen: what UV does to skin",
+   "topic": "What Sunscreen Does to UV",
    "engine": "F",
-   "domain": "body"
+   "domain": "body",
+   "cycle": 1,
+   "cycle_pos": 7
   },
   {
-   "topic": "Spiciest peppers ranked (Scoville ladder)",
+   "topic": "How Deep Does the Ocean Go?",
    "engine": "G",
-   "domain": "food_life"
+   "domain": "earth_space",
+   "cycle": 1,
+   "cycle_pos": 8
   }
  ],
  "rotation": {
@@ -501,7 +508,23 @@
    "E": "TRANSFORM",
    "F": "SPLIT",
    "G": "RANKING LADDER"
-  }
+  },
+  "next": {
+   "engine": "C",
+   "cycle": 1,
+   "cycle_pos": 2,
+   "note": "Cycle 1 #1 (A, How a Bruise Changes Color) is posted separately (~10:25 KST, video PixelScience_v2_EP01, logged in this file by that work). Next hourly episode = C engine, shaken soda. After each v2 episode, set this field to the following slot."
+  },
+  "cycle1_plan": [
+   "A body: How a Bruise Changes Color (posted separately)",
+   "C food_life: Why Shaken Soda Explodes (pack: pixel-science/packs/v2-ep02-soda.md)",
+   "G earth_space: How Long Is a Day on Other Planets?",
+   "D body: Why Your Ears Pop on a Plane",
+   "B matter_physics: How Small Is an Atom?",
+   "E food_life: Why Egg White Turns White When Cooked",
+   "F body: What Sunscreen Does to UV",
+   "G earth_space: How Deep Does the Ocean Go?"
+  ]
  },
  "backlog_pre_v2": [
   {
