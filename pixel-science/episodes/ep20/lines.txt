@@ -1,0 +1,6 @@
+N2-1|Gas hides dissolved in the soda.
+N3-1|Shaking leaves tiny bubble seeds.
+N3-2|Pop it: pressure drops, gas floods in.
+N3-3|Bubbles balloon and drag soda out.
+N4-1|Tapping? Not proven. Wait instead.
+N5-1|Save this.
