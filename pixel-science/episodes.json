@@ -539,14 +539,31 @@
       "domain": "body",
       "owner_pick": true,
       "pack": "pixel-science/packs/v2-recorded-voice.md",
-      "note": "Owner pick 2026-12-14: build this next, out of rotation; then resume rotation.next (D)."
+      "note": "Owner pick 2026-12-14 #1: out of rotation, build first."
+    },
+    {
+      "topic": "Why Do You Jolt Awake as You Fall Asleep?",
+      "engine": "C",
+      "domain": "body",
+      "owner_pick": true,
+      "pack": "pixel-science/packs/v2-hypnic-jerk.md",
+      "note": "Owner pick 2026-12-14 #2: out of rotation, build after the voice episode."
+    },
+    {
+      "topic": "Why Ice Cream Gives You Brain Freeze",
+      "engine": "D",
+      "domain": "body",
+      "owner_pick": true,
+      "cycle": 1,
+      "cycle_pos": 4,
+      "pack": "pixel-science/packs/v2-brain-freeze.md",
+      "note": "Owner pick 2026-12-14 #3: fills cycle 1 slot 4 (D). After it, rotation.next = B (How Small Is an Atom?)."
     },
     {
       "topic": "Why Your Ears Pop on a Plane",
       "engine": "D",
       "domain": "body",
-      "cycle": 1,
-      "cycle_pos": 4
+      "note": "Moved out of cycle 1 slot 4 (brain freeze took it); use in a later D slot."
     },
     {
       "topic": "How Small Is an Atom?",
@@ -575,13 +592,6 @@
       "domain": "earth_space",
       "cycle": 1,
       "cycle_pos": 8
-    },
-    {
-      "topic": "Why Ice Cream Gives You Brain Freeze",
-      "engine": "C",
-      "domain": "body",
-      "cycle": 2,
-      "note": "cold on the palate -> vessels constrict then dilate -> pain referred to the forehead; verify order"
     },
     {
       "topic": "How a Scab Heals a Cut",
@@ -629,7 +639,7 @@
       "engine": "D",
       "cycle": 1,
       "cycle_pos": 4,
-      "note": "After EP21 (G planet days). OWNER PICK FIRST: next run builds the queue[0] owner_pick (F body: recorded voice, pack v2-recorded-voice.md) without advancing rotation; the run after that resumes D body: Why Your Ears Pop on a Plane. After each v2 episode, set this field to the following slot."
+      "note": "After EP21 (G). OWNER PICKS FIRST, in queue order: (1) F recorded voice and (2) C hypnic jerk are out of rotation and do not advance rotation.next; (3) D brain freeze fills cycle 1 slot 4. After brain freeze, set rotation.next to B cycle 1 pos 5 (How Small Is an Atom?). Each owner pick has a pack file."
     },
     "cycle1_plan": [
       "A body: How a Bruise Changes Color (posted separately)",
