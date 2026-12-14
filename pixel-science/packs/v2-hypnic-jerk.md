@@ -1,6 +1,6 @@
 # Pack: Why do you jolt awake right as you fall asleep? (owner pick, 2026-12-14)
 
-엔진 C 도미노 인과 / 도메인 body / 오너 지정, 로테이션 밖 (녹음 목소리 다음 편). 코드 엔진(templates/v2)으로 제작, AI 영상 프롬프트는 쓰지 않음.
+엔진 C 도미노 인과 / 도메인 body / 오너 지정, 로테이션 밖 (녹음 목소리 다음, 예정 EP23). 코드 엔진(templates/v2)으로 제작, AI 영상 프롬프트는 쓰지 않음.
 
 - 가설: "잠들 때 움찔하는 친구"라는 구체적 공유 상대가 있으면 공유율이 오른다.
 - 변수 1개: 공유 문장을 마지막 화면 자막으로 직접 띄운다.
@@ -18,8 +18,8 @@
 잔잔한 밤 앰비언스, 되감기 휙, 경고 블립, 전기 잽, 칩튠.
 
 ## 나레이션 (EN, 정확도 수정본)
-"You're falling asleep, then your whole body jolts. It's called a hypnic jerk. One leading idea: as your muscles relax, your brain misreads it as actually falling, so it fires a wake-up signal to every muscle at once. That jolt may be your brain catching you from a fall that never happened."
-(원인은 확정된 게 아니라 유력한 가설임 → "One leading idea", "may be"로 표현. 제작 시 웹 검색으로 재확인.)
+"You're falling asleep, then your whole body jolts. As your muscles relax, your brain sometimes misreads it as actually falling. So it fires a wake-up signal to every muscle at once. That jolt may be your brain catching you from a fall that never happened."
+(오너 문구 기준. 원인은 유력한 가설이라 마지막 문장만 "may be"로 유지. 제작 시 웹 검색으로 재확인.)
 
 ## 캡션 / 댓글
 - 캡션 훅: Your brain thinks you're falling 😭 (런북 v2 캡션 형식 + Save this before bed + 공유 문구 + 해시태그 #PixelScience #sleep + Source 줄)

@@ -539,7 +539,7 @@
       "domain": "body",
       "owner_pick": true,
       "pack": "pixel-science/packs/v2-recorded-voice.md",
-      "note": "Owner pick 2026-12-14 #1: out of rotation, build first."
+      "note": "Owner pick 2026-12-14 #1 (planned EP22): out of rotation, does not advance rotation.next."
     },
     {
       "topic": "Why Do You Jolt Awake as You Fall Asleep?",
@@ -547,30 +547,31 @@
       "domain": "body",
       "owner_pick": true,
       "pack": "pixel-science/packs/v2-hypnic-jerk.md",
-      "note": "Owner pick 2026-12-14 #2: out of rotation, build after the voice episode."
-    },
-    {
-      "topic": "Why Ice Cream Gives You Brain Freeze",
-      "engine": "D",
-      "domain": "body",
-      "owner_pick": true,
-      "cycle": 1,
-      "cycle_pos": 4,
-      "pack": "pixel-science/packs/v2-brain-freeze.md",
-      "note": "Owner pick 2026-12-14 #3: fills cycle 1 slot 4 (D). After it, rotation.next = B (How Small Is an Atom?)."
+      "note": "Owner pick 2026-12-14 #2 (planned EP23): out of rotation, does not advance rotation.next."
     },
     {
       "topic": "Why Your Ears Pop on a Plane",
       "engine": "D",
       "domain": "body",
-      "note": "Moved out of cycle 1 slot 4 (brain freeze took it); use in a later D slot."
+      "note": "Planned EP24: cycle 1 slot 4 (D), back in rotation after the two owner picks.",
+      "cycle": 1,
+      "cycle_pos": 4
     },
     {
       "topic": "How Small Is an Atom?",
       "engine": "B",
       "domain": "matter_physics",
       "cycle": 1,
-      "cycle_pos": 5
+      "cycle_pos": 5,
+      "note": "Planned EP25: cycle 1 slot 5 (B)."
+    },
+    {
+      "topic": "Why Ice Cream Gives You Brain Freeze",
+      "engine": "D",
+      "domain": "body",
+      "owner_pick": true,
+      "pack": "pixel-science/packs/v2-brain-freeze.md",
+      "note": "Owner pick 2026-12-14 #3 (planned EP26): out of rotation after the atom episode; does not advance rotation.next (stays E slot 6). Domain kept as body (not food_life) so the following E episode (egg white, food_life) does not repeat a domain."
     },
     {
       "topic": "Why Egg White Turns White When Cooked",
@@ -639,7 +640,7 @@
       "engine": "D",
       "cycle": 1,
       "cycle_pos": 4,
-      "note": "After EP21 (G). OWNER PICKS FIRST, in queue order: (1) F recorded voice and (2) C hypnic jerk are out of rotation and do not advance rotation.next; (3) D brain freeze fills cycle 1 slot 4. After brain freeze, set rotation.next to B cycle 1 pos 5 (How Small Is an Atom?). Each owner pick has a pack file."
+      "note": "After EP21 (G). Build the queue in order: EP22 F recorded voice (owner pick, out of rotation), EP23 C hypnic jerk (owner pick, out of rotation), EP24 D ears pop = cycle 1 slot 4, EP25 B atom = slot 5, EP26 D brain freeze (owner pick, out of rotation), then E slot 6 egg white. Owner picks do not advance rotation.next; after EP24 set next to B pos 5, after EP25 set next to E pos 6. Owner picks have pack files."
     },
     "cycle1_plan": [
       "A body: How a Bruise Changes Color (posted separately)",

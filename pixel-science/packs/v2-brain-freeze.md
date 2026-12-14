@@ -1,6 +1,6 @@
 # Pack: Why does ice cream give you brain freeze? (owner pick, 2026-12-14)
 
-엔진 D 단면 해부 / 도메인 body / 사이클 1 4번 D 슬롯을 이 편이 채움 (귀 먹먹함은 뒤로). 코드 엔진(templates/v2)으로 제작, AI 영상 프롬프트는 쓰지 않음.
+엔진 D 단면 해부 / 도메인 body / 오너 지정, 로테이션 밖 (원자 크기 다음, 예정 EP26). 코드 엔진(templates/v2)으로 제작, AI 영상 프롬프트는 쓰지 않음.
 
 - 가설: "아이스크림 빨리 먹는 친구"라는 구체적 공유 상대가 있으면 공유율이 오른다.
 - 변수 1개: 페이오프(머리 띵한 순간)를 20초까지 늦추고 단면도로 보여준다.
@@ -18,8 +18,8 @@
 한 입 크런치, 되감기 휙, 서리 크래클, 통증 잽, 칩튠.
 
 ## 나레이션 (EN, 정확도 수정본)
-"Brain freeze is not your brain freezing. Cold hits the roof of your mouth, and blood vessels there react fast, squeezing then swelling. A nerve carries that pain signal toward your forehead, so it feels like your brain hurts. Eat slower, or press your tongue to the roof of your mouth to warm it up."
-(원문 "Slow down, and it never happens"는 과장 → 수정. 신경 = 삼차신경. 제작 시 웹 검색으로 재확인.)
+"Brain freeze is not your brain freezing. Cold hits the roof of your mouth, and blood vessels there react fast, squeezing then swelling. Pain signals rush to your forehead, so it feels like your brain hurts. Eat it slower, and it is much less likely to hit."
+(오너 수정본. 제작 시 웹 검색으로 재확인.)
 
 ## 캡션 / 댓글
 - 캡션 훅: Your brain is not freezing 🧊 (런북 v2 캡션 형식 + Save this before your next ice cream + 공유 문구 + 해시태그 #PixelScience #icecream + Source 줄)
