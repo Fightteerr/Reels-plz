@@ -1,0 +1,7 @@
+N2-1|A day is one spin.
+N3-1|Jupiter: about ten hours.
+N3-2|Mars: about twenty-five, almost ours.
+N3-3|Mercury: about fifty-nine Earth days.
+N3-4|Venus: two hundred forty-three days.
+N4-1|Longer than its year!
+N4-2|And its Sun rises in the west.
