@@ -1,0 +1,5 @@
+N2-1|You hear yourself two ways.
+N3-1|Through the air, like everyone else.
+N3-2|And through your skull bones, which boost the deep tones.
+N3-3|A mic only catches the air, so you sound thinner.
+N4-1|Same voice. Different path.
