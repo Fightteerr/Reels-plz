@@ -534,6 +534,14 @@
   ],
   "queue": [
     {
+      "topic": "Why Does Your Recorded Voice Sound So Different?",
+      "engine": "F",
+      "domain": "body",
+      "owner_pick": true,
+      "pack": "pixel-science/packs/v2-recorded-voice.md",
+      "note": "Owner pick 2026-12-14: build this next, out of rotation; then resume rotation.next (D)."
+    },
+    {
       "topic": "Why Your Ears Pop on a Plane",
       "engine": "D",
       "domain": "body",
@@ -621,7 +629,7 @@
       "engine": "D",
       "cycle": 1,
       "cycle_pos": 4,
-      "note": "After EP21 (G planet days). Next = D body: Why Your Ears Pop on a Plane. After each v2 episode, set this field to the following slot."
+      "note": "After EP21 (G planet days). OWNER PICK FIRST: next run builds the queue[0] owner_pick (F body: recorded voice, pack v2-recorded-voice.md) without advancing rotation; the run after that resumes D body: Why Your Ears Pop on a Plane. After each v2 episode, set this field to the following slot."
     },
     "cycle1_plan": [
       "A body: How a Bruise Changes Color (posted separately)",
