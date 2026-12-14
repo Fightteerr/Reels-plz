@@ -437,9 +437,73 @@
  ],
  "queue": [
   {
-   "topic": "Why do your ears pop on a plane?",
-   "category": "body"
+   "topic": "How a Bruise Changes Color",
+   "engine": "A",
+   "domain": "body",
+   "gate": 23,
+   "template_ready": "pixel-science/templates/v2 (built, plan.md has caption/comment/sources)",
+   "cycle": 1,
+   "cycle_pos": 1
   },
+  {
+   "topic": "Why a shaken soda explodes when you open it",
+   "engine": "C",
+   "domain": "food_life"
+  },
+  {
+   "topic": "Fastest winds on Earth, ranked (breeze to tornado)",
+   "engine": "G",
+   "domain": "earth_space"
+  },
+  {
+   "topic": "Why your ears pop on a plane",
+   "engine": "D",
+   "domain": "body"
+  },
+  {
+   "topic": "What's inside a grain of salt (zoom to the crystal)",
+   "engine": "B",
+   "domain": "matter_physics"
+  },
+  {
+   "topic": "Why egg whites turn white when you cook them",
+   "engine": "E",
+   "domain": "food_life"
+  },
+  {
+   "topic": "Sunscreen vs no sunscreen: what UV does to skin",
+   "engine": "F",
+   "domain": "body"
+  },
+  {
+   "topic": "Spiciest peppers ranked (Scoville ladder)",
+   "engine": "G",
+   "domain": "food_life"
+  }
+ ],
+ "rotation": {
+  "order": [
+   "A",
+   "C",
+   "G",
+   "D",
+   "B",
+   "E",
+   "F",
+   "G"
+  ],
+  "note": "v2.1 fixed engine rotation (one cycle = 8 v2 episodes, G max 2 per cycle, no engine or domain twice in a row). Next engine = the one after the last v2 episode's cycle_pos. Adjust only after a full cycle's data (engine scorecard in learnings.md).",
+  "engines": {
+   "A": "TIME-LAPSE",
+   "B": "ZOOM",
+   "C": "CHAIN",
+   "D": "CUTAWAY",
+   "E": "TRANSFORM",
+   "F": "SPLIT",
+   "G": "RANKING LADDER"
+  }
+ },
+ "backlog_pre_v2": [
   {
    "topic": "Why does a cut apple turn brown?",
    "category": "food"
