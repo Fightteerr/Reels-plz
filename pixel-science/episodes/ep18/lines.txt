@@ -1,0 +1,9 @@
+N1-1|Wet hair gives you a cold? Nope. Myth.
+N2-1|Colds come from viruses, not water.
+N2-2|No virus, no cold. Wet hair just makes you feel chilly.
+N3-1|But here's the twist.
+N3-2|In one study, people put their feet in ice water for twenty minutes.
+N4-1|Twenty-nine percent got cold symptoms, versus nine percent without.
+N4-2|Chill shrinks blood vessels in your nose, so a virus already there can win.
+N5-1|So dry off when you're freezing.
+N5-2|Save this for your next trivia night.
