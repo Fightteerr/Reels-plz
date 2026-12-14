@@ -416,13 +416,26 @@
     "skip_rate_3s": 0.235,
     "avg_watch_ms": 8231
    }
+  },
+  {
+   "number": 18,
+   "topic": "Does going out with wet hair give you a cold? (myth)",
+   "category": "myth",
+   "media_id": "18582216943072023",
+   "posted_at": "2026-12-14T09:46:00+09:00",
+   "hook": "Wet-haired person shivering in snow, hair dripping from frame 0 + COLD RISK 0->100%? counter by 0.45 s; 'NOPE: MYTH!' stamp at ~1.4 s; viruses not water; 'NO VIRUS = NO COLD / JUST CHILLY'; second loop 'the twist' (~8 s): feet in ice water + 20 MIN timer, 29% vs 9% bars (Cardiff 2005), nose blood vessel shrinks and a sleeping virus wakes and wins (~16-20 s); SAVE card with practical rule 'CHILLED? DRY OFF'. 25.2 s",
+   "dir": "pixel-science/episodes/ep18",
+   "comment_id": "17980801334936673",
+   "length_s": 25.2,
+   "sources": [
+    "https://newsnetwork.mayoclinic.org/discussion/can-wet-hair-make-you-sick/",
+    "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-myths-about-catching-a-cold/",
+    "https://www.eurekalert.org/news-releases/715863"
+   ],
+   "stats": {}
   }
  ],
  "queue": [
-  {
-   "topic": "Does going out with wet hair give you a cold? (myth)",
-   "category": "myth"
-  },
   {
    "topic": "Why do your ears pop on a plane?",
    "category": "body"
