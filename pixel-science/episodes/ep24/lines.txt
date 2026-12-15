@@ -1,0 +1,5 @@
+N1|Between two walls: empty space. Heat can't cross.
+N2|Mirror walls bounce heat rays back in.
+N3|A tight stopper traps the warm air.
+N4|So it stays hot for hours. Cold too.
+N5|Save the three layers.
