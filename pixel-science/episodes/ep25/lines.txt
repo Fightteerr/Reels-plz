@@ -1,0 +1,5 @@
+N1|One grain of salt is a tiny cube.
+N2|Inside, sodium and chlorine ions alternate in a grid.
+N3|Each atom is mostly empty space.
+N4|One grain holds about a billion billion atoms.
+N5|Save the zoom map.
