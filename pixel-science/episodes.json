@@ -468,15 +468,13 @@
    "variable": "none (v2 baseline; later A episodes compare to this)",
    "note": "Owner-approved manual post rendered in a separate thread; not built from templates/v2.",
    "stats": {
-    "as_of": "2026-12-15T17:40+09:00",
+    "as_of": "2026-12-16T01:40+09:00",
     "views": 1449,
     "reach": 1247,
     "likes": 48,
     "comments": 1,
     "saves": 5,
     "shares": 1,
-    "skip_rate_3s": 0.354,
-    "avg_watch_ms": 10551,
     "avg_watch_s": 10.5,
     "skip_rate": 0.354
    },
@@ -505,15 +503,13 @@
    "variable": "length (30 s -> 26 s)",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-15T17:40+09:00",
+    "as_of": "2026-12-16T01:40+09:00",
     "views": 1237,
     "reach": 1067,
     "likes": 9,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.422,
-    "avg_watch_ms": 8689,
     "avg_watch_s": 8.7,
     "skip_rate": 0.422
    },
@@ -542,15 +538,13 @@
    "variable": "none (first G baseline; 26 s length, event hook, one label per stage kept from EP20)",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-15T17:40+09:00",
+    "as_of": "2026-12-16T01:40+09:00",
     "views": 282,
     "reach": 242,
     "likes": 11,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.594,
-    "avg_watch_ms": 7070,
     "avg_watch_s": 7.0,
     "skip_rate": 0.594
    },
@@ -580,17 +574,15 @@
    "variable": "share line on screen (loop 24-26 s); length 26 s kept",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-15T17:40+09:00",
-    "views": 127,
-    "reach": 110,
+    "as_of": "2026-12-16T01:40+09:00",
+    "views": 130,
+    "reach": 113,
     "likes": 5,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "skip_rate_3s": 0.6,
-    "avg_watch_ms": 7275,
-    "avg_watch_s": 7.2,
-    "skip_rate": 0.6
+    "avg_watch_s": 7.3,
+    "skip_rate": 0.593
    },
    "share_rate": 0.0,
    "save_rate": 0.0,
@@ -618,18 +610,19 @@
    "variable": "hook type (no-text event hook -> event hook + one word FALLING?!); 26 s, 3 stages, one label at a time, share line in caption only kept from EP20",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-15T17:40+09:00",
-    "views": 161,
-    "reach": 131,
+    "as_of": "2026-12-16T01:40+09:00",
+    "views": 166,
+    "reach": 136,
     "likes": 7,
+    "comments": 1,
     "saves": 1,
     "shares": 0,
-    "avg_watch_s": 10.7,
-    "skip_rate": 0.465
+    "avg_watch_s": 10.5,
+    "skip_rate": 0.47
    },
    "share_rate": 0.0,
-   "save_rate": 0.0062,
-   "watch_pct": 0.41,
+   "save_rate": 0.006,
+   "watch_pct": 0.4,
    "verdict": "부분 맞음: 스킵 46.5% (EP21/22 ~60%보다 낮음, EP20 42%보다는 높음), 저장 1 (0.62%), 공유 0. 훅 한 단어 유지."
   },
   {
@@ -653,18 +646,49 @@
    "sources": [
     "Explain That Stuff, Vacuum flasks",
     "HowStuffWorks, How Thermoses Work"
+   ],
+   "stats": {
+    "as_of": "2026-12-16T01:40+09:00",
+    "views": 179,
+    "reach": 155,
+    "likes": 2,
+    "comments": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_s": 9.0,
+    "skip_rate": 0.387
+   },
+   "share_rate": 0.0,
+   "save_rate": 0.0,
+   "watch_pct": 0.35,
+   "verdict": "가설 맞음(스킵 38.7% <= 46.5%, EP21/22 ~60%보다 낮음) but 공유 0·저장 0 = 실패 (조회 179, 시청 35%)"
+  },
+  {
+   "number": 25,
+   "topic": "How Small Is an Atom?",
+   "category": "matter_physics",
+   "media_id": "18120919169601342",
+   "posted_at": "2026-12-16T01:46+09:00",
+   "hook": "Salt shaker over fries, hero grain lands + bounces at 0.45 s + hook word HOW SMALL?!; REWIND/SLOW; push into the grain -> cube -> Na/Cl grid -> one atom",
+   "dir": "pixel-science/episodes/ep25",
+   "comment_id": "18117042542339042",
+   "length_s": 26.0,
+   "v2": true,
+   "engine": "B",
+   "domain": "matter_physics",
+   "gate": 20,
+   "cycle": 1,
+   "cycle_pos": 5,
+   "hypothesis": "Starting an abstract topic (atom) from a hand-held object (a salt grain) keeps 3-s skip at or below EP24's 38.7%, well under EP21's abstract-space 59%.",
+   "variable": "none (first B baseline; 26 s, hook word, 3 stages, one label at a time, share line in caption only kept from EP24)",
+   "sources": [
+    "PhysLink Ask the Experts #342",
+    "Chemguide, Ionic structures",
+    "OpenStax Astronomy 1.8"
    ]
   }
  ],
  "queue": [
-  {
-   "topic": "How Small Is an Atom?",
-   "engine": "B",
-   "domain": "matter_physics",
-   "cycle": 1,
-   "cycle_pos": 5,
-   "note": "Planned EP25: cycle 1 slot 5 (B)."
-  },
   {
    "topic": "Why Ice Cream Gives You Brain Freeze",
    "engine": "D",
@@ -734,6 +758,20 @@
    "domain": "food_life",
    "cycle": 2,
    "note": "freezing from the outside in pushes dissolved air to the centre; verify"
+  },
+  {
+   "topic": "How Thin Is a Soap Bubble?",
+   "engine": "B",
+   "domain": "matter_physics",
+   "cycle": 2,
+   "note": "start from blowing a bubble (hand-held hook); film thickness ~ hundreds of nm, colours from interference; verify"
+  },
+  {
+   "topic": "What Happens When You Crack Your Knuckles?",
+   "engine": "C",
+   "domain": "body",
+   "cycle": 2,
+   "note": "joint cavitation bubble; refractory ~20 min; no medical advice; verify"
   }
  ],
  "rotation": {
@@ -758,10 +796,10 @@
    "G": "RANKING LADDER"
   },
   "next": {
-   "engine": "B",
+   "engine": "E",
    "cycle": 1,
-   "cycle_pos": 5,
-   "note": "After EP24 (D thermos, food_life, posted 2026-12-15 17:45 KST). Next: EP25 B atom (matter_physics) = slot 5, then EP26 D brain freeze (owner pick, does not advance), then E slot 6 egg white. Hook word on screen is the default since EP23 (skip 60% -> 46.5%)."
+   "cycle_pos": 6,
+   "note": "After EP25 (B atom, matter_physics, posted 2026-12-16 01:46 KST). Next run: EP26 D brain freeze (owner pick, body, does not advance), then E slot 6 egg white (food_life). Hook word on screen is the default since EP23."
   },
   "cycle1_plan": [
    "A body: How a Bruise Changes Color (posted separately)",
