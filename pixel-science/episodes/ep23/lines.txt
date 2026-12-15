@@ -1,0 +1,6 @@
+N1|As you drift off, your muscles relax.
+N2|Your brain may misread that as falling.
+N3|So it fires a wake-up signal.
+N4|Every muscle jolts at once.
+N5|Most people get these. Usually harmless.
+N6|Save the chain.
