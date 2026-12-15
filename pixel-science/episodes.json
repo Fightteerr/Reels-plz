@@ -588,17 +588,31 @@
       "save_rate": 0.0,
       "watch_pct": 0.28,
       "verdict": "가설 틀림: on-screen share line gave 0 shares (and 0 saves) at ~8 h; skip 60%, watch 28%, 127 views = failure"
+    },
+    {
+      "number": 23,
+      "topic": "Why Do You Jolt Awake as You Fall Asleep?",
+      "category": "body",
+      "media_id": "18091456763310731",
+      "posted_at": "2026-12-15T09:50:00+09:00",
+      "hook": "Sleeper in bed jolts at 0.45 s (shock lines, eyes snap open) + one hook word FALLING?! on screen; REWIND/SLOW replay",
+      "dir": "pixel-science/episodes/ep23",
+      "sources": "Live Science, Why Do People 'Twitch' When Falling Asleep?",
+      "comment_id": "18131536355296641",
+      "v2": true,
+      "engine": "C",
+      "domain": "body",
+      "gate": 22,
+      "cycle": 1,
+      "cycle_pos": null,
+      "owner_pick": true,
+      "hypothesis": "One hook word on screen at the jolt (FALLING?!) lowers 3-s skip vs EP21/EP22 (~60%) and EP20 (42%).",
+      "variable": "hook type (no-text event hook -> event hook + one word FALLING?!); 26 s, 3 stages, one label at a time, share line in caption only kept from EP20",
+      "length_s": 26.0,
+      "stats": {}
     }
   ],
   "queue": [
-    {
-      "topic": "Why Do You Jolt Awake as You Fall Asleep?",
-      "engine": "C",
-      "domain": "body",
-      "owner_pick": true,
-      "pack": "pixel-science/packs/v2-hypnic-jerk.md",
-      "note": "Owner pick 2026-12-14 #2 (planned EP23): out of rotation, does not advance rotation.next."
-    },
     {
       "topic": "Why Your Ears Pop on a Plane",
       "engine": "D",
@@ -663,6 +677,13 @@
       "domain": "body",
       "cycle": 2,
       "note": "capsaicin -> TRPV1 heat receptors -> burning signal; verify, no medical advice"
+    },
+    {
+      "topic": "Why You Get a Side Stitch When Running",
+      "engine": "C",
+      "domain": "body",
+      "cycle": 2,
+      "note": "exercise-related transient abdominal pain; cause still debated (diaphragm/peritoneum irritation) -> verify, keep hedged"
     }
   ],
   "rotation": {
@@ -690,7 +711,7 @@
       "engine": "D",
       "cycle": 1,
       "cycle_pos": 4,
-      "note": "After EP22 (owner pick F, recorded voice). Next: EP23 C hypnic jerk (owner pick, out of rotation, pack), EP24 D ears pop = cycle 1 slot 4, EP25 B atom = slot 5, EP26 D brain freeze (owner pick), then E slot 6 egg white. Owner picks do not advance rotation.next; after EP24 set next to B pos 5, after EP25 set next to E pos 6. Data 2026-12-15: earth_space G failed (EP21) -> make the cycle-1 #8 ocean G hook start from a relatable object."
+      "note": "After EP23 (owner pick C hypnic jerk, posted 2026-12-15 09:50 KST). Next: EP24 D ears pop = cycle 1 slot 4, EP25 B atom = slot 5, EP26 D brain freeze (owner pick), then E slot 6 egg white. Owner picks do not advance rotation.next; after EP24 set next to B pos 5, after EP25 set next to E pos 6. Data 2026-12-15 09:40 KST: EP21+EP22 both ~60% 3-s skip -> hook is the weak point; EP23 tests a one-word hook text."
     },
     "cycle1_plan": [
       "A body: How a Bruise Changes Color (posted separately)",
