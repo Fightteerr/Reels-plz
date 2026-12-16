@@ -433,7 +433,7 @@
     "https://www.eurekalert.org/news-releases/715863"
    ],
    "stats": {
-    "as_of": "2026-12-16T09:40+09:00",
+    "as_of": "2026-12-16T17:38+09:00",
     "views": 1572,
     "reach": 1216,
     "likes": 24,
@@ -468,7 +468,7 @@
    "variable": "none (v2 baseline; later A episodes compare to this)",
    "note": "Owner-approved manual post rendered in a separate thread; not built from templates/v2.",
    "stats": {
-    "as_of": "2026-12-16T09:40+09:00",
+    "as_of": "2026-12-16T17:38+09:00",
     "views": 1449,
     "reach": 1247,
     "likes": 48,
@@ -503,15 +503,15 @@
    "variable": "length (30 s -> 26 s)",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-16T09:40+09:00",
-    "views": 1237,
-    "reach": 1067,
+    "as_of": "2026-12-16T17:38+09:00",
+    "views": 1241,
+    "reach": 1070,
     "likes": 9,
     "comments": 1,
     "saves": 0,
     "shares": 0,
     "avg_watch_s": 8.7,
-    "skip_rate": 0.422
+    "skip_rate": 0.423
    },
    "share_rate": 0.0,
    "save_rate": 0.0,
@@ -538,7 +538,7 @@
    "variable": "none (first G baseline; 26 s length, event hook, one label per stage kept from EP20)",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-16T09:40+09:00",
+    "as_of": "2026-12-16T17:38+09:00",
     "views": 282,
     "reach": 242,
     "likes": 11,
@@ -574,19 +574,19 @@
    "variable": "share line on screen (loop 24-26 s); length 26 s kept",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-16T09:40+09:00",
-    "views": 130,
-    "reach": 113,
-    "likes": 5,
+    "as_of": "2026-12-16T17:38+09:00",
+    "views": 132,
+    "reach": 114,
+    "likes": 6,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "avg_watch_s": 7.2,
-    "skip_rate": 0.593
+    "avg_watch_s": 7.5,
+    "skip_rate": 0.588
    },
    "share_rate": 0.0,
    "save_rate": 0.0,
-   "watch_pct": 0.28,
+   "watch_pct": 0.29,
    "verdict": "가설 틀림: on-screen share line gave 0 shares (and 0 saves) at ~8 h; skip 60%, watch 28%, 127 views = failure"
   },
   {
@@ -610,18 +610,18 @@
    "variable": "hook type (no-text event hook -> event hook + one word FALLING?!); 26 s, 3 stages, one label at a time, share line in caption only kept from EP20",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-16T09:40+09:00",
-    "views": 169,
-    "reach": 139,
-    "likes": 7,
+    "as_of": "2026-12-16T17:38+09:00",
+    "views": 171,
+    "reach": 140,
+    "likes": 8,
     "comments": 1,
     "saves": 1,
     "shares": 0,
-    "avg_watch_s": 10.5,
-    "skip_rate": 0.467
+    "avg_watch_s": 10.6,
+    "skip_rate": 0.464
    },
    "share_rate": 0.0,
-   "save_rate": 0.0059,
+   "save_rate": 0.0058,
    "watch_pct": 0.41,
    "verdict": "부분 맞음: 스킵 46.5% (EP21/22 ~60%보다 낮음, EP20 42%보다는 높음), 저장 1 (0.62%), 공유 0. 훅 한 단어 유지."
   },
@@ -648,15 +648,15 @@
     "HowStuffWorks, How Thermoses Work"
    ],
    "stats": {
-    "as_of": "2026-12-16T09:40+09:00",
-    "views": 195,
-    "reach": 169,
-    "likes": 4,
+    "as_of": "2026-12-16T17:38+09:00",
+    "views": 213,
+    "reach": 184,
+    "likes": 5,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "avg_watch_s": 9.0,
-    "skip_rate": 0.373
+    "avg_watch_s": 9.1,
+    "skip_rate": 0.348
    },
    "share_rate": 0.0,
    "save_rate": 0.0,
@@ -687,19 +687,19 @@
     "OpenStax Astronomy 1.8"
    ],
    "stats": {
-    "as_of": "2026-12-16T09:40+09:00",
-    "views": 140,
-    "reach": 119,
-    "likes": 3,
+    "as_of": "2026-12-16T17:38+09:00",
+    "views": 158,
+    "reach": 133,
+    "likes": 5,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "avg_watch_s": 8.2,
-    "skip_rate": 0.425
+    "avg_watch_s": 8.1,
+    "skip_rate": 0.437
    },
    "share_rate": 0.0,
    "save_rate": 0.0,
-   "watch_pct": 0.32,
+   "watch_pct": 0.31,
    "verdict": "실패: 공유 0·저장 0 (조회 140, 스킵 42.5%, 시청 32%). B 기준편 - 원자처럼 추상 주제는 손에 쥔 물건 훅으로도 저장/공유 안 나옴"
   },
   {
@@ -723,21 +723,45 @@
     "https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
     "https://www.houstonmethodist.org/blog/articles/2020/jun/what-causes-brain-freeze/"
    ],
-   "stats": null,
-   "share_rate": null,
-   "save_rate": null,
-   "watch_pct": null,
-   "verdict": null
+   "stats": {
+    "as_of": "2026-12-16T17:38+09:00",
+    "views": 137,
+    "reach": 121,
+    "likes": 6,
+    "comments": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_s": 8.2,
+    "skip_rate": 0.454
+   },
+   "share_rate": 0.0,
+   "save_rate": 0.0,
+   "watch_pct": 0.32,
+   "verdict": "가설 틀림: 페이오프 19.5 s로 늦춰도 시청률 32% (EP24 35%), 스킵 45%, 공유 0·저장 0 = 실패. 페이오프 시점은 레버가 아님 -> D 다음 편은 17 s로 복귀",
+   "length_s": 26.0
+  },
+  {
+   "number": 27,
+   "topic": "Why Egg White Turns White When Cooked",
+   "category": "food_life",
+   "media_id": "18127987967284185",
+   "posted_at": "2026-12-16T17:43+09:00",
+   "hook": "Egg already dropping into a hot pan at frame 0, SPLAT + sizzle at 0.45 s + hook word CLEAR TO / WHITE?!; REWIND/SLOW; push into the clear white -> molecule view",
+   "dir": "pixel-science/episodes/ep27",
+   "sources": "NC State University News, Why do egg whites turn white when you cook them? (2019)",
+   "comment_id": "18139805938676142",
+   "length_s": 26.0,
+   "v2": true,
+   "engine": "E",
+   "domain": "food_life",
+   "gate": 21,
+   "cycle": 1,
+   "cycle_pos": 6,
+   "hypothesis": "보이는 색 변화(투명->흰색)를 '지금 몇 단계?' 가이드로 보여주면 저장이 생기고 스킵이 40% 아래로 내려간다",
+   "variable": "none (first E baseline; 26 s, 3 stages, one label at a time, hook word, caption-only share kept from EP26)"
   }
  ],
  "queue": [
-  {
-   "topic": "Why Egg White Turns White When Cooked",
-   "engine": "E",
-   "domain": "food_life",
-   "cycle": 1,
-   "cycle_pos": 6
-  },
   {
    "topic": "Why Your Ears Pop on a Plane",
    "engine": "D",
@@ -813,6 +837,20 @@
    "domain": "body",
    "cycle": 2,
    "note": "nerve-controlled vessel constriction, not water soaking in; verify; personal-check guide angle (saves)"
+  },
+  {
+   "topic": "Why Toast Turns Brown",
+   "engine": "E",
+   "domain": "food_life",
+   "cycle": 2,
+   "note": "Maillard reaction stages pale -> golden -> brown -> black; doneness guide angle (saves); verify temps"
+  },
+  {
+   "topic": "Why Avocados and Apples Turn Brown",
+   "engine": "A",
+   "domain": "food_life",
+   "cycle": 2,
+   "note": "enzymatic browning time-lapse, minutes; practical 'lemon juice slows it' save rule; verify"
   }
  ],
  "rotation": {
@@ -837,10 +875,10 @@
    "G": "RANKING LADDER"
   },
   "next": {
-   "engine": "E",
+   "engine": "F",
    "cycle": 1,
-   "cycle_pos": 6,
-   "note": "After EP26 (owner pick D brain freeze, body, posted 2026-12-16 09:58 KST). Next run: E slot 6 egg white (food_life). Hook word on screen is the default since EP23."
+   "cycle_pos": 7,
+   "note": "After EP27 (E egg white, food_life, posted 2026-12-16T17:43+09:00). Next run: F slot 7 What Sunscreen Does to UV (body). Hook word on screen is the default since EP23; payoff back at ~17 s (EP26 lesson)."
   },
   "cycle1_plan": [
    "A body: How a Bruise Changes Color (posted separately)",
