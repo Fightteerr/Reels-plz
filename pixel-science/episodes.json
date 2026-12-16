@@ -774,6 +774,32 @@
       "save_rate": 0.0,
       "watch_pct": 0.4,
       "verdict": "부분 맞음/실패: 조회 1262 (EP21 이후 첫 1k+), 스킵 33% (v2 최저), 시청 40%, 그러나 공유 0·저장 0 = 규칙상 실패. 익힘 가이드만으로는 저장이 안 나옴"
+    },
+    {
+      "number": 28,
+      "topic": "What Sunscreen Does to UV",
+      "category": "body",
+      "media_id": "18103876688386699",
+      "posted_at": "2026-12-17T01:47+09:00",
+      "hook": "sunscreen bottle squeezed onto a forearm at frame 0, SPLAT at 0.45 s + number hook 'SPF 30 = 97%?!'",
+      "sources": [
+        "American Cancer Society: How to Use Sunscreen",
+        "Skin Cancer Foundation: Sunscreen & Your Skin",
+        "Scientific American: Experts explain how sunscreen really works"
+      ],
+      "v2": true,
+      "engine": "F",
+      "domain": "body",
+      "gate": 20,
+      "cycle": 1,
+      "cycle_pos": 7,
+      "hypothesis": "A number hook (SPF 30 = 97%?!) instead of a word lowers 3-s skip below EP27 (33%) / EP24 (35%) and earns saves.",
+      "variable": "hook type (event + word -> event + number); 26 s, 3 stages, one label at a time, payoff 17 s, caption-only share kept from EP27",
+      "stats": null,
+      "share_rate": null,
+      "save_rate": null,
+      "watch_pct": null,
+      "verdict": null
     }
   ],
   "queue": [
@@ -783,13 +809,6 @@
       "domain": "body",
       "cycle": 2,
       "note": "Moved from cycle 1 slot 4 (EP23 was body, domain rule). Use as the cycle-2 D slot."
-    },
-    {
-      "topic": "What Sunscreen Does to UV",
-      "engine": "F",
-      "domain": "body",
-      "cycle": 1,
-      "cycle_pos": 7
     },
     {
       "topic": "How Deep Does the Ocean Go?",
@@ -866,6 +885,20 @@
       "domain": "food_life",
       "cycle": 2,
       "note": "enzymatic browning time-lapse, minutes; practical 'lemon juice slows it' save rule; verify"
+    },
+    {
+      "topic": "Why Your Lips Get Chapped in Winter",
+      "engine": "A",
+      "domain": "body",
+      "cycle": 2,
+      "note": "time-lapse of lip skin drying (no oil glands, licking speeds evaporation); practical save rule; verify"
+    },
+    {
+      "topic": "Why Onions Make You Cry",
+      "engine": "C",
+      "domain": "food_life",
+      "cycle": 2,
+      "note": "cutting -> enzyme -> syn-propanethial-S-oxide gas -> eye nerves -> tears; object hook (knife on onion); verify"
     }
   ],
   "rotation": {
@@ -890,10 +923,10 @@
       "G": "RANKING LADDER"
     },
     "next": {
-      "engine": "F",
+      "engine": "G",
       "cycle": 1,
-      "cycle_pos": 7,
-      "note": "After EP27 (E egg white, food_life, posted 2026-12-16T17:43+09:00). Next run: F slot 7 What Sunscreen Does to UV (body). Hook word on screen is the default since EP23; payoff back at ~17 s (EP26 lesson)."
+      "cycle_pos": 8,
+      "note": "After EP28 (F sunscreen, body, posted 2026-12-17T01:47+09:00). Next run: G slot 8 How Deep Does the Ocean Go? (earth_space) - start from a hand-held/everyday object hook (EP21 lesson); after it, cycle 1 is complete -> write the engine scorecard once its data is in."
     },
     "cycle1_plan": [
       "A body: How a Bruise Changes Color (posted separately)",
