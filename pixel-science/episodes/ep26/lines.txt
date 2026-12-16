@@ -1,0 +1,5 @@
+N1|Cold hits the roof of your mouth.
+N2|Blood vessels there squeeze, then swell fast.
+N3|A face nerve sends the pain signal up.
+N4|So your forehead hurts, not your brain.
+N5|Eat slower to dodge it.
