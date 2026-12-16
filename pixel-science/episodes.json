@@ -433,15 +433,15 @@
     "https://www.eurekalert.org/news-releases/715863"
    ],
    "stats": {
-    "as_of": "2026-12-15T09:40+09:00",
-    "views": 1566,
-    "reach": 1214,
+    "as_of": "2026-12-16T09:40+09:00",
+    "views": 1572,
+    "reach": 1216,
     "likes": 24,
     "comments": 1,
     "saves": 2,
     "shares": 1,
-    "skip_rate_3s": 0.339,
-    "avg_watch_ms": 10896
+    "avg_watch_s": 10.9,
+    "skip_rate": 0.341
    }
   },
   {
@@ -468,7 +468,7 @@
    "variable": "none (v2 baseline; later A episodes compare to this)",
    "note": "Owner-approved manual post rendered in a separate thread; not built from templates/v2.",
    "stats": {
-    "as_of": "2026-12-16T01:40+09:00",
+    "as_of": "2026-12-16T09:40+09:00",
     "views": 1449,
     "reach": 1247,
     "likes": 48,
@@ -503,7 +503,7 @@
    "variable": "length (30 s -> 26 s)",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-16T01:40+09:00",
+    "as_of": "2026-12-16T09:40+09:00",
     "views": 1237,
     "reach": 1067,
     "likes": 9,
@@ -538,7 +538,7 @@
    "variable": "none (first G baseline; 26 s length, event hook, one label per stage kept from EP20)",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-16T01:40+09:00",
+    "as_of": "2026-12-16T09:40+09:00",
     "views": 282,
     "reach": 242,
     "likes": 11,
@@ -574,14 +574,14 @@
    "variable": "share line on screen (loop 24-26 s); length 26 s kept",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-16T01:40+09:00",
+    "as_of": "2026-12-16T09:40+09:00",
     "views": 130,
     "reach": 113,
     "likes": 5,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "avg_watch_s": 7.3,
+    "avg_watch_s": 7.2,
     "skip_rate": 0.593
    },
    "share_rate": 0.0,
@@ -610,19 +610,19 @@
    "variable": "hook type (no-text event hook -> event hook + one word FALLING?!); 26 s, 3 stages, one label at a time, share line in caption only kept from EP20",
    "length_s": 26.0,
    "stats": {
-    "as_of": "2026-12-16T01:40+09:00",
-    "views": 166,
-    "reach": 136,
+    "as_of": "2026-12-16T09:40+09:00",
+    "views": 169,
+    "reach": 139,
     "likes": 7,
     "comments": 1,
     "saves": 1,
     "shares": 0,
     "avg_watch_s": 10.5,
-    "skip_rate": 0.47
+    "skip_rate": 0.467
    },
    "share_rate": 0.0,
-   "save_rate": 0.006,
-   "watch_pct": 0.4,
+   "save_rate": 0.0059,
+   "watch_pct": 0.41,
    "verdict": "부분 맞음: 스킵 46.5% (EP21/22 ~60%보다 낮음, EP20 42%보다는 높음), 저장 1 (0.62%), 공유 0. 훅 한 단어 유지."
   },
   {
@@ -648,15 +648,15 @@
     "HowStuffWorks, How Thermoses Work"
    ],
    "stats": {
-    "as_of": "2026-12-16T01:40+09:00",
-    "views": 179,
-    "reach": 155,
-    "likes": 2,
+    "as_of": "2026-12-16T09:40+09:00",
+    "views": 195,
+    "reach": 169,
+    "likes": 4,
     "comments": 1,
     "saves": 0,
     "shares": 0,
     "avg_watch_s": 9.0,
-    "skip_rate": 0.387
+    "skip_rate": 0.373
    },
    "share_rate": 0.0,
    "save_rate": 0.0,
@@ -685,18 +685,52 @@
     "PhysLink Ask the Experts #342",
     "Chemguide, Ionic structures",
     "OpenStax Astronomy 1.8"
-   ]
+   ],
+   "stats": {
+    "as_of": "2026-12-16T09:40+09:00",
+    "views": 140,
+    "reach": 119,
+    "likes": 3,
+    "comments": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_s": 8.2,
+    "skip_rate": 0.425
+   },
+   "share_rate": 0.0,
+   "save_rate": 0.0,
+   "watch_pct": 0.32,
+   "verdict": "실패: 공유 0·저장 0 (조회 140, 스킵 42.5%, 시청 32%). B 기준편 - 원자처럼 추상 주제는 손에 쥔 물건 훅으로도 저장/공유 안 나옴"
+  },
+  {
+   "number": 26,
+   "topic": "Why Ice Cream Gives You Brain Freeze",
+   "category": "body",
+   "v2": true,
+   "engine": "D",
+   "domain": "body",
+   "gate": 22,
+   "cycle": 1,
+   "cycle_pos": null,
+   "owner_pick": true,
+   "hypothesis": "페이오프(이마 번쩍)를 ~20 s로 늦추면 시청률이 EP24(D, 35%)보다 오른다",
+   "variable": "payoff timing (17 s -> 19.5 s); 26 s, 3 stages, one label at a time, hook word, caption-only share kept from EP24",
+   "media_id": "18454222255126903",
+   "comment_id": "17947606644098900",
+   "posted_at": "2026-12-16T09:58+09:00",
+   "hook": "big ice-cream bite + BRAIN FREEZE?! + frost; cover BRAIN FREEZE / WHAT HURTS?",
+   "sources": [
+    "https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
+    "https://www.houstonmethodist.org/blog/articles/2020/jun/what-causes-brain-freeze/"
+   ],
+   "stats": null,
+   "share_rate": null,
+   "save_rate": null,
+   "watch_pct": null,
+   "verdict": null
   }
  ],
  "queue": [
-  {
-   "topic": "Why Ice Cream Gives You Brain Freeze",
-   "engine": "D",
-   "domain": "body",
-   "owner_pick": true,
-   "pack": "pixel-science/packs/v2-brain-freeze.md",
-   "note": "Owner pick 2026-12-14 #3 (planned EP26): out of rotation after the atom episode; does not advance rotation.next (stays E slot 6). Domain kept as body (not food_life) so the following E episode (egg white, food_life) does not repeat a domain."
-  },
   {
    "topic": "Why Egg White Turns White When Cooked",
    "engine": "E",
@@ -772,6 +806,13 @@
    "domain": "body",
    "cycle": 2,
    "note": "joint cavitation bubble; refractory ~20 min; no medical advice; verify"
+  },
+  {
+   "topic": "Why Your Fingers Wrinkle in the Bath",
+   "engine": "E",
+   "domain": "body",
+   "cycle": 2,
+   "note": "nerve-controlled vessel constriction, not water soaking in; verify; personal-check guide angle (saves)"
   }
  ],
  "rotation": {
@@ -799,7 +840,7 @@
    "engine": "E",
    "cycle": 1,
    "cycle_pos": 6,
-   "note": "After EP25 (B atom, matter_physics, posted 2026-12-16 01:46 KST). Next run: EP26 D brain freeze (owner pick, body, does not advance), then E slot 6 egg white (food_life). Hook word on screen is the default since EP23."
+   "note": "After EP26 (owner pick D brain freeze, body, posted 2026-12-16 09:58 KST). Next run: E slot 6 egg white (food_life). Hook word on screen is the default since EP23."
   },
   "cycle1_plan": [
    "A body: How a Bruise Changes Color (posted separately)",
