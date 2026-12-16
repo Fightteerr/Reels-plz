@@ -1,920 +1,935 @@
 {
- "account": "@noneckanieng",
- "windsor_instagram_account_id": "17841462162657084",
- "episodes": [
-  {
-   "number": 1,
-   "topic": "Why do you get hiccups?",
-   "category": "body",
-   "media_id": "17891608242492422",
-   "posted_at": "2026-12-13T15:33:00+09:00",
-   "hook": "Why do you get hiccups? (question)",
-   "dir": "pixel-science/episodes/ep01 (video at pixel-science/PixelScience_EP01_Hiccups.mp4)",
-   "sources": "NCBI StatPearls Singultus; PMC3504071; Scientific American",
-   "stats": {
-    "as_of": "2026-12-15T01:45+09:00",
-    "views": 597,
-    "reach": 454,
-    "likes": 8,
-    "comments": 1,
-    "saves": 0,
-    "shares": 1,
-    "skip_rate_3s": 0.869,
-    "avg_watch_ms": 14059
-   }
-  },
-  {
-   "number": 2,
-   "topic": "Why does honey never expire?",
-   "category": "food",
-   "media_id": "17877035187643287",
-   "posted_at": "2026-12-13T17:53:00+09:00",
-   "hook": "This honey is thousands of years old, and it never spoiled. (statement + AGE counter rolling to 2,000+ YRS + lid pop at 0.15 s)",
-   "dir": "pixel-science/episodes/ep02",
-   "sources": "Smithsonian (honey eternal shelf life); FAO honey composition ch.2; OSU Extension HYG-5403",
-   "comment_id": "18093772850251952",
-   "stats": {
-    "as_of": "2026-12-15T01:45+09:00",
-    "views": 211,
-    "reach": 180,
-    "likes": 5,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.35,
-    "avg_watch_ms": 15975
-   }
-  },
-  {
-   "number": 3,
-   "topic": "Why do onions make you cry?",
-   "category": "food",
-   "media_id": "18100697027390361",
-   "posted_at": "2026-12-13T18:53:00+09:00",
-   "hook": "Chopping an onion can fire droplets at nearly 40 m/s. (statement + SPEED counter 0->40 M/S + knife chop & droplet spray at 0.15 s)",
-   "dir": "pixel-science/episodes/ep03",
-   "sources": "Wu et al., PNAS 2025 (Cornell; Physics World, Science News Explores); Library of Congress Everyday Mysteries; RSC Chemistry World propanethial-S-oxide",
-   "comment_id": "18610764049069713",
-   "stats": {
-    "as_of": "2026-12-15T01:45+09:00",
-    "views": 1197,
-    "reach": 1036,
-    "likes": 10,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.291,
-    "avg_watch_ms": 11957
-   }
-  },
-  {
-   "number": 4,
-   "topic": "Lightning is about 5x hotter than the Sun's surface",
-   "category": "space_earth",
-   "media_id": "18291241072289292",
-   "posted_at": "2026-12-13T19:43:00+09:00",
-   "hook": "Lightning can heat the air to 50,000 degrees Fahrenheit. (statement + TEMP counter 0->~50,000°F + bolt strike, flash & screen shake at 0.15 s, re-strikes at 1.55/2.6 s)",
-   "dir": "pixel-science/episodes/ep04",
-   "sources": "NOAA NWS lightning-temperature & lightning-science-thunder; NOAA NSSL Severe Weather 101 Lightning FAQ; NASA Sun facts",
-   "comment_id": "18083594582418168",
-   "stats": {
-    "as_of": "2026-12-15T01:45+09:00",
-    "views": 652,
-    "reach": 533,
-    "likes": 6,
-    "comments": 1,
-    "saves": 0,
-    "shares": 1,
-    "skip_rate_3s": 0.76,
-    "avg_watch_ms": 4427
-   }
-  },
-  {
-   "number": 5,
-   "topic": "Why do we yawn when others yawn?",
-   "category": "body",
-   "media_id": "18193216468411165",
-   "posted_at": "2026-12-13T20:46:00+09:00",
-   "hook": "Up to 60% of people catch a yawn just by seeing one. + 'Try not to yawn' challenge (CATCH RATE 0->60% counter + yawn wave across 5 faces at 0.15 s; payoff 'Yawned yet?' at end)",
-   "dir": "pixel-science/episodes/ep05",
-   "sources": "UW Neuroscience for Kids Contagious Yawning (Platek 40-60%; 41.5% vs 9%); Norscia & Palagi PLoS ONE 2011 (NatGeo, BPS Research Digest); Helt et al. Child Development 2010 (ScienceDaily/UConn)",
-   "comment_id": "18062955047803405",
-   "stats": {
-    "as_of": "2026-12-15T01:45+09:00",
-    "views": 242,
-    "reach": 199,
-    "likes": 9,
-    "comments": 1,
-    "saves": 1,
-    "shares": 0,
-    "skip_rate_3s": 0.396,
-    "avg_watch_ms": 9615
-   }
-  },
-  {
-   "number": 6,
-   "topic": "Why does ice float?",
-   "category": "food",
-   "media_id": "17877738990600653",
-   "posted_at": "2026-12-13T21:45:00+09:00",
-   "hook": "Frozen water grows +9% (counter 0->9%) + ice cube drops & splashes at 0.15-0.47 s + participatory 'GUESS: ??% UNDERWATER' with murky water hiding the cube; answer (~90%) revealed only at 19.5 s, iceberg pan-down, payoff '~90% HIDDEN'",
-   "dir": "pixel-science/episodes/ep06",
-   "sources": "USGS Water Science School Water Density + 'Ninety percent of an iceberg is below the waterline' (NOAA image); UIUC Physics Van Q&A 16809 (~9.05% expansion, hexagonal ice Ih); Science Learning Hub NZ Icebergs",
-   "comment_id": "18013809776783170",
-   "stats": {
-    "as_of": "2026-12-15T01:45+09:00",
-    "views": 712,
-    "reach": 640,
-    "likes": 8,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.324,
-    "avg_watch_ms": 8789
-   }
-  },
-  {
-   "number": 7,
-   "topic": "Why do fingers wrinkle in water?",
-   "category": "body",
-   "media_id": "18136687567760951",
-   "posted_at": "2026-12-13T22:43:00+09:00",
-   "hook": "Wrinkly fingers grip wet things about 12% faster (WET GRIP +0->12% counter + finger plunges into water with splash & time-lapse clock at 0.15 s) + participatory 'SOGGY SKIN? OR ON PURPOSE?' guess answered EARLY at ~7.5 s, second loop (the 12% claim) paid off by a marble race at ~20 s",
-   "dir": "pixel-science/episodes/ep07",
-   "sources": "Kareklas et al. Biology Letters 2013 via Newcastle University press release (12% faster wet, no difference dry; vessels constricting, autonomic NS); Nature News 2013 (nerve damage -> no wrinkling, known since 1930s); The Conversation/Discover explainer",
-   "comment_id": "18657525190017089",
-   "stats": {
-    "as_of": "2026-12-15T01:45+09:00",
-    "views": 1267,
-    "reach": 1085,
-    "likes": 20,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.283,
-    "avg_watch_ms": 10343
-   }
-  },
-  {
-   "number": 8,
-   "topic": "Why doesn't stomach acid eat your stomach? (stomach acid can dissolve metal; pH ~1.5-3.5)",
-   "category": "body",
-   "media_id": "18098869520682222",
-   "posted_at": "2026-12-13T23:50:00+09:00",
-   "hook": "Stomach acid can eat holes in a penny (pH counter 7.0->1.5 + penny drops & splashes into acid at 0.15 s, holes form with time-lapse clock) + participatory 'SO WHY DOESN'T IT EAT YOU?' guess answered EARLY at ~7 s ('SLIME!'), second loop (penny holes) paid off by a split-screen penny-vs-stomach lab test with DAY counter at ~18-21 s, joke payoff 'slime raincoat'",
-   "dir": "pixel-science/episodes/ep08",
-   "comment_id": "18116748854270042",
-   "stats": {
-    "as_of": "2026-12-15T09:40+09:00",
-    "views": 1494,
-    "reach": 1343,
-    "likes": 21,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.246,
-    "avg_watch_ms": 12376
-   },
-   "sources": [
-    "https://www.livescience.com/health/why-doesnt-stomach-acid-burn-through-our-stomachs",
-    "https://corporate.dukehealth.org/news/children-pets-who-swallow-post-1982-pennies-risk-stomach-upset-even-ulcers",
-    "https://sciencenotes.org/what-is-the-ph-of-the-stomach/",
-    "https://zoe.com/learn/stomach-acid-facts"
-   ]
-  },
-  {
-   "number": 9,
-   "topic": "Why is the sky blue but space black?",
-   "category": "space_earth",
-   "media_id": "18137029063787803",
-   "posted_at": "2026-12-14T00:44:00+09:00",
-   "hook": "In space, the sky is black, even at noon. (split screen Earth blue sky vs space black sky with ONE sun on the divider, clouds/bird/satellite moving from frame 0, clock counter 06:00->12:00 done by 0.45 s) + 'SO WHY IS YOURS BLUE?' guess answered EARLY at ~6.5 s ('AIR!'), second loop 'why are sunsets red' paid off at ~20 s, payoff 'no air, no bounce, black sky'",
-   "dir": "pixel-science/episodes/ep09",
-   "comment_id": "18135697733479192",
-   "stats": {
-    "as_of": "2026-12-15T01:45+09:00",
-    "views": 240,
-    "reach": 206,
-    "likes": 4,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.394,
-    "avg_watch_ms": 9391
-   },
-   "sources": [
-    "https://www.scientificamerican.com/article/why-is-the-sky-blue",
-    "https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html",
-    "https://spaceplace.nasa.gov/blue-sky/",
-    "https://www.weather.gov/fgz/SkyBlue",
-    "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
-   ]
-  },
-  {
-   "number": 10,
-   "topic": "Does cracking your knuckles cause arthritis? (myth)",
-   "category": "myth",
-   "media_id": "18141480730727319",
-   "posted_at": "2026-12-14T01:43:00+09:00",
-   "hook": "One doctor cracked only one hand for 60 years (split screen: left hand popping knuckles with POP bursts from frame 0 vs never-cracked right hand, YEARS 0->60 counter done by 0.45 s) + 'ARTHRITIS?' guess answered EARLY at ~5.6 s ('NOPE! BOTH HANDS FINE'), mechanism (joint fluid -> pull apart -> gas bubble = pop), second loop '20-minute reload' + lock, payoff 'POP = GAS, NOT DAMAGE'",
-   "dir": "pixel-science/episodes/ep10",
-   "comment_id": "18102036302443420",
-   "length_s": 24.2,
-   "sources": [
-    "Live Science: Unger cracked left hand, not right, for sixty years; no arthritis (2009 Ig Nobel)",
-    "The Conversation: Unger at least twice daily, neither hand got arthritis",
-    "Univ. of Alberta 2015 (Kawchuk, PLOS ONE MRI): rapid creation of a gas-filled cavity in synovial fluid",
-    "Science News Explores: bubble can last up to 20 minutes; knuckle can't crack again until it goes"
-   ],
-   "stats": {
-    "as_of": "2026-12-15T09:40+09:00",
-    "views": 1428,
-    "reach": 1236,
-    "likes": 15,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.292,
-    "avg_watch_ms": 10882
-   }
-  },
-  {
-   "number": 11,
-   "topic": "Why does popcorn pop?",
-   "category": "food",
-   "media_id": "17994701694113357",
-   "posted_at": "2026-12-14T02:45:00+09:00",
-   "hook": "A popcorn kernel bursts at about 9x normal air pressure (pan of kernels popping from frame 0 + trembling hero kernel, PRESSURE counter 0->~135 PSI done by 0.45 s) + 'WHAT'S INSIDE?' guess answered EARLY at ~5.9 s ('WATER! ~14%'), mechanism heat 180°C -> steam -> hull traps -> BANG -> starch foam, second loop 'the pop sound is NOT the shell cracking' paid off at ~18 s (steam rushing out), duds = too dry / cracked hull, SAVE card",
-   "dir": "pixel-science/episodes/ep11",
-   "comment_id": "17876534715647235",
-   "length_s": 26.0,
-   "sources": [
-    "Virot & Ponomarenko 2015, J R Soc Interface (PMC4345489): pops ~180°C, pop sound = water vapour release",
-    "popcorn.org: 135 psi, 13.5-14% moisture",
-    "Scientific American / Science Buddies: ~14% moisture, cracked hull or low moisture -> no pop"
-   ],
-   "stats": {
-    "as_of": "2026-12-15T09:40+09:00",
-    "views": 1108,
-    "reach": 978,
-    "likes": 18,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.284,
-    "avg_watch_ms": 10964
-   }
-  },
-  {
-   "number": 12,
-   "topic": "An octopus has three hearts (and blue blood)",
-   "category": "animal/body",
-   "media_id": "18384000013209785",
-   "posted_at": "2026-12-14T03:46:00+09:00",
-   "hook": "This octopus has 3 hearts, and blue blood (wiggling octopus with 3 hearts beating through its skin from frame 0, HEARTS 0->3 counter done by 0.45 s, '+ BLUE BLOOD') + 'WHY 3? GUESS' answered at ~4.6 s (2 gill hearts), heart #3 -> body, Fe vs Cu split screen, second loop 'the weird part': body heart flatlines on an ECG when it swims (~15 s), so it crawls; SAVE card",
-   "dir": "pixel-science/episodes/ep12",
-   "comment_id": "18653572660016432",
-   "length_s": 24.6,
-   "sources": [
-    "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
-    "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
-   ],
-   "stats": {
-    "as_of": "2026-12-15T01:45+09:00",
-    "views": 11,
-    "reach": 5,
-    "likes": 4,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.6,
-    "avg_watch_ms": 15360
-   }
-  },
-  {
-   "number": 13,
-   "topic": "Why do you get goosebumps?",
-   "category": "body",
-   "media_id": "18084863768403746",
-   "posted_at": "2026-12-14T04:44:00+09:00",
-   "hook": "Your skin has about 5 million tiny hair muscles (forearm filling the frame with hairs standing up in a wave + bumps popping from frame 0, snow/wind, ~0->5,000,000 counter done by 0.45 s) + 'WHY? GUESS' answered at ~7-8 s (cold or scared -> muscle yanks hair upright, skin cross-section), 'leftover from fur' + fluffy critter (warm air trap / look bigger), second loop 'the weird part': in mice the same nerve wakes hair stem cells -> new hair (~17-22 s), SAVE card",
-   "dir": "pixel-science/episodes/ep13",
-   "comment_id": "18114383357196021",
-   "length_s": 27.6,
-   "sources": [
-    "https://my.clevelandclinic.org/health/body/body-hair",
-    "https://www.livescience.com/32349-what-causes-goose-bumps.html",
-    "https://humanorigins.si.edu/education/fun-facts/why-do-we-get-goose-bumps",
-    "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
-    "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps"
-   ],
-   "stats": {
-    "as_of": "2026-12-15T09:40+09:00",
-    "views": 1269,
-    "reach": 1078,
-    "likes": 19,
-    "comments": 1,
-    "saves": 1,
-    "shares": 0,
-    "skip_rate_3s": 0.314,
-    "avg_watch_ms": 12562
-   }
-  },
-  {
-   "number": 14,
-   "topic": "What happens if you swallow gum? (myth: 7 years)",
-   "category": "myth",
-   "media_id": "18068153138800239",
-   "posted_at": "2026-12-14T05:46:00+09:00",
-   "hook": "They say swallowed gum stays in you for 7 years. (gum wad falling down the throat at frame 0 + STUCK 1->7 YEARS? counter by 0.45 s; answer 'NOPE: MYTH / OUT IN ~40 HOURS' at ~3.2 s; second loop: daily wads can snowball into a blockage)",
-   "dir": "pixel-science/episodes/ep14",
-   "sources": "Cleveland Clinic (What happens when you swallow gum); Duke Health (Myth or fact: 7 years to digest gum); Scientific American / Milov et al. Pediatrics 1998",
-   "comment_id": "18039575867670367",
-   "stats": {
-    "as_of": "2026-12-15T09:40+09:00",
-    "views": 1341,
-    "reach": 1124,
-    "likes": 17,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.352,
-    "avg_watch_ms": 12269
-   }
-  },
-  {
-   "number": 15,
-   "topic": "Why does your foot fall asleep (pins and needles)?",
-   "category": "body",
-   "media_id": "18007626231037841",
-   "posted_at": "2026-12-14T06:45:00+09:00",
-   "hook": "Your foot didn't fall asleep. You squished its nerves. (crossed legs from frame 0, dangling foot turns grey + Zzz, phone-style SIGNAL bars 4->0 'NO SIGNAL' by 0.45 s; answer 'NOT ASLEEP: SQUISHED!' at ~1.5 s; nerve+vessel pinch close-up -> NUMB; second loop 'why does waking up feel worse?' (~9 s) paid off at ~13 s with blood rushing back, nerve firing, foot turning into TV static; 'tingling for no reason? get it checked'; SAVE card)",
-   "dir": "pixel-science/episodes/ep15",
-   "sources": "Cleveland Clinic (What That Pins-and-Needles Feeling Really Means)",
-   "comment_id": "18660370363042886",
-   "stats": {
-    "as_of": "2026-12-15T09:40+09:00",
-    "views": 1235,
-    "reach": 1083,
-    "likes": 12,
-    "comments": 1,
-    "saves": 1,
-    "shares": 1,
-    "skip_rate_3s": 0.347,
-    "avg_watch_ms": 9430
-   }
-  },
-  {
-   "number": 16,
-   "topic": "Why does your stomach growl?",
-   "category": "body",
-   "media_id": "18134310967842148",
-   "posted_at": "2026-12-14T07:43:00+09:00",
-   "hook": "Belly x-ray growling at frame 0 + LAST MEAL 0->2.0 H AGO counter (0.45 s) + 'NOT HUNGER: CLEANING CREW!' answer at ~2.5 s; second loop 'why so loud when hungry?' paid off with FULL vs EMPTY split + drum gag at ~15 s; trivia word BORBORYGMI; 24.6 s",
-   "sources": [
-    "Scientific American - Why does your stomach growl?",
-    "Colorado State Univ. Hypertextbooks - Migrating Motor Complex",
-    "Live Science - Why do our stomachs growl?",
-    "Harvard Health - Stomach growling and other digestive noise"
-   ],
-   "comment_id": "18128221468969574",
-   "stats": {
-    "as_of": "2026-12-15T09:40+09:00",
-    "views": 802,
-    "reach": 710,
-    "likes": 17,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.36,
-    "avg_watch_ms": 9505
-   }
-  },
-  {
-   "number": 17,
-   "topic": "Do we really only use 10% of our brain? (myth)",
-   "category": "myth",
-   "media_id": "18042792779887541",
-   "posted_at": "2026-12-14T08:45:00+09:00",
-   "hook": "Pulsing brain with only one region lit from frame 0 + USED: 0->10%? counter by 0.45 s; 'NOPE: MYTH!' stamp + whole brain lights up at ~1.6 s; brain scan 0->24 H clock 'ALMOST ALL OF IT'; asleep = still busy; second loop 'why isn't it all lit at once?' paid off with city windows taking turns (~11-13 s); ~2% weight vs ~20% calories bars; 'Einstein said it?' NO RECORD stamp; SAVE card. 24.4 s",
-   "dir": "pixel-science/episodes/ep17",
-   "comment_id": "18119523110143474",
-   "length_s": 24.4,
-   "sources": [
-    "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
-    "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
-    "https://www.nbcnews.com/healthmain/myth-busted-you-only-use-10-percent-brain-1c9386687"
-   ],
-   "stats": {
-    "as_of": "2026-12-15T09:40+09:00",
-    "views": 426,
-    "reach": 356,
-    "likes": 10,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "skip_rate_3s": 0.365,
-    "avg_watch_ms": 8688
-   }
-  },
-  {
-   "number": 18,
-   "topic": "Does going out with wet hair give you a cold? (myth)",
-   "category": "myth",
-   "media_id": "18582216943072023",
-   "posted_at": "2026-12-14T09:46:00+09:00",
-   "hook": "Wet-haired person shivering in snow, hair dripping from frame 0 + COLD RISK 0->100%? counter by 0.45 s; 'NOPE: MYTH!' stamp at ~1.4 s; viruses not water; 'NO VIRUS = NO COLD / JUST CHILLY'; second loop 'the twist' (~8 s): feet in ice water + 20 MIN timer, 29% vs 9% bars (Cardiff 2005), nose blood vessel shrinks and a sleeping virus wakes and wins (~16-20 s); SAVE card with practical rule 'CHILLED? DRY OFF'. 25.2 s",
-   "dir": "pixel-science/episodes/ep18",
-   "comment_id": "17980801334936673",
-   "length_s": 25.2,
-   "sources": [
-    "https://newsnetwork.mayoclinic.org/discussion/can-wet-hair-make-you-sick/",
-    "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-myths-about-catching-a-cold/",
-    "https://www.eurekalert.org/news-releases/715863"
-   ],
-   "stats": {
-    "as_of": "2026-12-16T17:38+09:00",
-    "views": 1572,
-    "reach": 1216,
-    "likes": 24,
-    "comments": 1,
-    "saves": 2,
-    "shares": 1,
-    "avg_watch_s": 10.9,
-    "skip_rate": 0.341
-   }
-  },
-  {
-   "number": 19,
-   "topic": "How a Bruise Changes Color",
-   "category": "body",
-   "media_id": "18150472120582256",
-   "posted_at": "2026-12-14T10:25:00+09:00",
-   "hook": "Shin hits a table corner at 0.35 s + REWIND/SLOW replay; zoom into a skin cross-section; blue/purple -> green -> yellow with immune cells carrying pigment away; same framing healed; BRUISE COLOR GUIDE save card 25-28 s; loop back to the swing. 30.0 s, no narration (chiptune + SFX).",
-   "dir": "pixel-science/episodes/ep19",
-   "comment_id": "18173759923480723",
-   "length_s": 30.0,
-   "sources": [
-    "The Scientist - What Makes Bruises Change Color Over Time?",
-    "Healthline - Bruise colors"
-   ],
-   "v2": true,
-   "engine": "A",
-   "domain": "body",
-   "gate": 23,
-   "cycle": 1,
-   "cycle_pos": 1,
-   "hypothesis": "Event hook (shin hit) + REWIND/SLOW replay lowers 3-second drop-off vs v1 episodes, and the save card lifts save rate above 0.",
-   "variable": "none (v2 baseline; later A episodes compare to this)",
-   "note": "Owner-approved manual post rendered in a separate thread; not built from templates/v2.",
-   "stats": {
-    "as_of": "2026-12-16T17:38+09:00",
-    "views": 1449,
-    "reach": 1247,
-    "likes": 48,
-    "comments": 1,
-    "saves": 5,
-    "shares": 1,
-    "avg_watch_s": 10.5,
-    "skip_rate": 0.354
-   },
-   "share_rate": 0.0007,
-   "save_rate": 0.0035,
-   "watch_pct": 0.35,
-   "verdict": "baseline A: best v2 so far (share 0.07%, save 0.35%, watch 35%)"
-  },
-  {
-   "number": 20,
-   "topic": "Why Shaken Soda Explodes",
-   "category": "food_life",
-   "media_id": "18659494936038101",
-   "posted_at": "2026-12-14T11:06:00+09:00",
-   "hook": "Event hook, no title: hand pops a can tab at 0.45 s, foam column arcs onto John; REWIND/SLOW replay; push-in to a can cross-section",
-   "dir": "pixel-science/episodes/ep20",
-   "sources": "Scientific American (Wight, why a shaken soda fizzes more); Live Science (tapping a soda can, 2019 beer-can preprint); IFLScience (Schwarcz, shaking doesn't raise pressure)",
-   "comment_id": "17966125938253364",
-   "v2": true,
-   "engine": "C",
-   "domain": "food_life",
-   "gate": 22,
-   "cycle": 1,
-   "cycle_pos": 2,
-   "hypothesis": "Cutting length from 30 s (EP19) to 26 s raises avg watch % vs EP19.",
-   "variable": "length (30 s -> 26 s)",
-   "length_s": 26.0,
-   "stats": {
-    "as_of": "2026-12-16T17:38+09:00",
-    "views": 1241,
-    "reach": 1070,
-    "likes": 9,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "avg_watch_s": 8.7,
-    "skip_rate": 0.423
-   },
-   "share_rate": 0.0,
-   "save_rate": 0.0,
-   "watch_pct": 0.33,
-   "verdict": "가설 틀림: 26 s cut did not raise watch % (33% vs EP19 35%); 0 shares + 0 saves = failure"
-  },
-  {
-   "number": 21,
-   "topic": "How Long Is a Day on Other Planets?",
-   "category": "earth_space",
-   "media_id": "18113518943210364",
-   "posted_at": "2026-12-14T12:45:00+09:00",
-   "hook": "Event hook, no title: sun pops over a green hill at 0.45 s, alarm clock rings, sleeping John wakes; REWIND/SLOW replay; push into the horizon, dissolve onto Earth on a ranking ladder",
-   "dir": "pixel-science/episodes/ep21",
-   "sources": "NASA Space Place (How Long Is One Day on Other Planets?; All About Venus); BBC Sky at Night (How long is a day on Mars?); Caltech Cool Cosmos (Venus spin)",
-   "comment_id": "17903470848396553",
-   "v2": true,
-   "engine": "G",
-   "domain": "earth_space",
-   "gate": 22,
-   "cycle": 1,
-   "cycle_pos": 3,
-   "hypothesis": "A ranking ladder with a surprising #1 (Venus: day > year) gets the first v2 share (share rate > 0).",
-   "variable": "none (first G baseline; 26 s length, event hook, one label per stage kept from EP20)",
-   "length_s": 26.0,
-   "stats": {
-    "as_of": "2026-12-16T17:38+09:00",
-    "views": 282,
-    "reach": 242,
-    "likes": 11,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "avg_watch_s": 7.0,
-    "skip_rate": 0.594
-   },
-   "share_rate": 0.0,
-   "save_rate": 0.0,
-   "watch_pct": 0.27,
-   "verdict": "가설 틀림: no share; 0 saves; skip 59% (space/abstract hook loses viewers) = failure"
-  },
-  {
-   "number": 22,
-   "topic": "Why Does Your Recorded Voice Sound So Different?",
-   "category": "body",
-   "media_id": "18093719531265790",
-   "posted_at": "2026-12-15T01:50:00+09:00",
-   "hook": "Event hook, no title: voice note plays, thin blue waves hit John, he flinches; REWIND/SLOW; push into the phone speaker, dissolve to split YOU HEAR | MIC HEARS",
-   "dir": "pixel-science/episodes/ep22",
-   "sources": "Scientific American (Hullar, Why does my voice sound so different when recorded); The Conversation/Popular Science (Bhatt 2021)",
-   "comment_id": "17965950951297252",
-   "v2": true,
-   "engine": "F",
-   "domain": "body",
-   "gate": 22,
-   "cycle": 1,
-   "cycle_pos": null,
-   "owner_pick": true,
-   "hypothesis": "Share line shown on screen in the loop (not only in the caption) lifts share rate above EP20/EP21 (0).",
-   "variable": "share line on screen (loop 24-26 s); length 26 s kept",
-   "length_s": 26.0,
-   "stats": {
-    "as_of": "2026-12-16T17:38+09:00",
-    "views": 132,
-    "reach": 114,
-    "likes": 6,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "avg_watch_s": 7.5,
-    "skip_rate": 0.588
-   },
-   "share_rate": 0.0,
-   "save_rate": 0.0,
-   "watch_pct": 0.29,
-   "verdict": "가설 틀림: on-screen share line gave 0 shares (and 0 saves) at ~8 h; skip 60%, watch 28%, 127 views = failure"
-  },
-  {
-   "number": 23,
-   "topic": "Why Do You Jolt Awake as You Fall Asleep?",
-   "category": "body",
-   "media_id": "18091456763310731",
-   "posted_at": "2026-12-15T09:50:00+09:00",
-   "hook": "Sleeper in bed jolts at 0.45 s (shock lines, eyes snap open) + one hook word FALLING?! on screen; REWIND/SLOW replay",
-   "dir": "pixel-science/episodes/ep23",
-   "sources": "Live Science, Why Do People 'Twitch' When Falling Asleep?",
-   "comment_id": "18131536355296641",
-   "v2": true,
-   "engine": "C",
-   "domain": "body",
-   "gate": 22,
-   "cycle": 1,
-   "cycle_pos": null,
-   "owner_pick": true,
-   "hypothesis": "One hook word on screen at the jolt (FALLING?!) lowers 3-s skip vs EP21/EP22 (~60%) and EP20 (42%).",
-   "variable": "hook type (no-text event hook -> event hook + one word FALLING?!); 26 s, 3 stages, one label at a time, share line in caption only kept from EP20",
-   "length_s": 26.0,
-   "stats": {
-    "as_of": "2026-12-16T17:38+09:00",
-    "views": 171,
-    "reach": 140,
-    "likes": 8,
-    "comments": 1,
-    "saves": 1,
-    "shares": 0,
-    "avg_watch_s": 10.6,
-    "skip_rate": 0.464
-   },
-   "share_rate": 0.0,
-   "save_rate": 0.0058,
-   "watch_pct": 0.41,
-   "verdict": "부분 맞음: 스킵 46.5% (EP21/22 ~60%보다 낮음, EP20 42%보다는 높음), 저장 1 (0.62%), 공유 0. 훅 한 단어 유지."
-  },
-  {
-   "number": 24,
-   "topic": "How Does a Thermos Keep Coffee Hot?",
-   "category": "food_life",
-   "media_id": "17943453888410001",
-   "posted_at": "2026-12-15T17:45+09:00",
-   "hook": "Kitchen thermos, cap twisting from frame 0, pops at 0.45 s with steam burst + hook word STILL HOT?!; REWIND/SLOW; zoom into a flask cutaway",
-   "dir": "pixel-science/episodes/ep24",
-   "comment_id": "18002895183107184",
-   "length_s": 26.0,
-   "v2": true,
-   "engine": "D",
-   "domain": "food_life",
-   "gate": 22,
-   "cycle": 1,
-   "cycle_pos": 4,
-   "hypothesis": "Keeping EP23's one hook word (STILL HOT?!) on the first D baseline keeps 3-s skip at or below EP23's 46.5%, well under EP21/22's ~60%.",
-   "variable": "none (first D baseline; hook word kept from EP23 as the new default)",
-   "sources": [
-    "Explain That Stuff, Vacuum flasks",
-    "HowStuffWorks, How Thermoses Work"
-   ],
-   "stats": {
-    "as_of": "2026-12-16T17:38+09:00",
-    "views": 213,
-    "reach": 184,
-    "likes": 5,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "avg_watch_s": 9.1,
-    "skip_rate": 0.348
-   },
-   "share_rate": 0.0,
-   "save_rate": 0.0,
-   "watch_pct": 0.35,
-   "verdict": "가설 맞음(스킵 38.7% <= 46.5%, EP21/22 ~60%보다 낮음) but 공유 0·저장 0 = 실패 (조회 179, 시청 35%)"
-  },
-  {
-   "number": 25,
-   "topic": "How Small Is an Atom?",
-   "category": "matter_physics",
-   "media_id": "18120919169601342",
-   "posted_at": "2026-12-16T01:46+09:00",
-   "hook": "Salt shaker over fries, hero grain lands + bounces at 0.45 s + hook word HOW SMALL?!; REWIND/SLOW; push into the grain -> cube -> Na/Cl grid -> one atom",
-   "dir": "pixel-science/episodes/ep25",
-   "comment_id": "18117042542339042",
-   "length_s": 26.0,
-   "v2": true,
-   "engine": "B",
-   "domain": "matter_physics",
-   "gate": 20,
-   "cycle": 1,
-   "cycle_pos": 5,
-   "hypothesis": "Starting an abstract topic (atom) from a hand-held object (a salt grain) keeps 3-s skip at or below EP24's 38.7%, well under EP21's abstract-space 59%.",
-   "variable": "none (first B baseline; 26 s, hook word, 3 stages, one label at a time, share line in caption only kept from EP24)",
-   "sources": [
-    "PhysLink Ask the Experts #342",
-    "Chemguide, Ionic structures",
-    "OpenStax Astronomy 1.8"
-   ],
-   "stats": {
-    "as_of": "2026-12-16T17:38+09:00",
-    "views": 158,
-    "reach": 133,
-    "likes": 5,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "avg_watch_s": 8.1,
-    "skip_rate": 0.437
-   },
-   "share_rate": 0.0,
-   "save_rate": 0.0,
-   "watch_pct": 0.31,
-   "verdict": "실패: 공유 0·저장 0 (조회 140, 스킵 42.5%, 시청 32%). B 기준편 - 원자처럼 추상 주제는 손에 쥔 물건 훅으로도 저장/공유 안 나옴"
-  },
-  {
-   "number": 26,
-   "topic": "Why Ice Cream Gives You Brain Freeze",
-   "category": "body",
-   "v2": true,
-   "engine": "D",
-   "domain": "body",
-   "gate": 22,
-   "cycle": 1,
-   "cycle_pos": null,
-   "owner_pick": true,
-   "hypothesis": "페이오프(이마 번쩍)를 ~20 s로 늦추면 시청률이 EP24(D, 35%)보다 오른다",
-   "variable": "payoff timing (17 s -> 19.5 s); 26 s, 3 stages, one label at a time, hook word, caption-only share kept from EP24",
-   "media_id": "18454222255126903",
-   "comment_id": "17947606644098900",
-   "posted_at": "2026-12-16T09:58+09:00",
-   "hook": "big ice-cream bite + BRAIN FREEZE?! + frost; cover BRAIN FREEZE / WHAT HURTS?",
-   "sources": [
-    "https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
-    "https://www.houstonmethodist.org/blog/articles/2020/jun/what-causes-brain-freeze/"
-   ],
-   "stats": {
-    "as_of": "2026-12-16T17:38+09:00",
-    "views": 137,
-    "reach": 121,
-    "likes": 6,
-    "comments": 1,
-    "saves": 0,
-    "shares": 0,
-    "avg_watch_s": 8.2,
-    "skip_rate": 0.454
-   },
-   "share_rate": 0.0,
-   "save_rate": 0.0,
-   "watch_pct": 0.32,
-   "verdict": "가설 틀림: 페이오프 19.5 s로 늦춰도 시청률 32% (EP24 35%), 스킵 45%, 공유 0·저장 0 = 실패. 페이오프 시점은 레버가 아님 -> D 다음 편은 17 s로 복귀",
-   "length_s": 26.0
-  },
-  {
-   "number": 27,
-   "topic": "Why Egg White Turns White When Cooked",
-   "category": "food_life",
-   "media_id": "18127987967284185",
-   "posted_at": "2026-12-16T17:43+09:00",
-   "hook": "Egg already dropping into a hot pan at frame 0, SPLAT + sizzle at 0.45 s + hook word CLEAR TO / WHITE?!; REWIND/SLOW; push into the clear white -> molecule view",
-   "dir": "pixel-science/episodes/ep27",
-   "sources": "NC State University News, Why do egg whites turn white when you cook them? (2019)",
-   "comment_id": "18139805938676142",
-   "length_s": 26.0,
-   "v2": true,
-   "engine": "E",
-   "domain": "food_life",
-   "gate": 21,
-   "cycle": 1,
-   "cycle_pos": 6,
-   "hypothesis": "보이는 색 변화(투명->흰색)를 '지금 몇 단계?' 가이드로 보여주면 저장이 생기고 스킵이 40% 아래로 내려간다",
-   "variable": "none (first E baseline; 26 s, 3 stages, one label at a time, hook word, caption-only share kept from EP26)"
-  }
- ],
- "queue": [
-  {
-   "topic": "Why Your Ears Pop on a Plane",
-   "engine": "D",
-   "domain": "body",
-   "cycle": 2,
-   "note": "Moved from cycle 1 slot 4 (EP23 was body, domain rule). Use as the cycle-2 D slot."
-  },
-  {
-   "topic": "What Sunscreen Does to UV",
-   "engine": "F",
-   "domain": "body",
-   "cycle": 1,
-   "cycle_pos": 7
-  },
-  {
-   "topic": "How Deep Does the Ocean Go?",
-   "engine": "G",
-   "domain": "earth_space",
-   "cycle": 1,
-   "cycle_pos": 8
-  },
-  {
-   "topic": "How a Scab Heals a Cut",
-   "engine": "A",
-   "domain": "body",
-   "cycle": 2
-  },
-  {
-   "topic": "Why Bread Goes Stale",
-   "engine": "E",
-   "domain": "food_life",
-   "cycle": 2,
-   "note": "starch retrogradation, not just drying; verify"
-  },
-  {
-   "topic": "Why Your Stomach Hurts After Too Much Spicy Food",
-   "engine": "C",
-   "domain": "body",
-   "cycle": 2,
-   "note": "capsaicin -> TRPV1 heat receptors -> burning signal; verify, no medical advice"
-  },
-  {
-   "topic": "Why You Get a Side Stitch When Running",
-   "engine": "C",
-   "domain": "body",
-   "cycle": 2,
-   "note": "exercise-related transient abdominal pain; cause still debated (diaphragm/peritoneum irritation) -> verify, keep hedged"
-  },
-  {
-   "topic": "Why Ice Cubes Are Cloudy in the Middle",
-   "engine": "D",
-   "domain": "food_life",
-   "cycle": 2,
-   "note": "freezing from the outside in pushes dissolved air to the centre; verify"
-  },
-  {
-   "topic": "How Thin Is a Soap Bubble?",
-   "engine": "B",
-   "domain": "matter_physics",
-   "cycle": 2,
-   "note": "start from blowing a bubble (hand-held hook); film thickness ~ hundreds of nm, colours from interference; verify"
-  },
-  {
-   "topic": "What Happens When You Crack Your Knuckles?",
-   "engine": "C",
-   "domain": "body",
-   "cycle": 2,
-   "note": "joint cavitation bubble; refractory ~20 min; no medical advice; verify"
-  },
-  {
-   "topic": "Why Your Fingers Wrinkle in the Bath",
-   "engine": "E",
-   "domain": "body",
-   "cycle": 2,
-   "note": "nerve-controlled vessel constriction, not water soaking in; verify; personal-check guide angle (saves)"
-  },
-  {
-   "topic": "Why Toast Turns Brown",
-   "engine": "E",
-   "domain": "food_life",
-   "cycle": 2,
-   "note": "Maillard reaction stages pale -> golden -> brown -> black; doneness guide angle (saves); verify temps"
-  },
-  {
-   "topic": "Why Avocados and Apples Turn Brown",
-   "engine": "A",
-   "domain": "food_life",
-   "cycle": 2,
-   "note": "enzymatic browning time-lapse, minutes; practical 'lemon juice slows it' save rule; verify"
-  }
- ],
- "rotation": {
-  "order": [
-   "A",
-   "C",
-   "G",
-   "D",
-   "B",
-   "E",
-   "F",
-   "G"
+  "account": "@noneckanieng",
+  "windsor_instagram_account_id": "17841462162657084",
+  "episodes": [
+    {
+      "number": 1,
+      "topic": "Why do you get hiccups?",
+      "category": "body",
+      "media_id": "17891608242492422",
+      "posted_at": "2026-12-13T15:33:00+09:00",
+      "hook": "Why do you get hiccups? (question)",
+      "dir": "pixel-science/episodes/ep01 (video at pixel-science/PixelScience_EP01_Hiccups.mp4)",
+      "sources": "NCBI StatPearls Singultus; PMC3504071; Scientific American",
+      "stats": {
+        "as_of": "2026-12-15T01:45+09:00",
+        "views": 597,
+        "reach": 454,
+        "likes": 8,
+        "comments": 1,
+        "saves": 0,
+        "shares": 1,
+        "skip_rate_3s": 0.869,
+        "avg_watch_ms": 14059
+      }
+    },
+    {
+      "number": 2,
+      "topic": "Why does honey never expire?",
+      "category": "food",
+      "media_id": "17877035187643287",
+      "posted_at": "2026-12-13T17:53:00+09:00",
+      "hook": "This honey is thousands of years old, and it never spoiled. (statement + AGE counter rolling to 2,000+ YRS + lid pop at 0.15 s)",
+      "dir": "pixel-science/episodes/ep02",
+      "sources": "Smithsonian (honey eternal shelf life); FAO honey composition ch.2; OSU Extension HYG-5403",
+      "comment_id": "18093772850251952",
+      "stats": {
+        "as_of": "2026-12-15T01:45+09:00",
+        "views": 211,
+        "reach": 180,
+        "likes": 5,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.35,
+        "avg_watch_ms": 15975
+      }
+    },
+    {
+      "number": 3,
+      "topic": "Why do onions make you cry?",
+      "category": "food",
+      "media_id": "18100697027390361",
+      "posted_at": "2026-12-13T18:53:00+09:00",
+      "hook": "Chopping an onion can fire droplets at nearly 40 m/s. (statement + SPEED counter 0->40 M/S + knife chop & droplet spray at 0.15 s)",
+      "dir": "pixel-science/episodes/ep03",
+      "sources": "Wu et al., PNAS 2025 (Cornell; Physics World, Science News Explores); Library of Congress Everyday Mysteries; RSC Chemistry World propanethial-S-oxide",
+      "comment_id": "18610764049069713",
+      "stats": {
+        "as_of": "2026-12-15T01:45+09:00",
+        "views": 1197,
+        "reach": 1036,
+        "likes": 10,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.291,
+        "avg_watch_ms": 11957
+      }
+    },
+    {
+      "number": 4,
+      "topic": "Lightning is about 5x hotter than the Sun's surface",
+      "category": "space_earth",
+      "media_id": "18291241072289292",
+      "posted_at": "2026-12-13T19:43:00+09:00",
+      "hook": "Lightning can heat the air to 50,000 degrees Fahrenheit. (statement + TEMP counter 0->~50,000°F + bolt strike, flash & screen shake at 0.15 s, re-strikes at 1.55/2.6 s)",
+      "dir": "pixel-science/episodes/ep04",
+      "sources": "NOAA NWS lightning-temperature & lightning-science-thunder; NOAA NSSL Severe Weather 101 Lightning FAQ; NASA Sun facts",
+      "comment_id": "18083594582418168",
+      "stats": {
+        "as_of": "2026-12-15T01:45+09:00",
+        "views": 652,
+        "reach": 533,
+        "likes": 6,
+        "comments": 1,
+        "saves": 0,
+        "shares": 1,
+        "skip_rate_3s": 0.76,
+        "avg_watch_ms": 4427
+      }
+    },
+    {
+      "number": 5,
+      "topic": "Why do we yawn when others yawn?",
+      "category": "body",
+      "media_id": "18193216468411165",
+      "posted_at": "2026-12-13T20:46:00+09:00",
+      "hook": "Up to 60% of people catch a yawn just by seeing one. + 'Try not to yawn' challenge (CATCH RATE 0->60% counter + yawn wave across 5 faces at 0.15 s; payoff 'Yawned yet?' at end)",
+      "dir": "pixel-science/episodes/ep05",
+      "sources": "UW Neuroscience for Kids Contagious Yawning (Platek 40-60%; 41.5% vs 9%); Norscia & Palagi PLoS ONE 2011 (NatGeo, BPS Research Digest); Helt et al. Child Development 2010 (ScienceDaily/UConn)",
+      "comment_id": "18062955047803405",
+      "stats": {
+        "as_of": "2026-12-15T01:45+09:00",
+        "views": 242,
+        "reach": 199,
+        "likes": 9,
+        "comments": 1,
+        "saves": 1,
+        "shares": 0,
+        "skip_rate_3s": 0.396,
+        "avg_watch_ms": 9615
+      }
+    },
+    {
+      "number": 6,
+      "topic": "Why does ice float?",
+      "category": "food",
+      "media_id": "17877738990600653",
+      "posted_at": "2026-12-13T21:45:00+09:00",
+      "hook": "Frozen water grows +9% (counter 0->9%) + ice cube drops & splashes at 0.15-0.47 s + participatory 'GUESS: ??% UNDERWATER' with murky water hiding the cube; answer (~90%) revealed only at 19.5 s, iceberg pan-down, payoff '~90% HIDDEN'",
+      "dir": "pixel-science/episodes/ep06",
+      "sources": "USGS Water Science School Water Density + 'Ninety percent of an iceberg is below the waterline' (NOAA image); UIUC Physics Van Q&A 16809 (~9.05% expansion, hexagonal ice Ih); Science Learning Hub NZ Icebergs",
+      "comment_id": "18013809776783170",
+      "stats": {
+        "as_of": "2026-12-15T01:45+09:00",
+        "views": 712,
+        "reach": 640,
+        "likes": 8,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.324,
+        "avg_watch_ms": 8789
+      }
+    },
+    {
+      "number": 7,
+      "topic": "Why do fingers wrinkle in water?",
+      "category": "body",
+      "media_id": "18136687567760951",
+      "posted_at": "2026-12-13T22:43:00+09:00",
+      "hook": "Wrinkly fingers grip wet things about 12% faster (WET GRIP +0->12% counter + finger plunges into water with splash & time-lapse clock at 0.15 s) + participatory 'SOGGY SKIN? OR ON PURPOSE?' guess answered EARLY at ~7.5 s, second loop (the 12% claim) paid off by a marble race at ~20 s",
+      "dir": "pixel-science/episodes/ep07",
+      "sources": "Kareklas et al. Biology Letters 2013 via Newcastle University press release (12% faster wet, no difference dry; vessels constricting, autonomic NS); Nature News 2013 (nerve damage -> no wrinkling, known since 1930s); The Conversation/Discover explainer",
+      "comment_id": "18657525190017089",
+      "stats": {
+        "as_of": "2026-12-15T01:45+09:00",
+        "views": 1267,
+        "reach": 1085,
+        "likes": 20,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.283,
+        "avg_watch_ms": 10343
+      }
+    },
+    {
+      "number": 8,
+      "topic": "Why doesn't stomach acid eat your stomach? (stomach acid can dissolve metal; pH ~1.5-3.5)",
+      "category": "body",
+      "media_id": "18098869520682222",
+      "posted_at": "2026-12-13T23:50:00+09:00",
+      "hook": "Stomach acid can eat holes in a penny (pH counter 7.0->1.5 + penny drops & splashes into acid at 0.15 s, holes form with time-lapse clock) + participatory 'SO WHY DOESN'T IT EAT YOU?' guess answered EARLY at ~7 s ('SLIME!'), second loop (penny holes) paid off by a split-screen penny-vs-stomach lab test with DAY counter at ~18-21 s, joke payoff 'slime raincoat'",
+      "dir": "pixel-science/episodes/ep08",
+      "comment_id": "18116748854270042",
+      "stats": {
+        "as_of": "2026-12-15T09:40+09:00",
+        "views": 1494,
+        "reach": 1343,
+        "likes": 21,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.246,
+        "avg_watch_ms": 12376
+      },
+      "sources": [
+        "https://www.livescience.com/health/why-doesnt-stomach-acid-burn-through-our-stomachs",
+        "https://corporate.dukehealth.org/news/children-pets-who-swallow-post-1982-pennies-risk-stomach-upset-even-ulcers",
+        "https://sciencenotes.org/what-is-the-ph-of-the-stomach/",
+        "https://zoe.com/learn/stomach-acid-facts"
+      ]
+    },
+    {
+      "number": 9,
+      "topic": "Why is the sky blue but space black?",
+      "category": "space_earth",
+      "media_id": "18137029063787803",
+      "posted_at": "2026-12-14T00:44:00+09:00",
+      "hook": "In space, the sky is black, even at noon. (split screen Earth blue sky vs space black sky with ONE sun on the divider, clouds/bird/satellite moving from frame 0, clock counter 06:00->12:00 done by 0.45 s) + 'SO WHY IS YOURS BLUE?' guess answered EARLY at ~6.5 s ('AIR!'), second loop 'why are sunsets red' paid off at ~20 s, payoff 'no air, no bounce, black sky'",
+      "dir": "pixel-science/episodes/ep09",
+      "comment_id": "18135697733479192",
+      "stats": {
+        "as_of": "2026-12-15T01:45+09:00",
+        "views": 240,
+        "reach": 206,
+        "likes": 4,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.394,
+        "avg_watch_ms": 9391
+      },
+      "sources": [
+        "https://www.scientificamerican.com/article/why-is-the-sky-blue",
+        "https://math.ucr.edu/home/baez/physics/General/BlueSky/blue_sky.html",
+        "https://spaceplace.nasa.gov/blue-sky/",
+        "https://www.weather.gov/fgz/SkyBlue",
+        "https://www.rmg.co.uk/stories/space-astronomy/why-sky-blue"
+      ]
+    },
+    {
+      "number": 10,
+      "topic": "Does cracking your knuckles cause arthritis? (myth)",
+      "category": "myth",
+      "media_id": "18141480730727319",
+      "posted_at": "2026-12-14T01:43:00+09:00",
+      "hook": "One doctor cracked only one hand for 60 years (split screen: left hand popping knuckles with POP bursts from frame 0 vs never-cracked right hand, YEARS 0->60 counter done by 0.45 s) + 'ARTHRITIS?' guess answered EARLY at ~5.6 s ('NOPE! BOTH HANDS FINE'), mechanism (joint fluid -> pull apart -> gas bubble = pop), second loop '20-minute reload' + lock, payoff 'POP = GAS, NOT DAMAGE'",
+      "dir": "pixel-science/episodes/ep10",
+      "comment_id": "18102036302443420",
+      "length_s": 24.2,
+      "sources": [
+        "Live Science: Unger cracked left hand, not right, for sixty years; no arthritis (2009 Ig Nobel)",
+        "The Conversation: Unger at least twice daily, neither hand got arthritis",
+        "Univ. of Alberta 2015 (Kawchuk, PLOS ONE MRI): rapid creation of a gas-filled cavity in synovial fluid",
+        "Science News Explores: bubble can last up to 20 minutes; knuckle can't crack again until it goes"
+      ],
+      "stats": {
+        "as_of": "2026-12-15T09:40+09:00",
+        "views": 1428,
+        "reach": 1236,
+        "likes": 15,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.292,
+        "avg_watch_ms": 10882
+      }
+    },
+    {
+      "number": 11,
+      "topic": "Why does popcorn pop?",
+      "category": "food",
+      "media_id": "17994701694113357",
+      "posted_at": "2026-12-14T02:45:00+09:00",
+      "hook": "A popcorn kernel bursts at about 9x normal air pressure (pan of kernels popping from frame 0 + trembling hero kernel, PRESSURE counter 0->~135 PSI done by 0.45 s) + 'WHAT'S INSIDE?' guess answered EARLY at ~5.9 s ('WATER! ~14%'), mechanism heat 180°C -> steam -> hull traps -> BANG -> starch foam, second loop 'the pop sound is NOT the shell cracking' paid off at ~18 s (steam rushing out), duds = too dry / cracked hull, SAVE card",
+      "dir": "pixel-science/episodes/ep11",
+      "comment_id": "17876534715647235",
+      "length_s": 26.0,
+      "sources": [
+        "Virot & Ponomarenko 2015, J R Soc Interface (PMC4345489): pops ~180°C, pop sound = water vapour release",
+        "popcorn.org: 135 psi, 13.5-14% moisture",
+        "Scientific American / Science Buddies: ~14% moisture, cracked hull or low moisture -> no pop"
+      ],
+      "stats": {
+        "as_of": "2026-12-15T09:40+09:00",
+        "views": 1108,
+        "reach": 978,
+        "likes": 18,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.284,
+        "avg_watch_ms": 10964
+      }
+    },
+    {
+      "number": 12,
+      "topic": "An octopus has three hearts (and blue blood)",
+      "category": "animal/body",
+      "media_id": "18384000013209785",
+      "posted_at": "2026-12-14T03:46:00+09:00",
+      "hook": "This octopus has 3 hearts, and blue blood (wiggling octopus with 3 hearts beating through its skin from frame 0, HEARTS 0->3 counter done by 0.45 s, '+ BLUE BLOOD') + 'WHY 3? GUESS' answered at ~4.6 s (2 gill hearts), heart #3 -> body, Fe vs Cu split screen, second loop 'the weird part': body heart flatlines on an ECG when it swims (~15 s), so it crawls; SAVE card",
+      "dir": "pixel-science/episodes/ep12",
+      "comment_id": "18653572660016432",
+      "length_s": 24.6,
+      "sources": [
+        "https://www.livescience.com/how-many-hearts-does-an-octopus-have",
+        "https://www.smithsonianmag.com/science-nature/ten-wild-facts-about-octopuses-they-have-three-hearts-big-brains-and-blue-blood-7625828/"
+      ],
+      "stats": {
+        "as_of": "2026-12-15T01:45+09:00",
+        "views": 11,
+        "reach": 5,
+        "likes": 4,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.6,
+        "avg_watch_ms": 15360
+      }
+    },
+    {
+      "number": 13,
+      "topic": "Why do you get goosebumps?",
+      "category": "body",
+      "media_id": "18084863768403746",
+      "posted_at": "2026-12-14T04:44:00+09:00",
+      "hook": "Your skin has about 5 million tiny hair muscles (forearm filling the frame with hairs standing up in a wave + bumps popping from frame 0, snow/wind, ~0->5,000,000 counter done by 0.45 s) + 'WHY? GUESS' answered at ~7-8 s (cold or scared -> muscle yanks hair upright, skin cross-section), 'leftover from fur' + fluffy critter (warm air trap / look bigger), second loop 'the weird part': in mice the same nerve wakes hair stem cells -> new hair (~17-22 s), SAVE card",
+      "dir": "pixel-science/episodes/ep13",
+      "comment_id": "18114383357196021",
+      "length_s": 27.6,
+      "sources": [
+        "https://my.clevelandclinic.org/health/body/body-hair",
+        "https://www.livescience.com/32349-what-causes-goose-bumps.html",
+        "https://humanorigins.si.edu/education/fun-facts/why-do-we-get-goose-bumps",
+        "https://www.nih.gov/news-events/nih-research-matters/what-goosebumps-are",
+        "https://hscrb.harvard.edu/news/the-real-reason-behind-goosebumps"
+      ],
+      "stats": {
+        "as_of": "2026-12-15T09:40+09:00",
+        "views": 1269,
+        "reach": 1078,
+        "likes": 19,
+        "comments": 1,
+        "saves": 1,
+        "shares": 0,
+        "skip_rate_3s": 0.314,
+        "avg_watch_ms": 12562
+      }
+    },
+    {
+      "number": 14,
+      "topic": "What happens if you swallow gum? (myth: 7 years)",
+      "category": "myth",
+      "media_id": "18068153138800239",
+      "posted_at": "2026-12-14T05:46:00+09:00",
+      "hook": "They say swallowed gum stays in you for 7 years. (gum wad falling down the throat at frame 0 + STUCK 1->7 YEARS? counter by 0.45 s; answer 'NOPE: MYTH / OUT IN ~40 HOURS' at ~3.2 s; second loop: daily wads can snowball into a blockage)",
+      "dir": "pixel-science/episodes/ep14",
+      "sources": "Cleveland Clinic (What happens when you swallow gum); Duke Health (Myth or fact: 7 years to digest gum); Scientific American / Milov et al. Pediatrics 1998",
+      "comment_id": "18039575867670367",
+      "stats": {
+        "as_of": "2026-12-15T09:40+09:00",
+        "views": 1341,
+        "reach": 1124,
+        "likes": 17,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.352,
+        "avg_watch_ms": 12269
+      }
+    },
+    {
+      "number": 15,
+      "topic": "Why does your foot fall asleep (pins and needles)?",
+      "category": "body",
+      "media_id": "18007626231037841",
+      "posted_at": "2026-12-14T06:45:00+09:00",
+      "hook": "Your foot didn't fall asleep. You squished its nerves. (crossed legs from frame 0, dangling foot turns grey + Zzz, phone-style SIGNAL bars 4->0 'NO SIGNAL' by 0.45 s; answer 'NOT ASLEEP: SQUISHED!' at ~1.5 s; nerve+vessel pinch close-up -> NUMB; second loop 'why does waking up feel worse?' (~9 s) paid off at ~13 s with blood rushing back, nerve firing, foot turning into TV static; 'tingling for no reason? get it checked'; SAVE card)",
+      "dir": "pixel-science/episodes/ep15",
+      "sources": "Cleveland Clinic (What That Pins-and-Needles Feeling Really Means)",
+      "comment_id": "18660370363042886",
+      "stats": {
+        "as_of": "2026-12-15T09:40+09:00",
+        "views": 1235,
+        "reach": 1083,
+        "likes": 12,
+        "comments": 1,
+        "saves": 1,
+        "shares": 1,
+        "skip_rate_3s": 0.347,
+        "avg_watch_ms": 9430
+      }
+    },
+    {
+      "number": 16,
+      "topic": "Why does your stomach growl?",
+      "category": "body",
+      "media_id": "18134310967842148",
+      "posted_at": "2026-12-14T07:43:00+09:00",
+      "hook": "Belly x-ray growling at frame 0 + LAST MEAL 0->2.0 H AGO counter (0.45 s) + 'NOT HUNGER: CLEANING CREW!' answer at ~2.5 s; second loop 'why so loud when hungry?' paid off with FULL vs EMPTY split + drum gag at ~15 s; trivia word BORBORYGMI; 24.6 s",
+      "sources": [
+        "Scientific American - Why does your stomach growl?",
+        "Colorado State Univ. Hypertextbooks - Migrating Motor Complex",
+        "Live Science - Why do our stomachs growl?",
+        "Harvard Health - Stomach growling and other digestive noise"
+      ],
+      "comment_id": "18128221468969574",
+      "stats": {
+        "as_of": "2026-12-15T09:40+09:00",
+        "views": 802,
+        "reach": 710,
+        "likes": 17,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.36,
+        "avg_watch_ms": 9505
+      }
+    },
+    {
+      "number": 17,
+      "topic": "Do we really only use 10% of our brain? (myth)",
+      "category": "myth",
+      "media_id": "18042792779887541",
+      "posted_at": "2026-12-14T08:45:00+09:00",
+      "hook": "Pulsing brain with only one region lit from frame 0 + USED: 0->10%? counter by 0.45 s; 'NOPE: MYTH!' stamp + whole brain lights up at ~1.6 s; brain scan 0->24 H clock 'ALMOST ALL OF IT'; asleep = still busy; second loop 'why isn't it all lit at once?' paid off with city windows taking turns (~11-13 s); ~2% weight vs ~20% calories bars; 'Einstein said it?' NO RECORD stamp; SAVE card. 24.4 s",
+      "dir": "pixel-science/episodes/ep17",
+      "comment_id": "18119523110143474",
+      "length_s": 24.4,
+      "sources": [
+        "https://www.scientificamerican.com/article/do-people-only-use-10-percent-of-their-brains/",
+        "https://mcgovern.mit.edu/2024/01/26/do-we-use-only-10-percent-of-our-brain/",
+        "https://www.nbcnews.com/healthmain/myth-busted-you-only-use-10-percent-brain-1c9386687"
+      ],
+      "stats": {
+        "as_of": "2026-12-15T09:40+09:00",
+        "views": 426,
+        "reach": 356,
+        "likes": 10,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "skip_rate_3s": 0.365,
+        "avg_watch_ms": 8688
+      }
+    },
+    {
+      "number": 18,
+      "topic": "Does going out with wet hair give you a cold? (myth)",
+      "category": "myth",
+      "media_id": "18582216943072023",
+      "posted_at": "2026-12-14T09:46:00+09:00",
+      "hook": "Wet-haired person shivering in snow, hair dripping from frame 0 + COLD RISK 0->100%? counter by 0.45 s; 'NOPE: MYTH!' stamp at ~1.4 s; viruses not water; 'NO VIRUS = NO COLD / JUST CHILLY'; second loop 'the twist' (~8 s): feet in ice water + 20 MIN timer, 29% vs 9% bars (Cardiff 2005), nose blood vessel shrinks and a sleeping virus wakes and wins (~16-20 s); SAVE card with practical rule 'CHILLED? DRY OFF'. 25.2 s",
+      "dir": "pixel-science/episodes/ep18",
+      "comment_id": "17980801334936673",
+      "length_s": 25.2,
+      "sources": [
+        "https://newsnetwork.mayoclinic.org/discussion/can-wet-hair-make-you-sick/",
+        "https://newsnetwork.mayoclinic.org/discussion/mayo-clinic-q-and-a-myths-about-catching-a-cold/",
+        "https://www.eurekalert.org/news-releases/715863"
+      ],
+      "stats": {
+        "as_of": "2026-12-16T17:38+09:00",
+        "views": 1572,
+        "reach": 1216,
+        "likes": 24,
+        "comments": 1,
+        "saves": 2,
+        "shares": 1,
+        "avg_watch_s": 10.9,
+        "skip_rate": 0.341
+      }
+    },
+    {
+      "number": 19,
+      "topic": "How a Bruise Changes Color",
+      "category": "body",
+      "media_id": "18150472120582256",
+      "posted_at": "2026-12-14T10:25:00+09:00",
+      "hook": "Shin hits a table corner at 0.35 s + REWIND/SLOW replay; zoom into a skin cross-section; blue/purple -> green -> yellow with immune cells carrying pigment away; same framing healed; BRUISE COLOR GUIDE save card 25-28 s; loop back to the swing. 30.0 s, no narration (chiptune + SFX).",
+      "dir": "pixel-science/episodes/ep19",
+      "comment_id": "18173759923480723",
+      "length_s": 30.0,
+      "sources": [
+        "The Scientist - What Makes Bruises Change Color Over Time?",
+        "Healthline - Bruise colors"
+      ],
+      "v2": true,
+      "engine": "A",
+      "domain": "body",
+      "gate": 23,
+      "cycle": 1,
+      "cycle_pos": 1,
+      "hypothesis": "Event hook (shin hit) + REWIND/SLOW replay lowers 3-second drop-off vs v1 episodes, and the save card lifts save rate above 0.",
+      "variable": "none (v2 baseline; later A episodes compare to this)",
+      "note": "Owner-approved manual post rendered in a separate thread; not built from templates/v2.",
+      "stats": {
+        "as_of": "2026-12-17T01:37+09:00",
+        "views": 1449,
+        "reach": 1247,
+        "likes": 48,
+        "comments": 1,
+        "saves": 5,
+        "shares": 1,
+        "avg_watch_s": 10.5,
+        "skip_rate": 0.354
+      },
+      "share_rate": 0.0007,
+      "save_rate": 0.0035,
+      "watch_pct": 0.35,
+      "verdict": "baseline A: best v2 so far (share 0.07%, save 0.35%, watch 35%)"
+    },
+    {
+      "number": 20,
+      "topic": "Why Shaken Soda Explodes",
+      "category": "food_life",
+      "media_id": "18659494936038101",
+      "posted_at": "2026-12-14T11:06:00+09:00",
+      "hook": "Event hook, no title: hand pops a can tab at 0.45 s, foam column arcs onto John; REWIND/SLOW replay; push-in to a can cross-section",
+      "dir": "pixel-science/episodes/ep20",
+      "sources": "Scientific American (Wight, why a shaken soda fizzes more); Live Science (tapping a soda can, 2019 beer-can preprint); IFLScience (Schwarcz, shaking doesn't raise pressure)",
+      "comment_id": "17966125938253364",
+      "v2": true,
+      "engine": "C",
+      "domain": "food_life",
+      "gate": 22,
+      "cycle": 1,
+      "cycle_pos": 2,
+      "hypothesis": "Cutting length from 30 s (EP19) to 26 s raises avg watch % vs EP19.",
+      "variable": "length (30 s -> 26 s)",
+      "length_s": 26.0,
+      "stats": {
+        "as_of": "2026-12-17T01:37+09:00",
+        "views": 1242,
+        "reach": 1071,
+        "likes": 9,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_s": 8.6,
+        "skip_rate": 0.424
+      },
+      "share_rate": 0.0,
+      "save_rate": 0.0,
+      "watch_pct": 0.33,
+      "verdict": "가설 틀림: 26 s cut did not raise watch % (33% vs EP19 35%); 0 shares + 0 saves = failure"
+    },
+    {
+      "number": 21,
+      "topic": "How Long Is a Day on Other Planets?",
+      "category": "earth_space",
+      "media_id": "18113518943210364",
+      "posted_at": "2026-12-14T12:45:00+09:00",
+      "hook": "Event hook, no title: sun pops over a green hill at 0.45 s, alarm clock rings, sleeping John wakes; REWIND/SLOW replay; push into the horizon, dissolve onto Earth on a ranking ladder",
+      "dir": "pixel-science/episodes/ep21",
+      "sources": "NASA Space Place (How Long Is One Day on Other Planets?; All About Venus); BBC Sky at Night (How long is a day on Mars?); Caltech Cool Cosmos (Venus spin)",
+      "comment_id": "17903470848396553",
+      "v2": true,
+      "engine": "G",
+      "domain": "earth_space",
+      "gate": 22,
+      "cycle": 1,
+      "cycle_pos": 3,
+      "hypothesis": "A ranking ladder with a surprising #1 (Venus: day > year) gets the first v2 share (share rate > 0).",
+      "variable": "none (first G baseline; 26 s length, event hook, one label per stage kept from EP20)",
+      "length_s": 26.0,
+      "stats": {
+        "as_of": "2026-12-17T01:37+09:00",
+        "views": 282,
+        "reach": 242,
+        "likes": 11,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_s": 7.0,
+        "skip_rate": 0.594
+      },
+      "share_rate": 0.0,
+      "save_rate": 0.0,
+      "watch_pct": 0.27,
+      "verdict": "가설 틀림: no share; 0 saves; skip 59% (space/abstract hook loses viewers) = failure"
+    },
+    {
+      "number": 22,
+      "topic": "Why Does Your Recorded Voice Sound So Different?",
+      "category": "body",
+      "media_id": "18093719531265790",
+      "posted_at": "2026-12-15T01:50:00+09:00",
+      "hook": "Event hook, no title: voice note plays, thin blue waves hit John, he flinches; REWIND/SLOW; push into the phone speaker, dissolve to split YOU HEAR | MIC HEARS",
+      "dir": "pixel-science/episodes/ep22",
+      "sources": "Scientific American (Hullar, Why does my voice sound so different when recorded); The Conversation/Popular Science (Bhatt 2021)",
+      "comment_id": "17965950951297252",
+      "v2": true,
+      "engine": "F",
+      "domain": "body",
+      "gate": 22,
+      "cycle": 1,
+      "cycle_pos": null,
+      "owner_pick": true,
+      "hypothesis": "Share line shown on screen in the loop (not only in the caption) lifts share rate above EP20/EP21 (0).",
+      "variable": "share line on screen (loop 24-26 s); length 26 s kept",
+      "length_s": 26.0,
+      "stats": {
+        "as_of": "2026-12-17T01:37+09:00",
+        "views": 133,
+        "reach": 115,
+        "likes": 6,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_s": 7.4,
+        "skip_rate": 0.591
+      },
+      "share_rate": 0.0,
+      "save_rate": 0.0,
+      "watch_pct": 0.29,
+      "verdict": "가설 틀림: on-screen share line gave 0 shares (and 0 saves) at ~8 h; skip 60%, watch 28%, 127 views = failure"
+    },
+    {
+      "number": 23,
+      "topic": "Why Do You Jolt Awake as You Fall Asleep?",
+      "category": "body",
+      "media_id": "18091456763310731",
+      "posted_at": "2026-12-15T09:50:00+09:00",
+      "hook": "Sleeper in bed jolts at 0.45 s (shock lines, eyes snap open) + one hook word FALLING?! on screen; REWIND/SLOW replay",
+      "dir": "pixel-science/episodes/ep23",
+      "sources": "Live Science, Why Do People 'Twitch' When Falling Asleep?",
+      "comment_id": "18131536355296641",
+      "v2": true,
+      "engine": "C",
+      "domain": "body",
+      "gate": 22,
+      "cycle": 1,
+      "cycle_pos": null,
+      "owner_pick": true,
+      "hypothesis": "One hook word on screen at the jolt (FALLING?!) lowers 3-s skip vs EP21/EP22 (~60%) and EP20 (42%).",
+      "variable": "hook type (no-text event hook -> event hook + one word FALLING?!); 26 s, 3 stages, one label at a time, share line in caption only kept from EP20",
+      "length_s": 26.0,
+      "stats": {
+        "as_of": "2026-12-17T01:37+09:00",
+        "views": 173,
+        "reach": 141,
+        "likes": 8,
+        "comments": 1,
+        "saves": 1,
+        "shares": 0,
+        "avg_watch_s": 10.5,
+        "skip_rate": 0.468
+      },
+      "share_rate": 0.0,
+      "save_rate": 0.0058,
+      "watch_pct": 0.4,
+      "verdict": "부분 맞음: 스킵 46.5% (EP21/22 ~60%보다 낮음, EP20 42%보다는 높음), 저장 1 (0.62%), 공유 0. 훅 한 단어 유지."
+    },
+    {
+      "number": 24,
+      "topic": "How Does a Thermos Keep Coffee Hot?",
+      "category": "food_life",
+      "media_id": "17943453888410001",
+      "posted_at": "2026-12-15T17:45+09:00",
+      "hook": "Kitchen thermos, cap twisting from frame 0, pops at 0.45 s with steam burst + hook word STILL HOT?!; REWIND/SLOW; zoom into a flask cutaway",
+      "dir": "pixel-science/episodes/ep24",
+      "comment_id": "18002895183107184",
+      "length_s": 26.0,
+      "v2": true,
+      "engine": "D",
+      "domain": "food_life",
+      "gate": 22,
+      "cycle": 1,
+      "cycle_pos": 4,
+      "hypothesis": "Keeping EP23's one hook word (STILL HOT?!) on the first D baseline keeps 3-s skip at or below EP23's 46.5%, well under EP21/22's ~60%.",
+      "variable": "none (first D baseline; hook word kept from EP23 as the new default)",
+      "sources": [
+        "Explain That Stuff, Vacuum flasks",
+        "HowStuffWorks, How Thermoses Work"
+      ],
+      "stats": {
+        "as_of": "2026-12-17T01:37+09:00",
+        "views": 217,
+        "reach": 186,
+        "likes": 5,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_s": 9.0,
+        "skip_rate": 0.349
+      },
+      "share_rate": 0.0,
+      "save_rate": 0.0,
+      "watch_pct": 0.35,
+      "verdict": "가설 맞음(스킵 38.7% <= 46.5%, EP21/22 ~60%보다 낮음) but 공유 0·저장 0 = 실패 (조회 179, 시청 35%)"
+    },
+    {
+      "number": 25,
+      "topic": "How Small Is an Atom?",
+      "category": "matter_physics",
+      "media_id": "18120919169601342",
+      "posted_at": "2026-12-16T01:46+09:00",
+      "hook": "Salt shaker over fries, hero grain lands + bounces at 0.45 s + hook word HOW SMALL?!; REWIND/SLOW; push into the grain -> cube -> Na/Cl grid -> one atom",
+      "dir": "pixel-science/episodes/ep25",
+      "comment_id": "18117042542339042",
+      "length_s": 26.0,
+      "v2": true,
+      "engine": "B",
+      "domain": "matter_physics",
+      "gate": 20,
+      "cycle": 1,
+      "cycle_pos": 5,
+      "hypothesis": "Starting an abstract topic (atom) from a hand-held object (a salt grain) keeps 3-s skip at or below EP24's 38.7%, well under EP21's abstract-space 59%.",
+      "variable": "none (first B baseline; 26 s, hook word, 3 stages, one label at a time, share line in caption only kept from EP24)",
+      "sources": [
+        "PhysLink Ask the Experts #342",
+        "Chemguide, Ionic structures",
+        "OpenStax Astronomy 1.8"
+      ],
+      "stats": {
+        "as_of": "2026-12-17T01:37+09:00",
+        "views": 184,
+        "reach": 154,
+        "likes": 5,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_s": 8.4,
+        "skip_rate": 0.417
+      },
+      "share_rate": 0.0,
+      "save_rate": 0.0,
+      "watch_pct": 0.32,
+      "verdict": "실패: 공유 0·저장 0 (조회 140, 스킵 42.5%, 시청 32%). B 기준편 - 원자처럼 추상 주제는 손에 쥔 물건 훅으로도 저장/공유 안 나옴"
+    },
+    {
+      "number": 26,
+      "topic": "Why Ice Cream Gives You Brain Freeze",
+      "category": "body",
+      "v2": true,
+      "engine": "D",
+      "domain": "body",
+      "gate": 22,
+      "cycle": 1,
+      "cycle_pos": null,
+      "owner_pick": true,
+      "hypothesis": "페이오프(이마 번쩍)를 ~20 s로 늦추면 시청률이 EP24(D, 35%)보다 오른다",
+      "variable": "payoff timing (17 s -> 19.5 s); 26 s, 3 stages, one label at a time, hook word, caption-only share kept from EP24",
+      "media_id": "18454222255126903",
+      "comment_id": "17947606644098900",
+      "posted_at": "2026-12-16T09:58+09:00",
+      "hook": "big ice-cream bite + BRAIN FREEZE?! + frost; cover BRAIN FREEZE / WHAT HURTS?",
+      "sources": [
+        "https://www.hopkinsmedicine.org/health/expert-qa/how-to-ease-brain-freeze",
+        "https://www.houstonmethodist.org/blog/articles/2020/jun/what-causes-brain-freeze/"
+      ],
+      "stats": {
+        "as_of": "2026-12-17T01:37+09:00",
+        "views": 145,
+        "reach": 125,
+        "likes": 6,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_s": 8.5,
+        "skip_rate": 0.452
+      },
+      "share_rate": 0.0,
+      "save_rate": 0.0,
+      "watch_pct": 0.33,
+      "verdict": "가설 틀림: 페이오프 19.5 s로 늦춰도 시청률 32% (EP24 35%), 스킵 45%, 공유 0·저장 0 = 실패. 페이오프 시점은 레버가 아님 -> D 다음 편은 17 s로 복귀",
+      "length_s": 26.0
+    },
+    {
+      "number": 27,
+      "topic": "Why Egg White Turns White When Cooked",
+      "category": "food_life",
+      "media_id": "18127987967284185",
+      "posted_at": "2026-12-16T17:43+09:00",
+      "hook": "Egg already dropping into a hot pan at frame 0, SPLAT + sizzle at 0.45 s + hook word CLEAR TO / WHITE?!; REWIND/SLOW; push into the clear white -> molecule view",
+      "dir": "pixel-science/episodes/ep27",
+      "sources": "NC State University News, Why do egg whites turn white when you cook them? (2019)",
+      "comment_id": "18139805938676142",
+      "length_s": 26.0,
+      "v2": true,
+      "engine": "E",
+      "domain": "food_life",
+      "gate": 21,
+      "cycle": 1,
+      "cycle_pos": 6,
+      "hypothesis": "보이는 색 변화(투명->흰색)를 '지금 몇 단계?' 가이드로 보여주면 저장이 생기고 스킵이 40% 아래로 내려간다",
+      "variable": "none (first E baseline; 26 s, 3 stages, one label at a time, hook word, caption-only share kept from EP26)",
+      "stats": {
+        "as_of": "2026-12-17T01:37+09:00",
+        "views": 1262,
+        "reach": 1055,
+        "likes": 14,
+        "comments": 1,
+        "saves": 0,
+        "shares": 0,
+        "avg_watch_s": 10.4,
+        "skip_rate": 0.33
+      },
+      "share_rate": 0.0,
+      "save_rate": 0.0,
+      "watch_pct": 0.4,
+      "verdict": "부분 맞음/실패: 조회 1262 (EP21 이후 첫 1k+), 스킵 33% (v2 최저), 시청 40%, 그러나 공유 0·저장 0 = 규칙상 실패. 익힘 가이드만으로는 저장이 안 나옴"
+    }
   ],
-  "note": "v2.1 fixed engine rotation (one cycle = 8 v2 episodes, G max 2 per cycle, no engine or domain twice in a row). Next engine = the one after the last v2 episode's cycle_pos. Adjust only after a full cycle's data (engine scorecard in learnings.md).",
-  "engines": {
-   "A": "TIME-LAPSE",
-   "B": "ZOOM",
-   "C": "CHAIN",
-   "D": "CUTAWAY",
-   "E": "TRANSFORM",
-   "F": "SPLIT",
-   "G": "RANKING LADDER"
+  "queue": [
+    {
+      "topic": "Why Your Ears Pop on a Plane",
+      "engine": "D",
+      "domain": "body",
+      "cycle": 2,
+      "note": "Moved from cycle 1 slot 4 (EP23 was body, domain rule). Use as the cycle-2 D slot."
+    },
+    {
+      "topic": "What Sunscreen Does to UV",
+      "engine": "F",
+      "domain": "body",
+      "cycle": 1,
+      "cycle_pos": 7
+    },
+    {
+      "topic": "How Deep Does the Ocean Go?",
+      "engine": "G",
+      "domain": "earth_space",
+      "cycle": 1,
+      "cycle_pos": 8
+    },
+    {
+      "topic": "How a Scab Heals a Cut",
+      "engine": "A",
+      "domain": "body",
+      "cycle": 2
+    },
+    {
+      "topic": "Why Bread Goes Stale",
+      "engine": "E",
+      "domain": "food_life",
+      "cycle": 2,
+      "note": "starch retrogradation, not just drying; verify"
+    },
+    {
+      "topic": "Why Your Stomach Hurts After Too Much Spicy Food",
+      "engine": "C",
+      "domain": "body",
+      "cycle": 2,
+      "note": "capsaicin -> TRPV1 heat receptors -> burning signal; verify, no medical advice"
+    },
+    {
+      "topic": "Why You Get a Side Stitch When Running",
+      "engine": "C",
+      "domain": "body",
+      "cycle": 2,
+      "note": "exercise-related transient abdominal pain; cause still debated (diaphragm/peritoneum irritation) -> verify, keep hedged"
+    },
+    {
+      "topic": "Why Ice Cubes Are Cloudy in the Middle",
+      "engine": "D",
+      "domain": "food_life",
+      "cycle": 2,
+      "note": "freezing from the outside in pushes dissolved air to the centre; verify"
+    },
+    {
+      "topic": "How Thin Is a Soap Bubble?",
+      "engine": "B",
+      "domain": "matter_physics",
+      "cycle": 2,
+      "note": "start from blowing a bubble (hand-held hook); film thickness ~ hundreds of nm, colours from interference; verify"
+    },
+    {
+      "topic": "What Happens When You Crack Your Knuckles?",
+      "engine": "C",
+      "domain": "body",
+      "cycle": 2,
+      "note": "joint cavitation bubble; refractory ~20 min; no medical advice; verify"
+    },
+    {
+      "topic": "Why Your Fingers Wrinkle in the Bath",
+      "engine": "E",
+      "domain": "body",
+      "cycle": 2,
+      "note": "nerve-controlled vessel constriction, not water soaking in; verify; personal-check guide angle (saves)"
+    },
+    {
+      "topic": "Why Toast Turns Brown",
+      "engine": "E",
+      "domain": "food_life",
+      "cycle": 2,
+      "note": "Maillard reaction stages pale -> golden -> brown -> black; doneness guide angle (saves); verify temps"
+    },
+    {
+      "topic": "Why Avocados and Apples Turn Brown",
+      "engine": "A",
+      "domain": "food_life",
+      "cycle": 2,
+      "note": "enzymatic browning time-lapse, minutes; practical 'lemon juice slows it' save rule; verify"
+    }
+  ],
+  "rotation": {
+    "order": [
+      "A",
+      "C",
+      "G",
+      "D",
+      "B",
+      "E",
+      "F",
+      "G"
+    ],
+    "note": "v2.1 fixed engine rotation (one cycle = 8 v2 episodes, G max 2 per cycle, no engine or domain twice in a row). Next engine = the one after the last v2 episode's cycle_pos. Adjust only after a full cycle's data (engine scorecard in learnings.md).",
+    "engines": {
+      "A": "TIME-LAPSE",
+      "B": "ZOOM",
+      "C": "CHAIN",
+      "D": "CUTAWAY",
+      "E": "TRANSFORM",
+      "F": "SPLIT",
+      "G": "RANKING LADDER"
+    },
+    "next": {
+      "engine": "F",
+      "cycle": 1,
+      "cycle_pos": 7,
+      "note": "After EP27 (E egg white, food_life, posted 2026-12-16T17:43+09:00). Next run: F slot 7 What Sunscreen Does to UV (body). Hook word on screen is the default since EP23; payoff back at ~17 s (EP26 lesson)."
+    },
+    "cycle1_plan": [
+      "A body: How a Bruise Changes Color (posted separately)",
+      "C food_life: Why Shaken Soda Explodes (pack: pixel-science/packs/v2-ep02-soda.md)",
+      "G earth_space: How Long Is a Day on Other Planets?",
+      "D body: Why Your Ears Pop on a Plane",
+      "B matter_physics: How Small Is an Atom?",
+      "E food_life: Why Egg White Turns White When Cooked",
+      "F body: What Sunscreen Does to UV",
+      "G earth_space: How Deep Does the Ocean Go?"
+    ]
   },
-  "next": {
-   "engine": "F",
-   "cycle": 1,
-   "cycle_pos": 7,
-   "note": "After EP27 (E egg white, food_life, posted 2026-12-16T17:43+09:00). Next run: F slot 7 What Sunscreen Does to UV (body). Hook word on screen is the default since EP23; payoff back at ~17 s (EP26 lesson)."
-  },
-  "cycle1_plan": [
-   "A body: How a Bruise Changes Color (posted separately)",
-   "C food_life: Why Shaken Soda Explodes (pack: pixel-science/packs/v2-ep02-soda.md)",
-   "G earth_space: How Long Is a Day on Other Planets?",
-   "D body: Why Your Ears Pop on a Plane",
-   "B matter_physics: How Small Is an Atom?",
-   "E food_life: Why Egg White Turns White When Cooked",
-   "F body: What Sunscreen Does to UV",
-   "G earth_space: How Deep Does the Ocean Go?"
+  "backlog_pre_v2": [
+    {
+      "topic": "Why does a cut apple turn brown?",
+      "category": "food"
+    },
+    {
+      "topic": "Why do cats always land on their feet?",
+      "category": "body"
+    },
+    {
+      "topic": "Why does the Moon look bigger near the horizon?",
+      "category": "space_earth"
+    },
+    {
+      "topic": "Does sugar make kids hyper? (myth)",
+      "category": "myth"
+    },
+    {
+      "topic": "Why do you get brain freeze?",
+      "category": "body"
+    },
+    {
+      "topic": "Does reading in dim light ruin your eyes? (myth)",
+      "category": "myth"
+    }
   ]
- },
- "backlog_pre_v2": [
-  {
-   "topic": "Why does a cut apple turn brown?",
-   "category": "food"
-  },
-  {
-   "topic": "Why do cats always land on their feet?",
-   "category": "body"
-  },
-  {
-   "topic": "Why does the Moon look bigger near the horizon?",
-   "category": "space_earth"
-  },
-  {
-   "topic": "Does sugar make kids hyper? (myth)",
-   "category": "myth"
-  },
-  {
-   "topic": "Why do you get brain freeze?",
-   "category": "body"
-  },
-  {
-   "topic": "Does reading in dim light ruin your eyes? (myth)",
-   "category": "myth"
-  }
- ]
 }

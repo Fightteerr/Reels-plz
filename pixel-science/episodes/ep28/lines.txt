@@ -1,0 +1,5 @@
+N1|Sunlight carries invisible UVB rays.
+N2|Sunscreen filters soak them up and release heat.
+N3|On bare skin, UVB damages the DNA in skin cells.
+N4|Hours later, that side burns.
+N5|Reapply every two hours.
