@@ -77,3 +77,16 @@
 - 2026-12-17 data at ~09:40 KST (Windsor, cache_age empty): EP28 sunscreen (F, ~8 h) 182 views / 159 reach / 0 saves / 0 shares / skip 49.4% / 7.1 s of 26 s (27%); EP27 egg 1267 (0/0, skip 33%); EP26 147; EP25 186; EP24 217; EP19 1449 / 5 saves / 1 share still the v2 best.
 - EP28 엔진 F / 변수 훅 방식(단어 -> 숫자 "SPF 30 = 97%?!"): 가설 틀림 - 스킵 49.4% (EP27 단어 훅 33%, EP22 F 60%), 시청률 27%, 공유·저장 0 = 실패. 숫자 훅은 읽는 데 시간이 걸려 3초 안에 못 잡음 -> 버림, 훅 한 단어(?!)를 확정 기본값으로. F 다음 편은 EP22/EP28 둘 다 약했으니 사물 훅 + 단어로 1회 재시험.
 - EP29 (v2 cycle 1 #8, engine G, earth_space): How Deep Does the Ocean Go? Variable = hook type vs EP21 (no-text sunrise -> coin dropped off a boat SPLASH + HOW DEEP?!). One continuous dive following the coin (no dissolve), rungs ~40 M / ~200 M / ~3,800 M / ~11,000 M, payoff = ocean to scale under the boat with Everest rising into the trench (~2 km to spare). Build note: hook viewed at 1.45x so the boat + coin fill the frame; hide the coin during the payoff rush-up (it follows the camera). After its data is in, cycle 1 is complete -> write the engine scorecard.
+
+- 2026-12-18 data at ~01:46 KST (Windsor, cache_age empty): EP29 ocean (G, ~16 h) 153 views / 0 saves / 0 shares / skip 44% / 7.6 s of 26 s (29%); EP28 sunscreen late numbers 593 views but skip 81% / 3.0 s (12%) - a second distribution push to a cold audience crushed its retention, so compare episodes at a similar age; EP27 1269 (0/0, skip 33%); EP19 1449 / 5 saves / 1 share still v2 best.
+- EP29 엔진 G / 변수 훅 방식: 가설 부분 맞음 - 스킵 60% -> 44%로 개선됐지만 40% 미만 실패, 공유·저장 0. 유지: 사물 훅 + 단어. 버림: 숫자 사다리(스케일 구경)에서 저장 기대.
+- **Cycle 1 engine scorecard** (share > save > watch > views; small samples):
+  1. A (EP19): share 0.07%, save 0.35%, watch 40%, 1449 views - best var: visible colour stages + usable body guide. Worst: n/a.
+  2. E (EP27): 0/0, watch 40%, skip 33%, 1269 views - best: moving kitchen object + big colour change. Worst: doneness guide alone as save device.
+  3. C (EP20, EP23): 1 save, watch 33-40%, 173-1243 views - best: EP23 stage watch. Worst: length cut alone (EP20).
+  4. D (EP24, EP26): 0/0, watch 32-34% - best: object hook (thermos, skip 35%). Worst: late payoff + face close-up.
+  5. B (EP25): 0/0, watch 32%, 186 views - worst: abstract scale topic.
+  6. G (EP21, EP29): 0/0, watch 27-29% - best: object splash + word (skip 44%). Worst: no-text space hook (60%).
+  7. F (EP22, EP28): 0/0, watch 12-28% - worst: number hook / face-led split.
+  Cycle 2 order: A C E F D A B G (A x2, G x1; F gets one retest with object hook + word).
+- EP30 (cycle 2 #1, A, food_life): Why Do Apples Turn Brown? Knife-splits-apple hook + BROWN?!, payoff = same apple plain vs lemon, save rule LEMON = SLOWER. Judge skip < 40% and saves >= 1 vs EP19/EP27. Build note: build.sh master landed at -15.7 LUFS (WARN); re-gaining hit the peak ceiling, shipped at about -15.8. After a rebase in this shallow clone HEAD can be detached: `git checkout -B main HEAD` before pushing; raw URLs need the new repo case `Fightteerr/Reels-plz`.

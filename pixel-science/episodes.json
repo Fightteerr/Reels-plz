@@ -796,19 +796,19 @@
    "hypothesis": "A number hook (SPF 30 = 97%?!) instead of a word lowers 3-s skip below EP27 (33%) / EP24 (35%) and earns saves.",
    "variable": "hook type (event + word -> event + number); 26 s, 3 stages, one label at a time, payoff 17 s, caption-only share kept from EP27",
    "stats": {
-    "as_of": "2026-12-17T09:40+09:00",
-    "views": 182,
-    "reach": 159,
+    "as_of": "2026-12-18T01:46+09:00",
+    "views": 593,
+    "reach": 513,
     "likes": 6,
     "comments": 1,
     "saves": 0,
     "shares": 0,
-    "avg_watch_s": 7.1,
-    "skip_rate": 0.494
+    "avg_watch_s": 3.0,
+    "skip_rate": 0.808
    },
    "share_rate": 0.0,
    "save_rate": 0.0,
-   "watch_pct": 0.27,
+   "watch_pct": 0.12,
    "verdict": "틀림 - 숫자 훅(SPF 30 = 97%?!) 스킵 49.4%로 EP27 단어 훅(33%)보다 나쁨, 시청률 27%, 공유·저장 0 = 실패. 숫자 훅 버림, 단어 훅 유지."
   },
   {
@@ -838,6 +838,46 @@
     "NOAA Ocean Service light travel",
     "PADI depth limits",
     "NPR/Kathmandu Post Everest 8,848.86 m"
+   ],
+   "stats": {
+    "as_of": "2026-12-18T01:46+09:00",
+    "views": 153,
+    "reach": 136,
+    "likes": 7,
+    "comments": 1,
+    "saves": 0,
+    "shares": 0,
+    "avg_watch_s": 7.6,
+    "skip_rate": 0.442
+   },
+   "share_rate": 0.0,
+   "save_rate": 0.0,
+   "watch_pct": 0.29,
+   "verdict": "부분 맞음/실패: 스킵 44% (EP21 60%에서 개선, 40% 미만은 실패), 시청 29%, 조회 153, 공유·저장 0"
+  },
+  {
+   "number": 30,
+   "topic": "Why Do Apples Turn Brown?",
+   "category": "food_life",
+   "v2": true,
+   "engine": "A",
+   "domain": "food_life",
+   "gate": 22,
+   "cycle": 2,
+   "cycle_pos": 1,
+   "hypothesis": "A 엔진에 사물 훅 + 한 단어(BROWN?!)와 바로 쓰는 규칙(레몬즙)이면 3초 스킵 40% 미만 + 저장 1 이상",
+   "variable": "hook type vs EP19 (object event + one word)",
+   "media_id": "18150345616573501",
+   "comment_id": "18112672621969009",
+   "posted_at": "2026-12-18T01:52+09:00",
+   "hook": "Knife splits a red apple at 0.45 s + BROWN?!",
+   "cover": "CUT IT AND WAIT / TURN BROWN?",
+   "dir": "pixel-science/episodes/ep30",
+   "length_s": 26.0,
+   "sources": [
+    "Scientific American: why cut apples turn brown",
+    "UW-Madison News Curiosities",
+    "Science News Explores"
    ],
    "stats": null,
    "share_rate": null,
@@ -917,13 +957,6 @@
    "note": "Maillard reaction stages pale -> golden -> brown -> black; doneness guide angle (saves); verify temps"
   },
   {
-   "topic": "Why Avocados and Apples Turn Brown",
-   "engine": "A",
-   "domain": "food_life",
-   "cycle": 2,
-   "note": "enzymatic browning time-lapse, minutes; practical 'lemon juice slows it' save rule; verify"
-  },
-  {
    "topic": "Why Your Lips Get Chapped in Winter",
    "engine": "A",
    "domain": "body",
@@ -950,20 +983,27 @@
    "domain": "body",
    "cycle": 2,
    "note": "G with a body angle: nails vs hair vs beard per month ranking; usable save rule; verify mm/month ranges"
+  },
+  {
+   "topic": "Why Bananas Get Brown Spots",
+   "engine": "A",
+   "domain": "food_life",
+   "cycle": 2,
+   "note": "2nd A slot candidate if domain allows; ethylene + enzymatic browning, not too close to EP30's mechanism; usable save rule; verify"
   }
  ],
  "rotation": {
   "order": [
    "A",
    "C",
-   "G",
-   "D",
-   "B",
    "E",
    "F",
+   "D",
+   "A",
+   "B",
    "G"
   ],
-  "note": "v2.1 fixed engine rotation (one cycle = 8 v2 episodes, G max 2 per cycle, no engine or domain twice in a row). Next engine = the one after the last v2 episode's cycle_pos. Adjust only after a full cycle's data (engine scorecard in learnings.md).",
+  "note": "Cycle 2 order, set after the cycle-1 scorecard (learnings.md, 2026-12-18): A twice (best), G once, E moved up, all engines kept. No engine or domain twice in a row.",
   "engines": {
    "A": "TIME-LAPSE",
    "B": "ZOOM",
@@ -974,10 +1014,10 @@
    "G": "RANKING LADDER"
   },
   "next": {
-   "engine": "A",
+   "engine": "C",
    "cycle": 2,
-   "cycle_pos": 1,
-   "note": "After EP29 (G ocean depth, earth_space, posted 2026-12-17T09:49+09:00). Cycle 1 complete: next run, once EP29 is ~8 h old, write the cycle-1 engine scorecard in learnings.md and adjust rotation.order if the data supports it. Then cycle 2 slot 1 = A, domain != earth_space: e.g. How a Scab Heals a Cut (body) or Why Avocados and Apples Turn Brown (food_life). Hook = object event + one word (adopted default)."
+   "cycle_pos": 2,
+   "note": "After EP30 (A apples, food_life, 2026-12-18 01:52 KST). Domain != food_life: e.g. Why You Get a Side Stitch / Crack Your Knuckles (body; object-event hook + one word)."
   },
   "cycle1_plan": [
    "A body: How a Bruise Changes Color (posted separately)",
