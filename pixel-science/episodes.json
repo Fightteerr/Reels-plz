@@ -810,6 +810,40 @@
    "save_rate": 0.0,
    "watch_pct": 0.27,
    "verdict": "틀림 - 숫자 훅(SPF 30 = 97%?!) 스킵 49.4%로 EP27 단어 훅(33%)보다 나쁨, 시청률 27%, 공유·저장 0 = 실패. 숫자 훅 버림, 단어 훅 유지."
+  },
+  {
+   "number": 29,
+   "topic": "How Deep Does the Ocean Go?",
+   "category": "earth_space",
+   "media_id": "18206981047385923",
+   "posted_at": "2026-12-17T09:49+09:00",
+   "hook": "Coin dropped off a boat, SPLASH at 0.45 s + hook word HOW DEEP?!; REWIND/SLOW; one continuous dive following the coin down the ocean column",
+   "dir": "pixel-science/episodes/ep29",
+   "comment_id": "18031193822927090",
+   "length_s": 26.0,
+   "v2": true,
+   "engine": "G",
+   "domain": "earth_space",
+   "gate": 21,
+   "cycle": 1,
+   "cycle_pos": 8,
+   "hypothesis": "G 엔진도 사물 사건 훅 + 한 단어(HOW DEEP?!)면 3초 스킵이 EP21(59%)에서 40% 아래로 내려가고 저장이 생긴다.",
+   "variable": "hook type vs EP21 (no-text sunrise -> coin splash + one word); 26 s, 4 rungs, one label at a time, payoff 17 s, caption-only share kept",
+   "cover": "DROP EVEREST IN THE SEA / STILL SUNK?",
+   "sources": [
+    "RMG Challenger Deep",
+    "NOAA NCEI Planet Postcard Mariana Trench",
+    "NOAA RMS Titanic history",
+    "WHOI Sunlit Zone",
+    "NOAA Ocean Service light travel",
+    "PADI depth limits",
+    "NPR/Kathmandu Post Everest 8,848.86 m"
+   ],
+   "stats": null,
+   "share_rate": null,
+   "save_rate": null,
+   "watch_pct": null,
+   "verdict": null
   }
  ],
  "queue": [
@@ -819,13 +853,6 @@
    "domain": "body",
    "cycle": 2,
    "note": "Moved from cycle 1 slot 4 (EP23 was body, domain rule). Use as the cycle-2 D slot."
-  },
-  {
-   "topic": "How Deep Does the Ocean Go?",
-   "engine": "G",
-   "domain": "earth_space",
-   "cycle": 1,
-   "cycle_pos": 8
   },
   {
    "topic": "How a Scab Heals a Cut",
@@ -909,6 +936,20 @@
    "domain": "food_life",
    "cycle": 2,
    "note": "cutting -> enzyme -> syn-propanethial-S-oxide gas -> eye nerves -> tears; object hook (knife on onion); verify"
+  },
+  {
+   "topic": "Why Your Glasses Fog Up When You Come Inside",
+   "engine": "F",
+   "domain": "food_life",
+   "cycle": 2,
+   "note": "F retest (EP22/EP28 weak): object hook (cold glasses into warm room) + one hook word; split COLD LENS | WARM LENS; verify dew point"
+  },
+  {
+   "topic": "How Fast Do Your Nails and Hair Grow?",
+   "engine": "G",
+   "domain": "body",
+   "cycle": 2,
+   "note": "G with a body angle: nails vs hair vs beard per month ranking; usable save rule; verify mm/month ranges"
   }
  ],
  "rotation": {
@@ -933,10 +974,10 @@
    "G": "RANKING LADDER"
   },
   "next": {
-   "engine": "G",
-   "cycle": 1,
-   "cycle_pos": 8,
-   "note": "After EP28 (F sunscreen, body, posted 2026-12-17T01:47+09:00). Next run: G slot 8 How Deep Does the Ocean Go? (earth_space) - start from a hand-held/everyday object hook (EP21 lesson); after it, cycle 1 is complete -> write the engine scorecard once its data is in."
+   "engine": "A",
+   "cycle": 2,
+   "cycle_pos": 1,
+   "note": "After EP29 (G ocean depth, earth_space, posted 2026-12-17T09:49+09:00). Cycle 1 complete: next run, once EP29 is ~8 h old, write the cycle-1 engine scorecard in learnings.md and adjust rotation.order if the data supports it. Then cycle 2 slot 1 = A, domain != earth_space: e.g. How a Scab Heals a Cut (body) or Why Avocados and Apples Turn Brown (food_life). Hook = object event + one word (adopted default)."
   },
   "cycle1_plan": [
    "A body: How a Bruise Changes Color (posted separately)",
