@@ -1,0 +1,5 @@
+N2-1|Look inside.
+N3-1|Capsaicin, a chili oil, sticks to heat sensors.
+N3-2|They fire a heat alarm, though nothing is hot.
+N3-3|Brain says cool down: sweat, runny nose.
+N4-1|Water won't wash it off. Milk's casein will.
