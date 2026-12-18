@@ -880,10 +880,43 @@
     "Science News Explores"
    ],
    "stats": null,
+   "share_rate": 0.0,
+   "save_rate": 0.0,
+   "watch_pct": 0.25,
+   "verdict": "틀림/실패: 사물 훅(칼+BROWN?!)인데도 스킵 42.9%(40% 미만 목표 실패), 시청 25%, 공유·저장 0 (~7 h). 레몬 규칙도 저장을 못 만듦",
+   "views": 137,
+   "reach": 118,
+   "saves": 0,
+   "shares": 0,
+   "skip_rate": 0.429,
+   "avg_watch_s": 6.44
+  },
+  {
+   "number": 31,
+   "topic": "Why Does Spicy Food Feel Hot?",
+   "category": "body",
+   "media_id": "18021579659980008",
+   "posted_at": "2026-12-18T09:20+09:00",
+   "hook": "Knife slices a chili, oil sprays, SPICY?!",
+   "sources": [
+    "WSU Ask Dr. Universe 2024",
+    "PBS NOVA capsaicin",
+    "Pfizer Bodily Functions Explained",
+    "The Conversation (Silvestro 2022)"
+   ],
+   "v2": true,
+   "engine": "C",
+   "domain": "body",
+   "gate": 22,
+   "cycle": 2,
+   "cycle_pos": 2,
+   "hypothesis": "공유 문장을 구체적 사람+도전으로 쓰면 첫 공유가 나온다",
+   "variable": "share line (generic -> named person with a dare); object hook + word kept as EP23/EP30",
    "share_rate": null,
    "save_rate": null,
    "watch_pct": null,
-   "verdict": null
+   "verdict": null,
+   "comment_id": "18661303129005332"
   }
  ],
  "queue": [
@@ -906,13 +939,6 @@
    "domain": "food_life",
    "cycle": 2,
    "note": "starch retrogradation, not just drying; verify"
-  },
-  {
-   "topic": "Why Your Stomach Hurts After Too Much Spicy Food",
-   "engine": "C",
-   "domain": "body",
-   "cycle": 2,
-   "note": "capsaicin -> TRPV1 heat receptors -> burning signal; verify, no medical advice"
   },
   {
    "topic": "Why You Get a Side Stitch When Running",
@@ -990,6 +1016,13 @@
    "domain": "food_life",
    "cycle": 2,
    "note": "2nd A slot candidate if domain allows; ethylene + enzymatic browning, not too close to EP30's mechanism; usable save rule; verify"
+  },
+  {
+   "topic": "Why Your Eyes Water When You Chop Hot Peppers vs Onions",
+   "engine": "C",
+   "domain": "food_life",
+   "cycle": 3,
+   "note": "optional; verify"
   }
  ],
  "rotation": {
@@ -1014,10 +1047,10 @@
    "G": "RANKING LADDER"
   },
   "next": {
-   "engine": "C",
+   "engine": "E",
    "cycle": 2,
-   "cycle_pos": 2,
-   "note": "After EP30 (A apples, food_life, 2026-12-18 01:52 KST). Domain != food_life: e.g. Why You Get a Side Stitch / Crack Your Knuckles (body; object-event hook + one word)."
+   "cycle_pos": 3,
+   "note": "After EP31 (C spicy, body, 2026-12-18 09:20 KST). Domain != body: Toast Turns Brown or Bread Goes Stale (food_life). Object-in-motion hook + one word; usable rule on save card."
   },
   "cycle1_plan": [
    "A body: How a Bruise Changes Color (posted separately)",
